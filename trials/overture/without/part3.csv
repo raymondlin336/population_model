@@ -1,0 +1,124 @@
+id,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,occupied_pct,residents,jobs,confidence,homes_low,homes_high,why
+13725,0,10,15,45,30,0,0,0,4,low,0,3,Small rear structure on a Yonge station-area lot with no listed businesses or homes.
+13156,0,0,2,93,5,0,0,0,60,medium,0,0,Very large low building on a residential street looks like a school.
+697,100,0,0,0,0,1,95,3,0,high,1,1,Large detached house on its own lot in a wealthy residential street.
+7098,100,0,0,0,0,1,95,3,0,high,1,1,Good-sized detached house on a single lot in Lytton Park.
+6667,0,74,18,0,8,0,0,0,36,medium,0,3,Two-storey Yonge strip with a bank branch and several small food businesses.
+12226,100,0,0,0,0,1,95,3,0,high,1,1,Modest two-storey detached house on one residential lot.
+10089,0,0,3,95,2,0,0,0,6,high,0,0,Anglican parish church and hall with a small staff and community uses.
+6686,38,13,42,1,6,850,93,1400,3700,medium,600,1100,Large complex with two office towers plus apartment towers above a busy shopping mall.
+1881,30,58,10,0,2,6,88,10,34,medium,3,12,Two-storey Eglinton shop row with restaurants below and some upstairs flats or studios.
+2774,100,0,0,0,0,1,95,3,0,high,1,1,Ordinary detached house on a single lot on a quiet street.
+9555,0,11,62,20,7,0,0,0,220,medium,0,0,Eight-storey Yonge office block with film school and clinics above pub and restaurant.
+10404,25,70,3,0,2,2,85,3,14,medium,0,4,Low Yonge shopfronts including a pizza shop with perhaps a couple of upstairs flats.
+9621,0,0,1,84,15,0,0,120,60,medium,0,110,Eleven-storey Briton House seniors residence with care staff beside a low parking structure.
+11724,96,0,1,0,3,86,95,138,2,medium,65,110,Nine-storey slab on Eglinton with no businesses listed reads as an apartment building.
+7399,96,0,1,0,3,102,95,160,2,medium,78,130,Ten-storey residential block on Eglinton East with no shops or offices listed.
+7500,100,0,0,0,0,2,95,5,0,high,2,3,Pair of semi-detached houses with one address on each lot.
+2170,100,0,0,0,0,1,93,3,1,high,1,1,Very large detached Forest Hill house on its own single lot.
+10496,95,0,1,0,4,375,91,560,8,medium,310,450,Slim tower of nearly forty floors on Dunfield with only apartments apparent.
+10445,100,0,0,0,0,6,95,13,0,high,6,7,Row of six tall townhouses each with its own lot and address.
+13136,34,60,2,0,4,3,85,5,13,medium,1,6,Old corner shop row with tavern and barber below and flats upstairs.
+8362,85,0,15,0,0,2,90,5,1,low,1,4,Narrow three-storey attached house on Eglinton probably split into a few flats.
+4478,100,0,0,0,0,14,96,34,0,high,14,15,Fourteen townhouses in a row with separate lots and addresses.
+8599,100,0,0,0,0,1,93,2,0,medium,1,2,Tiny two-storey semi-detached house on Eglinton with no business listed.
+10222,100,0,0,0,0,1,94,3,0,medium,1,2,Two-storey semi-detached house on one lot near Yonge and Davisville.
+12336,100,0,0,0,0,2,93,4,0,medium,1,2,Small detached house whose two addresses suggest a second separate unit.
+6782,24,42,31,0,3,10,88,16,76,medium,4,20,Eglinton commercial row with bank and bakery plus clinics and fitness studios and flats.
+3808,96,0,0,0,4,12,93,20,0,medium,6,18,Three-storey block on a single large lot looks like a small walk-up apartment.
+6624,95,1,0,0,4,320,91,475,6,medium,265,385,Tower of over thirty floors with low podium and no listed shops.
+675,18,72,7,0,3,1,85,2,10,medium,0,4,Two adjoining Eglinton stores with pet and fireplace shops and beauty services above.
+2863,100,0,0,0,0,1,93,3,0,medium,1,4,Large low residential building on one Duplex lot most likely a single house.
+9530,0,8,85,0,7,0,0,0,235,medium,0,0,Ten-storey Yonge medical and general office block with pharmacy and salon at street level.
+797,100,0,0,0,0,2,93,5,0,medium,1,4,Attached two-storey house on Avenue Road with enough space for two flats.
+1856,43,48,7,0,2,11,89,19,32,medium,6,17,Long two-storey Eglinton shop row whose many addresses suggest flats above the stores.
+9526,94,2,1,0,3,240,96,385,9,medium,195,295,High-rise Davisville rental building with management office and small fitness and massage uses.
+12429,95,0,1,0,4,34,94,55,1,low,18,50,Four-storey building on a large Erskine lot appears to be walk-up apartments.
+9658,35,0,65,0,0,1,75,1,4,medium,0,1,Small converted semi on Eglinton with physiotherapy clinic and possibly a flat upstairs.
+1219,100,0,0,0,0,1,45,1,0,low,1,2,Small old house with a 2024 new-building permit so replacement is likely underway.
+12948,96,0,1,0,3,68,95,108,1,medium,50,88,Six-storey Eglinton building without listed businesses reads as mid-century apartments.
+8402,95,0,5,0,0,1,92,3,0,medium,1,3,Two-storey semi-detached house on Eglinton that might contain an extra flat.
+2107,100,0,0,0,0,1,95,3,0,high,1,2,Roomy older house on a single Colin Avenue lot with an attached neighbour.
+13116,95,1,0,0,4,910,62,880,14,low,740,1080,Twin towers near forty floors with a 2022 permit are probably newly filling up.
+12289,100,0,0,0,0,1,95,3,0,high,1,1,Small two-storey detached house on a single lot on Banff Road.
+3969,100,0,0,0,0,2,95,5,0,high,2,3,Pair of semi-detached houses on two lots with two addresses.
+13201,42,51,5,0,2,22,89,36,85,medium,12,32,Long Yonge main-street block with restaurants and nail shops below and flats above.
+7467,88,0,12,0,0,2,90,4,1,medium,1,3,Two-storey Eglinton house with one small company listed probably run from home.
+308,100,0,0,0,0,1,95,3,0,high,1,1,Typical detached family house on a single lot on Colin Avenue.
+824,43,55,0,0,2,2,88,4,9,medium,1,4,Pair of two-storey shops with sushi restaurant and decor store below upstairs flats.
+6791,100,0,0,0,0,1,95,3,0,high,1,2,Two-storey semi-detached house with a single residential address.
+9292,96,0,0,0,4,72,95,112,2,medium,55,92,Eight-storey residential building on Merton with no businesses mapped inside.
+6766,0,1,1,95,3,0,0,0,110,high,0,0,Large Catholic secondary school with teachers and support staff and a cafeteria operator.
+2833,100,0,0,0,0,6,95,15,0,high,6,6,Six modern townhouses with lettered addresses and one lot for each.
+8302,100,0,0,0,0,2,95,5,0,high,2,3,Pair of semi-detached Millwood houses with two lots and addresses.
+13126,0,8,86,0,6,0,0,0,185,medium,0,0,Eight-storey office building with law and health practices above a deli and barbershop.
+9613,20,8,67,0,5,1,80,2,9,low,0,4,Low Redpath building with a chiropractic and massage clinic as its main visible use.
+4176,100,0,0,0,0,1,95,3,0,high,1,1,Two-storey detached house on one St Clements Avenue lot.
+10451,0,66,24,0,10,0,0,0,8,medium,0,1,Low former industrial building on Merton used as gallery and event space.
+10467,95,0,1,0,4,155,92,238,4,medium,125,195,Thirteen-storey block with five-storey wings on Merton appears to be newer apartments.
+2593,100,0,0,0,0,1,94,2,0,high,1,2,Small older detached house on a single Duplex Avenue lot.
+6804,100,0,0,0,0,1,95,3,0,high,1,1,Small two-storey attached house on one Shields Avenue lot.
+9522,96,0,0,0,4,150,95,240,3,medium,115,185,Broad eight-storey apartment block on Davisville with no commercial listings.
+10081,100,0,0,0,0,1,95,3,0,high,1,2,Ordinary semi-detached house on a single Wilfrid Avenue lot.
+10390,0,19,57,14,10,0,0,0,430,medium,0,60,Large office complex with a gym and private school and real estate brokerage.
+1897,32,49,17,0,2,8,88,13,48,medium,4,15,Two-storey Eglinton shop strip with clinics and food outlets and some upper flats.
+4284,100,0,0,0,0,1,94,3,0,high,1,2,Small detached house on a single Orchard View lot.
+13501,95,1,0,0,4,230,91,345,5,medium,185,290,Slender tower of about thirty-five floors just off Yonge with only homes evident.
+10463,0,94,3,0,3,0,0,0,10,medium,0,0,Single-storey Merton building used as an endurance training and therapy centre.
+12443,100,0,0,0,0,7,95,16,0,high,7,8,Seven three-storey row houses each on its own Redpath lot.
+10410,95,0,1,0,4,440,95,700,9,medium,360,530,Very tall Davisville rental tower with large floors and no listed businesses.
+10412,96,0,0,0,4,225,95,360,5,medium,180,275,Eighteen-storey Davisville slab apartment building with only a donation bin mapped.
+10391,0,0,0,80,20,0,0,0,0,medium,0,0,Low park structure in June Rowlands Park serving visitors without permanent staff.
+6781,45,45,8,0,2,24,88,39,50,medium,14,36,Main-street row of two and three floors with shops below and flats above.
+9572,0,12,81,1,6,0,0,0,360,medium,0,0,Nine-storey office building at the main corner with bank and pharmacy and consulate.
+6778,0,0,1,95,4,0,0,105,70,medium,0,110,Five-storey Amica seniors residence providing meals and care with round-the-clock staff.
+10454,0,12,72,8,8,0,0,0,310,medium,0,0,Six-storey Merton office building tied to Sporting Life and a seniors care agency.
+8612,0,8,85,1,6,0,0,0,235,medium,0,0,Eight-storey office building with small organisations upstairs and two restaurants at street level.
+7914,100,0,0,0,0,1,95,3,0,high,1,2,Two-storey semi-detached house on one Soudan Avenue lot.
+8623,96,0,0,0,4,9,93,15,0,medium,4,14,Three-storey block across two lots on Mount Pleasant suggests a small walk-up.
+13077,96,0,0,0,4,23,94,37,0,medium,14,32,Broad low-rise near Yonge looks like a three-storey walk-up apartment building.
+10194,100,0,0,0,0,1,95,3,0,high,1,2,Semi-detached two-storey house on a single Belsize Drive lot.
+8726,60,38,0,0,2,3,88,5,5,medium,2,5,Three-storey pair of storefronts with cannabis shop below and flats on upper floors.
+11316,0,0,2,96,2,0,0,0,18,high,0,0,Baptist church that also hosts a Montessori school with teaching staff.
+12435,0,18,76,0,6,0,0,0,215,medium,0,0,Twelve-storey office building with many small firms and beauty studios and ground-floor food.
+13742,95,0,0,0,5,1,90,2,0,medium,1,3,Very narrow tall unit between neighbours reads as a modern townhouse.
+9296,0,95,0,0,5,0,0,0,16,high,0,0,Single-storey convenience store and coffee shop likely attached to a fuel station.
+9563,35,57,6,0,2,7,89,12,29,medium,4,12,Two-storey Mount Pleasant shop row with cafe and food stores below several flats.
+13145,0,4,89,0,7,0,0,0,950,medium,0,0,Pair of large mid-rise office buildings with small food outlets on the ground floor.
+6776,100,0,0,0,0,4,95,10,0,high,4,4,Four newer townhouses with lettered addresses and four separate lots.
+3822,100,0,0,0,0,3,94,7,0,medium,3,6,Three addresses on one lot suggest a short row of attached homes.
+13135,30,45,23,0,2,1,85,2,11,medium,0,3,Two-storey pair with sushi restaurant below and law office plus perhaps one flat.
+4630,100,0,0,0,0,1,95,3,0,high,1,2,Large three-storey detached house on one Briar Hill lot.
+6455,100,0,0,0,0,1,60,2,0,low,1,2,Older detached house with a 2024 rebuild permit so occupancy is uncertain.
+13712,86,9,0,0,5,95,0,0,0,medium,65,130,Yonge mid-rise drawn from plans with a brand-new permit so construction is unfinished.
+1928,100,0,0,0,0,4,93,8,0,medium,2,4,Three-storey building with four addresses on one lot suggests a small multiplex.
+77,95,0,5,0,0,2,92,5,0,medium,2,4,Pair of two-storey semi-detached houses on two Berwick lots.
+1963,0,2,91,0,7,0,0,0,1150,medium,0,0,Large seventeen-storey Yonge office tower with a contract-run staff cafeteria.
+12418,0,0,3,95,2,0,0,0,7,high,0,2,Catholic parish church with adjoining parish rooms and a small staff.
+9791,58,38,2,0,2,2,88,4,3,medium,1,4,Two-storey pair of Mount Pleasant storefronts with flats above and little listed trade.
+668,96,0,0,0,4,24,94,40,0,medium,14,34,Four-storey building at a Russell Hill corner looks like a small apartment block.
+9594,95,1,0,0,4,500,92,745,9,medium,390,610,Broad tower averaging twenty-seven floors with automated convenience store and rental homes.
+8459,38,0,62,0,0,1,80,2,4,medium,0,2,Converted Eglinton house with a real estate office and possibly an upstairs flat.
+10054,40,53,5,0,2,9,89,15,28,medium,5,14,Two-storey Mount Pleasant shop row with salons and restaurant below upstairs flats.
+4032,100,0,0,0,0,1,95,3,0,high,1,2,Two-storey semi-detached house on one Briar Hill Avenue lot.
+10492,86,9,0,0,5,215,92,325,55,medium,165,265,Twelve-storey Yonge apartment block above liquor store and bakery and other shops.
+3,0,13,74,4,9,0,0,0,900,medium,0,0,Large seven-storey Yonge office complex with many clinics and ground-floor shops and food.
+10237,100,0,0,0,0,1,95,3,0,high,1,2,Three-level detached house on a single Belsize Drive lot.
+9582,94,1,1,0,4,215,94,335,5,medium,160,270,Holly Street apartment complex stepping from lower wings to about eighteen floors.
+4285,100,0,0,0,0,1,95,3,0,high,1,1,Small two-storey detached house on one Craighurst Avenue lot.
+8241,40,56,2,0,2,8,89,14,28,medium,5,14,Seven two-storey storefronts with salons and dessert shops below flats on Mount Pleasant.
+4508,100,0,0,0,0,4,93,8,0,medium,2,6,Two-address low building on Avenue Road likely holds a few duplex-style flats.
+1877,45,52,0,0,3,3,88,5,6,medium,1,5,Two-storey corner building with a dry cleaner below and a few flats above.
+1962,0,0,2,90,8,0,0,0,240,high,0,0,Police division station with officers working shifts and civilian support staff.
+1941,3,82,6,0,9,0,0,0,10,medium,0,1,Two-storey funeral home with chapels and visitation rooms and a small staff.
+2830,88,6,0,0,6,85,84,115,6,low,62,115,Stepped mid-rise of ten to twelve floors on Yonge likely newer condominiums.
+310,100,0,0,0,0,1,95,3,0,high,1,1,Two-storey detached house on a single Lola Road lot.
+10406,42,56,0,0,2,2,88,3,12,medium,1,3,Small corner building with burrito shop and bakery cafe below upstairs flats.
+8492,97,0,3,0,0,2,92,5,0,medium,2,4,Two narrow three-storey row houses on Eglinton with no businesses listed.
+10417,0,0,1,95,4,0,0,0,130,high,0,0,Six-storey private school building with teachers and administration and food service staff.
+9815,100,0,0,0,0,2,95,5,0,high,2,3,Pair of semi-detached Hillsdale houses with two lots and addresses.
+946,100,0,0,0,0,1,95,3,0,high,1,1,Detached two-storey Forest Hill house on its own single lot.
+11357,100,0,0,0,0,2,94,5,0,medium,2,4,Two joined houses on Mount Pleasant with one address for each lot.
+9567,95,0,1,0,4,165,87,235,4,medium,130,205,Sixteen-storey apartment building assembled over ten lots and drawn from plans.
+19,85,0,12,0,3,8,90,13,2,low,1,13,Three-storey building on Eglinton probably a small walk-up with no listed businesses.
+11925,100,0,0,0,0,2,94,5,0,high,2,3,Pair of semi-detached Eglinton houses on two separate lots.

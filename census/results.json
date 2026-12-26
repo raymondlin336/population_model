@@ -1,0 +1,142 @@
+{
+ "small areas": 79,
+ "tracts": 21,
+ "buildings in circle": 8412,
+ "areas": {
+  "homes, Even over land": {
+   "avg miss": 253.2,
+   "avg real": 563.1,
+   "miss share": 0.45,
+   "est total": 44229,
+   "real total": 44483
+  },
+  "homes, By footprint": {
+   "avg miss": 230.0,
+   "avg real": 563.1,
+   "miss share": 0.408,
+   "est total": 44556,
+   "real total": 44483
+  },
+  "homes, By floor area": {
+   "avg miss": 126.9,
+   "avg real": 563.1,
+   "miss share": 0.225,
+   "est total": 43917,
+   "real total": 44483
+  },
+  "people, Even over land": {
+   "avg miss": 367.0,
+   "avg real": 967.6,
+   "miss share": 0.379,
+   "est total": 75273,
+   "real total": 76442
+  },
+  "people, By footprint": {
+   "avg miss": 313.0,
+   "avg real": 967.6,
+   "miss share": 0.323,
+   "est total": 76134,
+   "real total": 76442
+  },
+  "people, By floor area": {
+   "avg miss": 206.5,
+   "avg real": 967.6,
+   "miss share": 0.213,
+   "est total": 75049,
+   "real total": 76442
+  }
+ },
+ "rentals": {
+  "By footprint": {
+   "n": 165,
+   "median miss": 0.652,
+   "within 25%": 9,
+   "too low": 141
+  },
+  "By floor area": {
+   "n": 165,
+   "median miss": 0.523,
+   "within 25%": 35,
+   "too low": 150
+  }
+ },
+ "homes put in circle buildings with no address": 561,
+ "head to head areas": {
+  "homes, Even over land": {
+   "avg miss": 277.7,
+   "avg real": 785.6,
+   "miss share": 0.353,
+   "est total": 9429,
+   "real total": 7856
+  },
+  "homes, By footprint": {
+   "avg miss": 251.4,
+   "avg real": 785.6,
+   "miss share": 0.32,
+   "est total": 9190,
+   "real total": 7856
+  },
+  "homes, By floor area": {
+   "avg miss": 81.4,
+   "avg real": 785.6,
+   "miss share": 0.104,
+   "est total": 8120,
+   "real total": 7856
+  },
+  "homes, AI": {
+   "avg miss": 89.2,
+   "avg real": 785.6,
+   "miss share": 0.114,
+   "est total": 7138,
+   "real total": 7856
+  },
+  "people, Even over land": {
+   "avg miss": 351.7,
+   "avg real": 1327.7,
+   "miss share": 0.265,
+   "est total": 15511,
+   "real total": 13277
+  },
+  "people, By footprint": {
+   "avg miss": 304.8,
+   "avg real": 1327.7,
+   "miss share": 0.23,
+   "est total": 15022,
+   "real total": 13277
+  },
+  "people, By floor area": {
+   "avg miss": 123.6,
+   "avg real": 1327.7,
+   "miss share": 0.093,
+   "est total": 13290,
+   "real total": 13277
+  },
+  "people, AI": {
+   "avg miss": 129.7,
+   "avg real": 1327.7,
+   "miss share": 0.098,
+   "est total": 12898,
+   "real total": 13277
+  }
+ },
+ "head to head rentals": {
+  "AI": {
+   "n": 31,
+   "median miss": 0.2,
+   "within 25%": 20,
+   "too low": 29
+  },
+  "By footprint": {
+   "n": 31,
+   "median miss": 0.436,
+   "within 25%": 3,
+   "too low": 24
+  },
+  "By floor area": {
+   "n": 31,
+   "median miss": 0.19,
+   "within 25%": 17,
+   "too low": 28
+  }
+ }
+}

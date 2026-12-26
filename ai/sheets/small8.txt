@@ -1,0 +1,824 @@
+id|footprint_m2 x average_height_m, per piece|lots|touching|address (~ = none of its own, this is the nearest)
+8976|76x11.0|1|0|125 Soudan Ave
+8753|131x8.0|2|0|127 Soudan Ave; 129 Soudan Ave
+8668|196x7.1|3|1|133 Soudan Ave; 131 Soudan Ave
+8800|113x6.9|2|2|135 Soudan Ave; 137 Soudan Ave
+8681|176x6.5|3|2|141 Soudan Ave; 139 Soudan Ave; 143 Soudan Ave
+9606|59x9.0|1|0|158 Soudan Ave
+9605|158x6.6|2|0|162 Soudan Ave; 160 Soudan Ave
+8949|82x8.6|1|1|163 Soudan Ave
+8883|91x7.9|1|1|169 Soudan Ave
+8790|116x8.2|1|1|173 Soudan Ave
+8997|60x5.6|1|0|185 Soudan Ave
+8697|162x5.6|2|1|189 Soudan Ave; 187 Soudan Ave
+8708|152x6.0|2|1|191 Soudan Ave; 193 Soudan Ave
+8811|108x7.7|2|0|195 Soudan Ave; 56 Redpath Ave
+9793|120x7.7|1|1|209 Soudan Ave
+9788|67x6.6|1|1|211 Soudan Ave
+8991|67x6.5|1|0|215 Soudan Ave
+8735|137x7.6|2|0|223 Soudan Ave; 221 Soudan Ave
+9785|122x4.8|2|1|225 Soudan Ave; 227 Soudan Ave
+8945|82x6.9|1|1|231 Soudan Ave
+8794|115x8.9|1|1|233 Soudan Ave
+8987|71x7.0|1|1|235 Soudan Ave
+9792|160x7.1|2|0|239 Soudan Ave; 241 Soudan Ave
+8704|158x6.6|2|0|245 Soudan Ave; 243 Soudan Ave
+8701|160x6.8|2|0|251 Soudan Ave; 249 Soudan Ave
+8698|162x6.6|2|0|255 Soudan Ave; 257 Soudan Ave
+8520|86x6.6|1|0|260 Soudan Ave
+8660|199x6.6|2|0|261 Soudan Ave; 259 Soudan Ave
+8382|124x7.0|1|1|262 Soudan Ave
+9626|113x5.7|2|1|264 Soudan Ave; 266 Soudan Ave
+8973|77x6.7|1|1|265 Soudan Ave
+8913|87x6.1|1|1|267 Soudan Ave
+9627|129x5.4|2|0|268 Soudan Ave; 270 Soudan Ave
+8713|150x9.5|1|0|269 Soudan Ave
+9625|164x6.1|2|0|274 Soudan Ave; 276 Soudan Ave
+9623|142x5.9|2|0|278 Soudan Ave; 280 Soudan Ave
+8341|139x6.5|2|0|288 Soudan Ave; 290 Soudan Ave
+8348|136x6.5|2|0|292 Soudan Ave; 294 Soudan Ave
+8503|91x6.5|1|0|296 Soudan Ave
+8403|118x7.8|1|1|298 Soudan Ave
+8430|112x10.0|1|1|300 Soudan Ave
+8291|160x6.5|2|0|306 Soudan Ave; 308 Soudan Ave
+9770|128x8.1|2|0|309 Soudan Ave; 311 Soudan Ave
+8296|157x6.7|2|0|312 Soudan Ave; 314 Soudan Ave
+9776|151x7.3|2|0|313 Soudan Ave; 315 Soudan Ave
+8287|164x6.9|2|0|316 Soudan Ave; 318 Soudan Ave
+8315|148x6.6|2|0|317 Soudan Ave; 319 Soudan Ave
+9775|102x6.9|1|1|321 Soudan Ave
+8262|189x6.8|2|1|323 Soudan Ave; 325 Soudan Ave
+13690|57x3.7|1|0|~323 Soudan Ave
+8329|142x8.9|2|0|326 Soudan Ave; 328 Soudan Ave
+8345|137x6.1|2|0|330 Soudan Ave; 332 Soudan Ave
+8368|128x6.6|1|1|335 Soudan Ave
+8347|136x6.3|2|0|336 Soudan Ave; 334 Soudan Ave
+8303|153x7.2|2|0|338 Soudan Ave; 340 Soudan Ave
+8346|137x7.7|1|1|339 Soudan Ave
+8421|113x8.2|1|0|342 Soudan Ave
+8436|110x8.2|1|1|343 Soudan Ave
+8521|85x5.4|1|0|344 Soudan Ave
+8390|122x8.2|1|0|347 Soudan Ave
+8533|82x6.3|1|1|349 Soudan Ave
+8381|125x6.1|2|0|350 Soudan Ave; 348 Soudan Ave
+8380|125x6.2|1|2|353 Soudan Ave
+9659|79x10.7|1|0|354 Soudan Ave
+8428|112x6.9|2|0|356 Soudan Ave; 358 Soudan Ave
+9771|117x8.4|1|1|357 Soudan Ave
+8568|74x9.2|1|0|361 Soudan Ave
+8353|134x9.0|1|0|363 Soudan Ave
+8034|88x6.1|1|0|364 Soudan Ave
+7904|103x8.8|1|0|366 Soudan Ave
+9777|73x7.5|1|0|367 Soudan Ave
+7640|132x6.4|2|0|368 Soudan Ave; 370 Soudan Ave
+8608|59x8.3|1|0|369 Soudan Ave
+8307|152x6.3|2|0|371 Soudan Ave; 373 Soudan Ave
+7666|128x6.3|2|0|372 Soudan Ave; 374 Soudan Ave
+7891|104x5.4|1|0|376 Soudan Ave
+8586|70x7.7|1|0|377 Soudan Ave; 379 Soudan Ave
+8553|78x9.3|1|0|381 Soudan Ave
+7796|116x7.0|1|0|384 Soudan Ave
+9766|108x6.8|1|0|385 Soudan Ave
+8379|125x7.2|2|0|387 Soudan Ave; 389 Soudan Ave
+8511|89x6.7|1|0|391 Soudan Ave
+8606|60x6.2|1|0|395 Soudan Ave
+9768|119x9.2|1|0|397 Soudan Ave
+9767|119x9.2|1|1|399 Soudan Ave
+7789|117x7.8|2|0|400 Soudan Ave; 402 Soudan Ave
+9769|122x9.5|1|1|403 Soudan Ave
+8065|84x5.6|2|1|404 Soudan Ave
+8124|76x6.3|1|1|406 Soudan Ave
+9764|124x8.8|1|1|407 Soudan Ave
+8007|92x6.3|1|0|408 Soudan Ave
+9677|109x7.3|1|0|410 Soudan Ave
+7659|129x8.3|1|1|412 Soudan Ave
+8422|113x8.2|1|2|413 Soudan Ave
+8427|112x7.9|1|1|415 Soudan Ave
+7928|100x7.2|1|1|418 Soudan Ave
+8283|166x6.7|2|0|419 Soudan Ave; 421 Soudan Ave
+8017|90x6.6|1|0|420 Soudan Ave
+9695|112x7.9|1|0|438 Soudan Ave
+7557|145x9.1|2|1|439 Soudan Ave; 437 Soudan Ave
+9692|109x8.2|2|1|440A Soudan Ave; 440B Soudan Ave
+8056|86x9.0|1|1|441 Soudan Ave
+9687|122x8.1|1|1|442 Soudan Ave
+7699|126x7.6|1|1|443 Soudan Ave
+9699|125x8.6|1|1|444 Soudan Ave
+8122|76x6.1|1|1|445 Soudan Ave
+7522|153x6.5|2|1|446 Soudan Ave; 448 Soudan Ave
+8059|85x10.0|1|1|447 Soudan Ave
+8052|86x9.8|1|1|449 Soudan Ave
+8098|80x8.7|1|0|450 Soudan Ave
+7677|128x5.9|2|0|452 Soudan Ave; 454 Soudan Ave
+8025|89x6.9|1|0|453 Soudan Ave
+7638|132x8.3|1|0|455 Soudan Ave
+7888|104x7.8|1|0|457 Soudan Ave
+9760|124x8.2|1|0|459 Soudan Ave
+7894|103x6.6|1|0|460 Soudan Ave
+9744|116x5.9|1|1|461 Soudan Ave
+7999|93x5.5|1|1|465 Soudan Ave
+7919|101x7.6|1|1|467 Soudan Ave
+9752|112x7.6|1|1|469 Soudan Ave
+7876|106x7.7|1|1|479 Soudan Ave
+8210|65x6.0|1|1|483 Soudan Ave
+7581|142x4.7|2|1|484 Soudan Ave; 486 Soudan Ave
+8126|75x8.6|1|0|487 Soudan Ave
+9682|156x5.5|3|2|488 Soudan Ave; 490 Soudan Ave
+7565|144x4.2|3|1|492 Soudan Ave; 494 Soudan Ave
+7585|142x10.2|2|0|496 Soudan Ave; 498 Soudan Ave
+8019|90x7.4|1|0|497 Soudan Ave
+7761|120x8.4|1|0|500 Soudan Ave
+7976|95x6.5|1|0|501 Soudan Ave
+7957|97x6.3|2|0|504 Soudan Ave
+7858|108x7.0|2|0|506 Soudan Ave; 508 Soudan Ave
+7914|102x6.7|1|1|507 Soudan Ave
+7810|114x7.1|2|1|510 Soudan Ave; 512 Soudan Ave
+9739|155x6.0|2|1|511 Soudan Ave; 513 Soudan Ave
+7635|134x9.4|2|1|514 Soudan Ave; 516 Soudan Ave
+7710|125x6.6|1|1|515 Soudan Ave
+8055|86x6.4|1|1|517 Soudan Ave
+8142|74x6.0|1|1|519 Soudan Ave
+9748|62x8.5|1|1|523 Soudan Ave
+8092|80x7.9|1|1|525 Soudan Ave
+8035|88x6.8|2|0|527 Soudan Ave
+8069|84x7.1|1|0|531 Soudan Ave
+7990|93x6.7|2|1|533 Soudan Ave
+8000|92x6.4|1|1|535 Soudan Ave
+8087|81x6.5|2|1|537 Soudan Ave
+9740|127x8.7|2|2|541 Soudan Ave
+7721|124x8.2|2|1|545 Soudan Ave
+7499|157x6.4|2|0|547 Soudan Ave; 549 Soudan Ave
+9742|174x6.4|2|0|551 Soudan Ave; 553 Soudan Ave
+8159|72x6.6|2|0|555 Soudan Ave
+9743|151x6.6|2|0|563 Soudan Ave; 565 Soudan Ave
+7678|128x7.8|2|0|569 Soudan Ave; 571 Soudan Ave
+7546|147x6.5|2|0|573 Soudan Ave; 575 Soudan Ave
+8144|74x8.8|1|0|579 Soudan Ave
+8123|76x11.2|1|0|581 Soudan Ave
+7851|108x9.3|2|1|585 Soudan Ave
+9741|117x8.2|1|0|593 Soudan Ave
+7812|113x6.7|2|0|599 Soudan Ave; 601 Soudan Ave
+4260|104x7.3|1|0|30 St Clements Ave
+4195|112x8.0|1|0|34 St Clements Ave
+4393|85x5.8|1|0|38 St Clements Ave
+6565|98x5.6|1|1|42 St Clements Ave
+6573|87x6.0|1|1|46 St Clements Ave
+6563|147x7.9|1|0|50 St Clements Ave
+7222|143x7.8|1|0|75A St Clements Ave; 75 St Clements Ave
+4086|129x6.7|1|0|79 St Clements Ave
+3890|180x7.3|1|1|83 St Clements Ave
+4210|110x6.1|1|1|87 St Clements Ave
+6557|132x8.8|1|1|104 St Clements Ave
+4105|125x6.0|1|1|105 St Clements Ave
+6532|96x6.3|1|1|106 St Clements Ave
+4267|102x6.7|1|1|107 St Clements Ave
+6539|87x6.5|1|1|108 St Clements Ave
+4386|86x6.3|1|1|110 St Clements Ave
+4176|114x7.4|1|0|111 St Clements Ave
+4270|102x5.4|1|1|112 St Clements Ave
+4390|86x6.3|1|1|114 St Clements Ave
+4219|109x7.3|1|0|115 St Clements Ave
+4320|95x6.4|1|1|116 St Clements Ave
+4229|107x7.4|1|1|117 St Clements Ave
+4241|106x7.3|1|1|118 St Clements Ave
+4263|103x7.3|1|1|119 St Clements Ave
+6538|101x5.7|1|0|120 St Clements Ave
+4303|98x6.4|1|0|121 St Clements Ave
+4396|85x6.7|1|0|123 St Clements Ave
+4214|109x8.1|1|0|125 St Clements Ave
+4244|105x4.5|1|1|127 St Clements Ave
+4117|124x6.0|1|1|129 St Clements Ave
+4215|109x8.2|1|0|132 St Clements Ave
+4311|97x9.3|1|1|136 St Clements Ave
+4251|104x8.5|1|2|138 St Clements Ave
+4149|118x6.5|1|1|140 St Clements Ave
+4398|84x6.4|1|0|150 St Clements Ave
+4246|105x9.7|1|1|151 St Clements Ave
+4262|103x7.8|1|1|153 St Clements Ave
+4274|101x8.5|1|1|154 St Clements Ave
+4187|112x8.1|1|1|155 St Clements Ave
+4177|113x8.7|1|1|156 St Clements Ave
+4145|119x7.8|1|1|157 St Clements Ave
+4370|89x6.2|1|1|160 St Clements Ave
+3864|192x6.7|2|0|163 St Clements Ave; 165 St Clements Ave
+4169|114x7.0|1|1|164 St Clements Ave
+3871|190x7.1|2|0|167 St Clements Ave; 169 St Clements Ave
+6556|121x6.4|1|0|168 St Clements Ave
+4467|65x10.1|1|0|171 St Clements Ave
+3950|158x7.3|2|0|172 St Clements Ave; 170 St Clements Ave
+4255|104x8.0|1|1|175 St Clements Ave
+4417|81x6.7|1|1|176 St Clements Ave
+4258|104x9.9|1|1|177 St Clements Ave
+4058|134x7.6|1|1|178 St Clements Ave
+4040|138x9.8|1|0|207 St Clements Ave
+4026|141x8.9|1|0|209 St Clements Ave
+4049|136x8.5|1|0|211 St Clements Ave
+3994|150x5.2|1|1|213 St Clements Ave
+4248|105x7.2|1|0|215 St Clements Ave
+4175|114x8.2|1|1|217 St Clements Ave
+4130|122x7.3|1|0|221 St Clements Ave
+4010|145x5.8|1|1|222 St Clements Ave
+4097|127x7.3|1|0|223 St Clements Ave
+4029|141x7.8|1|1|224 St Clements Ave
+4205|110x7.3|1|0|226 St Clements Ave
+4021|143x7.6|1|0|231 St Clements Ave
+6517|169x7.4|1|0|237 St Clements Ave
+4036|139x7.2|1|0|238 St Clements Ave
+4045|137x9.3|1|0|247 St Clements Ave
+4141|120x9.9|1|0|253 St Clements Ave
+6507|103x6.6|1|0|258 St Clements Ave
+4408|83x9.2|1|1|259 St Clements Ave
+4441|76x5.3|1|1|260 St Clements Ave
+4418|81x5.9|1|1|261 St Clements Ave
+4400|84x8.0|1|1|262 St Clements Ave
+6493|97x6.6|1|1|263 St Clements Ave
+4450|74x9.4|1|1|264 St Clements Ave
+6510|135x5.4|1|1|265 St Clements Ave
+4373|88x7.8|1|1|266 St Clements Ave
+6500|102x6.3|1|1|267 St Clements Ave
+4372|88x5.5|1|1|268 St Clements Ave
+4342|92x7.9|1|1|269 St Clements Ave
+4423|80x6.0|1|1|270 St Clements Ave
+4331|93x6.1|1|1|271 St Clements Ave
+4333|93x5.5|1|1|272 St Clements Ave
+4159|116x6.2|1|1|273 St Clements Ave
+4218|109x5.5|1|1|274 St Clements Ave
+4292|100x6.0|1|1|275 St Clements Ave
+4154|117x6.1|2|1|276 St Clements Ave
+4275|101x5.6|1|1|277 St Clements Ave
+6491|111x6.5|1|1|278 St Clements Ave
+4382|87x6.3|1|1|279 St Clements Ave
+5186|98x5.5|2|1|280 St Clements Ave
+4302|98x9.3|1|1|281 St Clements Ave
+5022|109x5.3|1|1|282 St Clements Ave
+4354|91x10.7|1|1|283 St Clements Ave
+5065|106x5.5|2|1|284 St Clements Ave
+4348|92x8.2|1|1|285 St Clements Ave
+5282|93x5.6|1|1|286 St Clements Ave
+5318|91x6.5|1|1|287 St Clements Ave
+5590|77x6.5|1|1|288 St Clements Ave
+5249|95x6.3|1|1|289 St Clements Ave
+5294|93x6.6|1|1|290 St Clements Ave
+5149|101x6.0|1|1|291 St Clements Ave
+5054|107x6.5|2|1|292 St Clements Ave
+5231|96x6.0|1|1|293 St Clements Ave
+4947|114x6.8|1|1|294 St Clements Ave
+5051|107x6.0|1|1|295 St Clements Ave
+6489|122x6.6|2|1|296 St Clements Ave
+5414|86x7.1|1|1|297 St Clements Ave
+6504|75x3.8|1|1|298 St Clements Ave
+5220|97x8.5|1|1|299 St Clements Ave
+5507|81x6.7|2|1|300 St Clements Ave
+5154|100x6.1|1|1|301 St Clements Ave
+5283|93x5.8|1|1|302 St Clements Ave
+4964|113x5.9|1|1|303 St Clements Ave
+5280|93x5.4|1|1|304 St Clements Ave
+4859|121x6.5|1|1|305 St Clements Ave
+5219|97x6.8|1|1|306 St Clements Ave
+5204|97x5.9|1|1|307 St Clements Ave
+5616|74x6.5|1|1|308 St Clements Ave
+6488|129x6.5|1|1|309 St Clements Ave
+4889|119x6.3|1|1|310 St Clements Ave
+6513|94x6.3|1|1|313 St Clements Ave
+5366|89x6.6|2|1|314 St Clements Ave
+4836|123x5.8|1|1|315 St Clements Ave
+4819|125x5.1|1|1|317 St Clements Ave
+5097|104x6.5|1|1|318 St Clements Ave
+4974|112x5.9|1|1|319 St Clements Ave
+5419|86x8.8|1|1|321 St Clements Ave
+5558|79x6.3|1|1|322 St Clements Ave
+4833|124x8.9|1|1|323 St Clements Ave
+5083|105x7.4|1|1|324 St Clements Ave
+5315|91x11.2|1|1|325 St Clements Ave
+5599|76x6.2|1|1|326 St Clements Ave
+4841|123x6.2|1|1|327 St Clements Ave
+5652|64x6.4|1|1|328 St Clements Ave
+5544|80x5.0|1|1|329 St Clements Ave
+6495|108x7.2|2|1|330 St Clements Ave
+6487|82x8.6|1|1|331 St Clements Ave
+6512|110x8.2|1|1|332 St Clements Ave
+6502|107x6.0|1|1|333 St Clements Ave
+5246|95x7.7|2|1|334 St Clements Ave
+5034|108x6.4|1|0|335 St Clements Ave
+5501|82x6.2|1|1|336 St Clements Ave
+4832|124x6.8|1|0|337 St Clements Ave; 339 St Clements Ave
+5620|73x6.2|1|1|338 St Clements Ave
+4608|169x5.9|1|1|340 St Clements Ave; 1161 Avenue Rd
+4937|115x7.8|1|0|370 St Clements Ave
+4697|141x8.9|1|0|374 St Clements Ave
+4894|118x7.1|2|1|376 St Clements Ave
+4655|149x7.3|1|1|378 St Clements Ave
+4647|151x6.8|1|1|380 St Clements Ave
+5080|105x6.7|1|1|382 St Clements Ave
+4725|136x7.1|1|0|384 St Clements Ave
+4746|134x6.2|1|0|386 St Clements Ave
+6448|145x7.0|1|0|388 St Clements Ave
+4907|117x6.7|1|0|390 St Clements Ave
+13606|161x3.3|1|0|~391 St Clements Ave
+5039|108x6.2|1|0|392 St Clements Ave
+4999|111x6.5|1|0|394 St Clements Ave
+6447|140x6.4|1|1|396 St Clements Ave
+5348|90x7.8|1|1|397 St Clements Ave
+6452|109x6.6|1|1|398 St Clements Ave
+5310|92x7.0|1|1|399 St Clements Ave
+4994|111x6.3|1|0|400 St Clements Ave
+5275|94x7.3|1|1|401 St Clements Ave
+6451|130x7.7|1|0|402 St Clements Ave
+5187|98x6.2|1|1|403 St Clements Ave
+4770|131x5.6|1|0|404 St Clements Ave
+5389|88x6.6|1|1|405 St Clements Ave
+4761|132x6.1|1|0|406 St Clements Ave
+5232|96x6.3|1|1|407 St Clements Ave
+4742|134x6.1|1|0|408 St Clements Ave
+5214|97x6.3|1|1|409 St Clements Ave
+4967|113x6.5|1|0|410 St Clements Ave
+5015|110x6.8|1|1|411 St Clements Ave
+5213|97x6.4|1|0|412 St Clements Ave
+6437|129x7.0|1|1|413 St Clements Ave
+5224|97x7.6|1|1|414 St Clements Ave
+5253|95x8.4|1|1|415 St Clements Ave
+5293|93x10.5|1|1|416 St Clements Ave
+5353|90x9.1|1|1|417 St Clements Ave
+4934|116x6.9|1|1|418 St Clements Ave
+4896|118x7.4|1|1|419 St Clements Ave
+5236|96x6.6|1|1|420 St Clements Ave
+5291|93x7.7|1|1|421 St Clements Ave
+5352|90x6.5|1|1|422 St Clements Ave
+5262|95x8.9|1|1|423 St Clements Ave
+5221|97x6.4|1|1|424 St Clements Ave
+4891|118x6.1|1|1|425 St Clements Ave
+5377|88x7.0|1|1|426 St Clements Ave
+5344|90x6.4|1|1|427 St Clements Ave
+5581|78x6.2|1|1|428 St Clements Ave
+5137|102x6.4|1|1|429 St Clements Ave
+5579|78x6.5|1|1|430 St Clements Ave
+5511|81x6.1|1|1|431 St Clements Ave
+5603|76x6.6|1|1|432 St Clements Ave
+5498|82x6.1|1|1|433 St Clements Ave
+5578|78x6.5|1|1|434 St Clements Ave
+5499|82x6.1|1|1|435 St Clements Ave
+6421|120x5.9|1|1|436 St Clements Ave
+5466|84x5.7|1|1|437 St Clements Ave
+6417|112x6.3|1|1|438 St Clements Ave
+5370|89x6.7|1|1|439 St Clements Ave
+6414|86x6.5|1|1|440 St Clements Ave
+6442|108x8.0|1|1|441 St Clements Ave
+5436|85x6.3|1|1|442 St Clements Ave
+6440|113x8.2|1|1|443 St Clements Ave
+5116|103x7.9|1|1|445 St Clements Ave
+5580|78x6.4|1|1|446 St Clements Ave
+5037|108x6.2|1|1|447 St Clements Ave
+5556|79x6.8|1|1|448 St Clements Ave
+6432|131x6.3|1|0|449 St Clements Ave
+5561|79x6.8|1|1|450 St Clements Ave
+5185|99x6.2|1|1|451 St Clements Ave
+5557|79x12.1|1|1|452 St Clements Ave
+6439|128x6.9|1|1|455 St Clements Ave
+5164|100x10.3|1|1|456 St Clements Ave
+5303|92x6.0|1|1|457 St Clements Ave
+5576|78x6.5|1|1|458 St Clements Ave
+5297|93x6.2|1|1|459 St Clements Ave
+5292|93x6.4|1|1|460 St Clements Ave
+5045|107x6.6|1|1|461 St Clements Ave
+5286|93x7.0|1|1|462 St Clements Ave
+5242|96x6.1|1|1|463 St Clements Ave
+5252|95x6.6|1|1|464 St Clements Ave
+4901|117x6.5|1|1|465 St Clements Ave
+5276|94x6.5|1|1|466 St Clements Ave
+5340|90x6.3|1|1|467 St Clements Ave
+6418|113x5.7|2|1|468 St Clements Ave
+4918|117x6.6|1|1|469 St Clements Ave
+5289|93x6.0|1|2|470 St Clements Ave
+4981|111x6.5|1|0|473 St Clements Ave
+11598|62x7.2|1|0|1 St Hilda's Ave
+13180|93x5.8|1|0|3 St Hilda's Ave
+11575|96x5.9|1|0|7 St Hilda's Ave
+11462|161x4.6|1|0|8 St Hilda's Ave
+11589|90x7.2|1|0|10 St Hilda's Ave
+11587|91x5.4|1|0|11 St Hilda's Ave
+11529|123x5.5|1|0|12 St Hilda's Ave
+13179|106x7.8|1|1|14 St Hilda's Ave
+11580|93x6.0|1|0|15 St Hilda's Ave
+13175|142x8.1|1|2|16 St Hilda's Ave
+13178|128x4.9|1|1|18 St Hilda's Ave
+11570|101x6.0|1|0|19 St Hilda's Ave
+11554|110x7.1|1|0|20 St Hilda's Ave
+11552|111x6.5|1|0|22 St Hilda's Ave
+11560|107x7.4|1|0|24 St Hilda's Ave
+11597|80x6.7|1|0|26 St Hilda's Ave
+11551|111x6.3|1|0|28 St Hilda's Ave
+11571|99x6.0|1|0|29 St Hilda's Ave
+11593|85x6.7|1|0|30 St Hilda's Ave
+13171|117x6.7|1|0|31 St Hilda's Ave
+11595|83x6.4|1|0|32 St Hilda's Ave
+13172|104x6.6|1|0|33 St Hilda's Ave
+11572|98x6.3|1|0|35 St Hilda's Ave
+11548|112x7.7|1|0|36 St Hilda's Ave; 34 St Hilda's Ave
+11573|98x5.9|1|0|37 St Hilda's Ave
+11565|105x6.5|1|0|38 St Hilda's Ave
+11581|93x6.7|1|0|39 St Hilda's Ave
+11582|93x6.4|1|0|40 St Hilda's Ave
+11541|118x10.0|1|1|41 St Hilda's Ave
+11584|92x6.5|1|0|42 St Hilda's Ave
+11527|124x9.5|1|1|43 St Hilda's Ave
+12497|172x5.9|1|0|1 Stibbard Ave
+12615|110x6.5|1|1|2 Stibbard Ave
+12536|139x5.9|1|1|4 Stibbard Ave
+12547|135x7.3|1|0|5 Stibbard Ave
+13191|102x6.4|1|1|6 Stibbard Ave
+12519|153x7.1|1|0|7 Stibbard Ave
+13192|113x6.9|1|1|10 Stibbard Ave
+13019|96x9.2|1|1|11 Stibbard Ave
+12578|122x5.6|1|0|12 Stibbard Ave
+13200|144x6.5|1|1|16 Stibbard Ave
+12592|118x5.4|1|0|39 Stibbard Ave
+12522|150x6.1|1|0|40 Stibbard Ave
+12997|180x6.5|1|0|41 Stibbard Ave
+13675|67x4.2|1|0|~44 Stibbard Ave
+13034|133x7.9|1|0|45 Stibbard Ave
+13033|101x9.5|1|1|47 Stibbard Ave
+13031|114x7.4|1|1|51 Stibbard Ave
+12995|120x6.6|1|0|56 Stibbard Ave
+12463|208x6.4|2|0|57 Stibbard Ave; 55 Stibbard Ave
+13005|101x7.0|1|1|58 Stibbard Ave
+13016|87x6.2|1|0|59 Stibbard Ave
+13003|127x6.3|1|1|63 Stibbard Ave
+13021|123x7.3|1|1|65 Stibbard Ave
+12543|137x6.5|1|0|67 Stibbard Ave
+12462|209x7.1|2|0|72 Stibbard Ave; 70 Stibbard Ave
+12469|199x7.0|2|0|74 Stibbard Ave; 78 Stibbard Ave
+12991|157x7.1|1|0|77 Stibbard Ave
+12526|147x6.3|1|0|81 Stibbard Ave
+12598|116x10.1|1|0|82 Stibbard Ave
+12992|145x6.6|1|0|85 Stibbard Ave
+13024|172x7.2|1|0|90 Stibbard Ave
+12587|120x7.3|1|0|97 Stibbard Ave
+13022|142x6.6|1|0|99 Stibbard Ave
+12534|140x6.7|1|0|100 Stibbard Ave
+13002|119x7.3|1|1|103 Stibbard Ave
+12996|113x6.6|1|1|107 Stibbard Ave
+13028|134x7.5|1|1|111 Stibbard Ave
+12508|160x7.0|1|0|112 Stibbard Ave
+13006|110x6.0|1|1|115 Stibbard Ave
+13007|108x6.2|1|1|119 Stibbard Ave
+12523|149x6.7|1|0|120 Stibbard Ave
+13008|87x6.2|1|1|123 Stibbard Ave
+13009|100x6.4|1|1|127 Stibbard Ave
+12593|118x7.6|1|0|128 Stibbard Ave
+13025|97x6.3|1|2|129 Stibbard Ave
+12613|110x7.6|1|1|130 Stibbard Ave
+13010|82x6.2|1|1|131 Stibbard Ave
+12606|112x6.9|1|0|133 Stibbard Ave
+12550|132x7.9|1|1|134 Stibbard Ave
+12071|115x9.3|1|0|144 Stibbard Ave
+12983|135x7.4|1|0|148 Stibbard Ave
+12004|126x7.4|1|0|152 Stibbard Ave
+12287|88x8.8|1|0|156 Stibbard Ave
+12283|88x6.6|1|0|159 Stibbard Ave
+11934|140x6.0|2|0|161 Stibbard Ave; 163 Stibbard Ave
+11889|156x3.7|1|1|164 Stibbard Ave
+11954|136x6.1|2|0|165 Stibbard Ave; 167 Stibbard Ave
+12982|131x10.4|1|1|166 Stibbard Ave
+11984|131x5.9|1|0|169 Stibbard Ave
+13168|140x9.0|1|0|171 Stibbard Ave
+12979|157x6.4|1|0|174 Stibbard Ave
+12164|105x7.0|1|1|176 Stibbard Ave
+12262|92x6.6|1|0|177 Stibbard Ave
+12089|113x6.3|1|1|181 Stibbard Ave
+12109|111x7.4|1|1|191 Stibbard Ave
+12000|127x7.0|1|1|195 Stibbard Ave
+12977|149x9.6|1|1|199 Stibbard Ave
+12960|129x9.8|1|1|201 Stibbard Ave
+12332|81x8.4|1|1|202 Stibbard Ave
+12192|102x7.1|1|0|204 Stibbard Ave
+12980|117x6.7|1|0|208 Stibbard Ave
+12066|116x7.5|1|0|210 Stibbard Ave
+12981|128x7.2|1|1|212 Stibbard Ave
+12984|137x8.0|1|1|216 Stibbard Ave
+12110|110x6.4|1|0|219 Stibbard Ave
+11824|190x3.7|1|0|220 Stibbard Ave
+12017|124x6.8|1|0|221 Stibbard Ave
+6901|161x6.7|1|0|10 Strathallan Blvd
+6862|142x5.8|1|0|14 Strathallan Blvd
+6875|171x5.8|1|0|19 Strathallan Blvd
+3593|150x7.9|1|0|23 Strathallan Blvd
+6863|105x6.2|1|0|24 Strathallan Blvd
+6869|183x6.9|1|0|29 Strathallan Blvd
+6870|170x7.3|1|0|33 Strathallan Blvd
+3675|115x6.8|1|0|39 Strathallan Blvd
+3502|223x6.6|1|0|45 Strathallan Blvd
+11376|205x6.7|1|0|1 Strathgowan Ave
+11549|112x9.3|1|0|3 Strathgowan Ave
+11444|171x6.7|2|0|18 Strathgowan Ave; 16 Strathgowan Ave
+11407|187x7.0|2|0|28 Strathgowan Ave; 30 Strathgowan Ave
+13673|383x3.8|7|0|~28 Strathgowan Ave
+11435|175x6.5|2|0|32 Strathgowan Ave; 34 Strathgowan Ave
+11410|186x7.2|2|0|40 Strathgowan Ave; 42 Strathgowan Ave
+11557|108x10.7|1|0|54 Strathgowan Ave
+11514|130x9.4|1|1|61 Strathgowan Ave
+11576|96x8.5|1|1|63 Strathgowan Ave
+11583|92x6.6|1|0|65 Strathgowan Ave
+11577|96x6.6|1|0|67 Strathgowan Ave
+11535|121x9.1|1|0|69 Strathgowan Ave
+2160|192x7.1|1|0|2 Tarlton Rd
+1068|131x7.6|1|0|3 Tarlton Rd
+1196|95x6.7|2|0|6 Tarlton Rd
+2700|107x6.6|2|0|8 Tarlton Rd
+2161|104x7.4|1|0|9 Tarlton Rd
+2687|132x6.1|1|0|11 Tarlton Rd
+1111|116x8.4|1|1|12 Tarlton Rd
+1141|109x5.5|1|1|14 Tarlton Rd
+2697|112x6.1|2|0|16 Tarlton Rd
+2689|125x6.6|1|1|18 Tarlton Rd
+1865|154x7.1|1|0|19 Tarlton Rd
+1863|149x6.2|1|1|20 Tarlton Rd
+1869|143x7.4|2|0|21 Tarlton Rd
+1164|104x6.5|2|1|22 Tarlton Rd
+1065|132x6.8|1|0|23 Tarlton Rd
+1868|154x6.5|1|1|24 Tarlton Rd
+1018|152x7.3|1|0|25 Tarlton Rd
+1116|115x6.2|1|0|26 Tarlton Rd
+1074|128x6.2|1|1|28 Tarlton Rd
+1874|135x6.1|1|0|29 Tarlton Rd
+1872|146x5.7|2|1|30 Tarlton Rd
+1866|96x7.9|1|0|31 Tarlton Rd
+1192|97x7.0|1|0|32 Tarlton Rd
+1875|145x7.7|1|0|33 Tarlton Rd
+1011|154x7.0|1|0|34 Tarlton Rd
+1122|114x6.3|2|0|35 Tarlton Rd
+962|168x5.4|1|0|36 Tarlton Rd
+1149|107x7.0|2|0|37 Tarlton Rd
+1248|75x4.8|1|0|39 Tarlton Rd
+1071|129x8.9|1|0|40 Tarlton Rd
+1151|107x5.2|1|0|42 Tarlton Rd
+9644|71x7.3|1|0|17 Taunton Rd
+8350|135x6.7|2|0|18 Taunton Rd; 16 Taunton Rd
+9639|133x5.9|2|0|21 Taunton Rd; 19 Taunton Rd
+8361|131x7.0|2|0|22 Taunton Rd; 24 Taunton Rd
+8587|70x5.7|1|0|23 Taunton Rd
+8552|78x6.9|1|0|25 Taunton Rd
+8349|136x6.4|2|0|30 Taunton Rd; 28 Taunton Rd
+8609|57x7.0|1|1|31 Taunton Rd
+9622|106x7.4|1|1|34 Taunton Rd
+8375|127x6.9|2|1|35 Taunton Rd; 33 Taunton Rd
+9631|97x7.1|1|1|36 Taunton Rd
+8610|57x7.4|1|1|37 Taunton Rd
+8532|82x7.2|1|1|38 Taunton Rd
+8378|125x7.4|1|1|39 Taunton Rd
+9629|118x6.9|1|1|40 Taunton Rd
+8409|117x7.7|1|0|42 Taunton Rd
+9642|82x8.2|1|1|45 Taunton Rd
+8386|123x7.1|1|0|46 Taunton Rd
+8442|109x7.0|1|1|47 Taunton Rd
+9648|139x6.7|2|0|51 Taunton Rd; 49 Taunton Rd
+9628|158x7.0|2|0|54 Taunton Rd; 56 Taunton Rd
+9641|139x5.6|2|0|55 Taunton Rd; 57 Taunton Rd
+9630|118x7.8|2|0|58 Taunton Rd; 60 Taunton Rd
+8328|142x7.2|2|0|64 Taunton Rd; 66 Taunton Rd
+9646|140x8.4|1|0|69 Taunton Rd
+9624|152x6.1|2|0|72 Taunton Rd; 70 Taunton Rd
+9643|113x9.3|1|1|73 Taunton Rd
+8461|103x7.2|1|1|76 Taunton Rd
+8472|101x6.9|1|1|78 Taunton Rd
+8343|137x9.3|2|1|95 Taunton Rd; 93 Taunton Rd
+10243|175x6.9|1|1|4 Thurloe Ave; 118 Belsize Dr
+10074|113x5.7|1|0|6 Thurloe Ave; 8 Thurloe Ave
+10077|138x7.1|1|1|10 Thurloe Ave
+8789|116x7.1|1|1|14 Thurloe Ave
+10067|93x5.5|1|0|15 Thurloe Ave
+8926|84x6.5|1|0|16 Thurloe Ave
+10069|83x7.8|1|1|18 Thurloe Ave
+9975|209x5.9|2|0|40 Thurston Rd; 42 Thurston Rd
+8228|60x7.5|1|1|46 Thurston Rd
+8187|68x6.7|1|1|48 Thurston Rd
+7419|205x6.0|2|0|50 Thurston Rd; 52 Thurston Rd
+7559|145x5.6|2|0|54 Thurston Rd; 56 Thurston Rd
+8432|111x7.9|1|0|8 Tilson Rd
+8455|106x6.7|1|0|9 Tilson Rd
+8259|194x6.5|2|0|10 Tilson Rd; 12 Tilson Rd
+10021|109x6.7|1|1|11 Tilson Rd
+8544|80x6.8|1|1|13 Tilson Rd
+8571|73x5.5|1|1|15 Tilson Rd
+8493|93x6.0|1|1|17 Tilson Rd
+8265|188x7.0|2|0|18 Tilson Rd; 20 Tilson Rd
+10013|79x6.3|1|1|19 Tilson Rd
+10019|74x9.4|1|1|21 Tilson Rd
+8264|189x6.4|2|0|22 Tilson Rd; 24 Tilson Rd
+10014|73x7.8|1|1|23 Tilson Rd
+8582|71x5.8|1|1|25 Tilson Rd
+8517|87x6.9|1|0|26 Tilson Rd
+8578|71x6.2|1|1|27 Tilson Rd
+10010|120x7.0|1|0|28 Tilson Rd
+10020|119x7.7|1|1|29 Tilson Rd
+10018|97x4.5|1|0|30 Tilson Rd
+8574|72x7.8|1|1|31 Tilson Rd
+10022|125x6.8|1|1|32 Tilson Rd
+8583|71x6.3|1|1|33 Tilson Rd
+10009|127x8.1|1|1|34 Tilson Rd
+8441|109x9.3|1|1|35 Tilson Rd
+8445|108x7.8|1|1|37 Tilson Rd
+8602|65x7.0|1|1|39 Tilson Rd
+8134|75x7.7|1|1|41 Tilson Rd
+7756|121x6.7|1|0|48 Tilson Rd
+9999|117x5.8|1|1|50 Tilson Rd
+9989|106x6.4|1|1|52 Tilson Rd
+9991|132x7.0|1|1|54 Tilson Rd
+7987|93x4.4|1|0|55 Tilson Rd
+9992|126x7.7|1|1|56 Tilson Rd
+8073|83x5.8|1|1|57 Tilson Rd
+7727|124x8.0|1|0|58 Tilson Rd
+9993|119x7.6|1|1|59 Tilson Rd
+7831|111x5.2|1|0|61 Tilson Rd
+7603|139x6.3|2|0|63 Tilson Rd; 65 Tilson Rd
+9995|90x6.2|1|0|64 Tilson Rd
+8095|80x10.5|1|0|66 Tilson Rd
+10005|133x5.8|1|1|73 Tilson Rd
+425|115x8.2|1|0|87 Tranmer Ave
+2533|176x6.2|1|0|88 Tranmer Ave
+596|89x6.0|1|0|89 Tranmer Ave
+354|125x8.2|1|0|91 Tranmer Ave
+2525|214x6.8|1|1|106 Tranmer Ave
+10163|94x7.2|1|1|3 Tullis Dr
+10181|133x6.4|1|1|5 Tullis Dr
+10162|132x6.8|1|0|7 Tullis Dr
+8755|131x6.2|1|0|11 Tullis Dr
+8763|127x6.2|1|1|15 Tullis Dr
+10143|84x6.5|1|1|17 Tullis Dr
+8817|107x10.1|1|0|19 Tullis Dr
+10161|132x6.4|1|1|21 Tullis Dr
+8830|104x8.3|1|0|22A Tullis Dr; 22 Tullis Dr
+10180|93x6.4|1|1|23 Tullis Dr
+10179|111x6.3|1|1|25 Tullis Dr
+10160|96x7.8|2|1|29 Tullis Dr
+10177|153x5.7|2|0|40 Tullis Dr; 42 Tullis Dr
+8952|81x6.5|2|0|43 Tullis Dr; 45 Tullis Dr
+10185|117x5.7|2|0|46 Tullis Dr; 50 Tullis Dr; 44 Tullis Dr
+12200|101x7.0|1|0|1 Walder Ave
+12928|94x7.1|1|1|2 Walder Ave
+12214|99x6.4|1|1|3 Walder Ave
+12922|75x6.8|1|1|4 Walder Ave
+12179|102x4.8|1|1|5 Walder Ave
+12370|73x6.3|1|1|6 Walder Ave
+12927|83x6.4|1|2|8 Walder Ave
+12208|100x8.4|1|1|9 Walder Ave
+12938|109x7.5|1|1|10 Walder Ave
+12317|84x8.5|1|1|11 Walder Ave
+12925|150x8.4|1|0|12 Walder Ave
+12912|101x7.8|1|0|13 Walder Ave
+12934|100x11.7|1|1|15 Walder Ave
+12945|115x7.9|1|0|16 Walder Ave
+12933|126x8.0|1|0|18 Walder Ave
+12030|122x8.8|1|0|20 Walder Ave
+12910|60x7.6|1|1|21 Walder Ave
+12943|149x7.1|1|0|22 Walder Ave
+12921|78x5.9|1|1|23 Walder Ave
+12154|106x5.2|1|0|24 Walder Ave
+12260|92x6.1|1|2|25 Walder Ave
+12847|105x7.6|1|0|26 Walder Ave
+12046|120x6.1|1|1|27 Walder Ave
+12257|93x6.6|1|0|28 Walder Ave
+12248|95x5.4|1|0|29 Walder Ave
+12052|118x6.4|1|0|30 Walder Ave
+12833|127x10.4|1|1|31 Walder Ave
+12849|83x3.9|1|0|32 Walder Ave
+12842|124x9.2|1|1|33 Walder Ave
+12252|94x6.4|1|0|35 Walder Ave
+12251|95x6.7|1|0|37 Walder Ave
+12231|97x5.4|1|0|39 Walder Ave
+12136|108x6.8|1|0|40 Walder Ave
+12019|124x6.9|1|0|42 Walder Ave
+12009|126x6.5|1|0|45 Walder Ave
+12841|142x7.9|1|0|50 Walder Ave
+12141|107x8.1|1|1|51 Walder Ave
+12853|82x3.6|1|0|52 Walder Ave
+12829|138x6.4|1|1|53 Walder Ave
+12832|111x8.7|1|0|54 Walder Ave
+12236|96x10.3|1|1|55 Walder Ave
+12852|95x9.0|1|0|58 Walder Ave
+12851|95x9.0|1|0|60 Walder Ave
+12834|75x4.4|1|0|62 Walder Ave
+11942|139x6.5|1|1|72 Walder Ave
+12174|103x5.6|1|0|76 Walder Ave
+12159|105x6.4|1|0|78 Walder Ave
+1112|116x6.2|1|0|301 Warren Rd
+1170|102x7.7|1|0|303 Warren Rd
+1195|95x8.5|2|0|304 Warren Rd
+1184|98x6.6|1|0|305 Warren Rd
+1860|141x8.4|1|0|306 Warren Rd
+1859|133x6.6|2|0|307 Warren Rd
+1138|110x6.9|1|0|308 Warren Rd
+1199|94x6.0|1|0|309 Warren Rd
+1134|111x5.7|1|0|310 Warren Rd
+1079|126x5.7|1|0|311 Warren Rd
+1212|92x6.6|1|0|312 Warren Rd
+1862|145x7.6|1|0|314 Warren Rd
+1214|91x7.1|2|1|315 Warren Rd
+1101|119x5.5|1|1|317 Warren Rd
+1858|125x8.3|1|0|318 Warren Rd
+1232|86x7.4|1|0|320 Warren Rd
+1078|126x6.0|1|0|321 Warren Rd
+1064|133x6.4|1|0|322 Warren Rd
+2695|118x3.1|1|0|323 Warren Rd
+1095|121x6.3|1|0|324 Warren Rd
+2809|121x5.8|1|0|325 Warren Rd
+1207|93x6.8|1|0|326 Warren Rd
+1240|81x5.2|1|0|327 Warren Rd
+1213|92x6.1|1|0|328 Warren Rd
+2676|142x2.6|1|0|329 Warren Rd
+950|170x4.2|1|0|331 Warren Rd
+1467|133x7.2|1|0|4 Wilberton Rd
+1396|166x6.8|2|0|5 Wilberton Rd; 3 Wilberton Rd
+1479|129x8.8|1|0|6 Wilberton Rd
+2739|162x6.5|1|0|7 Wilberton Rd
+1432|147x7.5|1|0|8 Wilberton Rd
+1488|127x7.9|1|0|10 Wilberton Rd
+1472|131x4.7|1|1|12 Wilberton Rd
+1437|146x7.1|1|1|14 Wilberton Rd
+1495|124x6.7|1|0|15 Wilberton Rd
+1531|113x6.6|1|0|16 Wilberton Rd
+1464|134x7.7|1|0|17 Wilberton Rd
+1520|117x8.5|1|0|18 Wilberton Rd
+2772|110x6.1|1|0|19 Wilberton Rd
+1482|128x7.0|1|0|20 Wilberton Rd
+2774|109x4.9|1|0|21 Wilberton Rd
+1570|103x6.2|1|0|23 Wilberton Rd
+1582|99x8.7|1|0|~24 Wilberton Rd
+2781|91x6.4|1|0|25 Wilberton Rd
+1448|139x7.2|1|0|26 Wilberton Rd
+1443|143x9.6|1|0|27 Wilberton Rd
+1470|132x8.4|2|0|28A Wilberton Rd; 28 Wilberton Rd; 28B Wilberton Rd
+2786|82x6.9|1|0|29 Wilberton Rd
+2752|138x4.3|1|0|30 Wilberton Rd
+1541|111x7.4|1|0|31 Wilberton Rd
+1460|136x6.9|1|0|33 Wilberton Rd
+1486|127x6.6|1|0|35 Wilberton Rd
+10108|96x8.3|1|0|4 Wilfrid Ave
+8729|138x7.2|1|1|6 Wilfrid Ave
+8840|102x7.5|1|1|8 Wilfrid Ave
+8906|88x8.6|1|1|10 Wilfrid Ave
+8914|87x6.3|1|1|12 Wilfrid Ave
+10112|100x6.5|1|1|16 Wilfrid Ave
+10073|135x5.3|1|0|27 Wilfrid Ave
+8738|135x5.5|1|1|29 Wilfrid Ave
+10082|146x5.1|1|1|33 Wilfrid Ave
+10098|110x10.4|1|0|36 Wilfrid Ave
+10081|146x8.3|1|1|37 Wilfrid Ave
+4850|122x8.6|1|1|14 Willowbank Blvd
+4806|127x6.6|1|1|15 Willowbank Blvd
+4758|132x6.0|1|1|16 Willowbank Blvd
+5182|99x6.3|1|1|17 Willowbank Blvd
+4783|130x6.2|1|0|18 Willowbank Blvd
+5139|101x7.1|1|0|19 Willowbank Blvd
+4724|136x9.9|1|0|20 Willowbank Blvd
+5342|90x8.7|1|0|21 Willowbank Blvd
+4793|128x7.5|1|0|22 Willowbank Blvd
+5095|104x6.2|1|1|23 Willowbank Blvd
+4747|134x7.9|1|2|25 Willowbank Blvd
+5055|107x7.1|1|0|26 Willowbank Blvd
+5032|108x8.0|1|0|28 Willowbank Blvd
+5205|97x6.8|1|1|29 Willowbank Blvd
+5023|109x6.5|1|0|30 Willowbank Blvd
+4860|121x7.7|1|0|31 Willowbank Blvd
+6754|124x5.7|1|0|32 Willowbank Blvd
+5012|110x6.8|1|1|33 Willowbank Blvd
+5284|93x6.7|1|0|34 Willowbank Blvd
+4969|112x6.8|1|1|35 Willowbank Blvd
+5013|110x6.5|1|0|36 Willowbank Blvd
+4970|112x6.8|1|0|37 Willowbank Blvd
+4842|122x5.6|1|0|38 Willowbank Blvd
+5161|100x6.4|1|0|39 Willowbank Blvd
+5056|107x7.3|1|0|41 Willowbank Blvd
+6752|107x6.3|1|0|42 Willowbank Blvd
+5109|104x7.2|1|0|43 Willowbank Blvd
+4935|115x6.1|1|1|44 Willowbank Blvd
+6747|145x8.1|1|1|45 Willowbank Blvd
+6763|126x6.4|1|1|46 Willowbank Blvd
+4965|113x9.1|1|1|48 Willowbank Blvd
+5345|90x8.7|1|1|50 Willowbank Blvd
+5494|82x6.8|1|0|65 Willowbank Blvd
+5473|83x6.2|1|1|66 Willowbank Blvd
+5184|99x7.4|1|0|67 Willowbank Blvd
+5396|88x6.2|1|0|68 Willowbank Blvd
+6784|140x6.2|1|0|70 Willowbank Blvd
+5433|85x6.2|1|0|72 Willowbank Blvd
+5024|109x6.4|1|0|73 Willowbank Blvd
+4908|117x6.6|1|0|74 Willowbank Blvd
+4940|115x6.3|1|0|75 Willowbank Blvd
+5339|90x6.3|1|0|76 Willowbank Blvd
+5532|80x6.4|1|0|77 Willowbank Blvd
+5376|89x6.0|1|0|78 Willowbank Blvd
+5061|107x6.8|1|0|79 Willowbank Blvd
+6783|127x6.4|1|0|80 Willowbank Blvd
+5630|72x5.9|1|0|81 Willowbank Blvd
+5441|85x5.5|1|0|82 Willowbank Blvd
+5572|78x6.3|1|0|83 Willowbank Blvd
+6785|121x7.4|1|0|84 Willowbank Blvd
+5583|77x6.4|1|0|85 Willowbank Blvd
+5452|85x6.7|1|0|86 Willowbank Blvd
+6787|109x7.4|1|0|87 Willowbank Blvd
+5463|84x7.9|1|0|88 Willowbank Blvd
+2244|97x8.1|1|0|1800 Yonge St
+1336|216x5.0|1|0|1868 Yonge St; 1840 Yonge St
+10490|59x12.4|1|1|~1969 Yonge St
+2831|82x6.1|3|2|~2112 Yonge St
+3158|130x6.3|1|0|2672 Yonge St

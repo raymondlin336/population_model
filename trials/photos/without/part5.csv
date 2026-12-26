@@ -1,0 +1,41 @@
+id,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,occupied_pct,residents,jobs,confidence,homes_low,homes_high,why
+3065,100,0,0,0,0,1,95,3,0,high,1,2,Detached two storey house on its own lot on a residential street.
+9,94,0,0,0,6,18,94,30,0,medium,10,25,Three storey walk-up apartment block with one address and no listed businesses.
+68,97,0,0,0,3,4,94,8,0,low,2,6,Wide low residential building on Avenue Road probably split into several flats.
+10390,55,8,17,8,12,125,94,205,150,low,0,210,Large mid-rise complex mixing a gym and school and offices with likely apartments.
+4479,0,92,0,0,8,0,0,0,32,high,0,0,Single tall storey occupied by a large Shoppers Drug Mart pharmacy.
+1283,93,0,0,0,7,54,95,86,1,high,40,70,Nine storey apartment building on a side street with no listed businesses.
+9527,0,6,84,0,10,0,0,0,290,medium,0,10,Mid-rise Yonge Street office block with a restaurant and vacant unit at ground.
+2865,98,0,0,0,2,4,95,10,0,high,3,4,Short row of four attached houses matching the four listed addresses.
+2848,90,3,0,0,7,34,93,58,3,medium,20,48,Seven storey apartment or condo building on Yonge with one address.
+58,97,0,0,0,3,4,94,8,0,low,2,6,Broad low building on Avenue Road likely divided into about four flats.
+13146,0,10,80,0,10,0,0,0,330,medium,0,5,Seven or eight storey office building with fast food units at street level.
+8253,48,10,37,0,5,3,92,5,7,medium,1,5,Three storey main street building with a dentist below and probable flats above.
+70,98,0,0,0,2,3,95,8,0,medium,3,4,Two storey row covering three lots with one house on each.
+6782,18,56,22,0,4,7,90,12,78,medium,2,14,Low shopping row with bank and bakery and gyms and clinics plus few flats.
+98,98,0,0,0,2,2,95,6,0,high,2,3,Pair of semi-detached houses with two addresses on two lots.
+11741,96,0,0,0,4,5,94,9,0,low,2,8,Low corner building on two lots likely holding a handful of flats.
+1830,93,0,0,0,7,27,94,45,1,medium,16,40,Three storey walk-up apartment block with a large footprint and one address.
+10089,0,0,0,98,2,0,0,0,7,high,0,1,Neighbourhood Anglican church with hall and only a small regular staff.
+9534,0,10,82,0,8,0,0,0,72,medium,0,8,Four storey Merton Street office building with a cafe at ground level.
+8241,37,59,2,0,2,8,91,13,27,medium,4,13,Two storey shop row with salons and food below and flats above.
+10454,0,20,58,8,14,0,0,0,260,medium,0,5,Five storey commercial building with retail offices and a seniors care organisation.
+5662,80,13,0,0,7,32,94,52,9,medium,18,42,Five storey apartment building with cleaners and barber and nail studio at ground.
+12420,72,9,11,0,8,105,94,165,50,low,40,145,Ten storey building with street shops and probably apartments above plus some offices.
+9593,72,19,0,0,9,40,92,62,32,low,15,65,Condo podium block with a gym and restaurant below and homes above.
+52,97,0,0,0,3,3,94,7,0,medium,2,4,Low pair of attached homes with two addresses and perhaps extra flats.
+6781,37,52,7,0,4,20,91,33,55,medium,10,32,Two to three storey shop row with restaurants and studios and flats above.
+721,98,0,0,0,2,2,95,6,0,medium,2,3,Low residential pair with addresses 52 and 52A on one lot.
+10409,83,7,4,0,6,100,94,155,35,medium,65,135,Thirteen storey building with supermarket and clinic below and likely homes above.
+10412,93,0,0,0,7,225,95,350,5,high,180,275,Eighteen storey slab apartment tower on Davisville with one address.
+4523,98,0,0,0,2,2,95,6,0,medium,2,4,Two storey semi-detached pair with two addresses on two lots.
+1977,99,0,0,0,1,1,95,3,0,high,1,2,Small semi-detached house attached to one neighbour on a residential street.
+1964,0,6,78,5,11,0,0,0,750,medium,0,0,Large office towers over the subway with small shops and probably many vacancies.
+10458,0,2,90,4,4,0,0,0,45,medium,0,0,Low headquarters building used by the Girl Guides organisation on Merton Street.
+6691,0,0,0,97,3,0,0,0,40,high,0,0,City community centre in Eglinton Park with recreation and pool staff.
+9525,93,0,0,0,7,285,95,440,6,high,220,345,Large sixteen storey rental apartment slab near Davisville with no businesses.
+11744,37,61,0,0,2,4,91,7,16,medium,2,7,Five narrow two storey shops with cleaners and cafe below and flats above.
+6,0,0,0,97,3,0,0,0,4,high,0,1,Small church building on Eglinton with only a few regular staff.
+8240,8,0,0,90,2,1,80,2,6,medium,0,2,Baptist church with extra addresses that may include one small home.
+717,98,0,0,0,2,2,95,6,0,high,2,3,Two storey semi-detached pair of houses with two listed addresses.
+59,97,0,0,0,3,4,94,8,0,low,2,6,Broad low residential building on Avenue Road likely divided into four flats.

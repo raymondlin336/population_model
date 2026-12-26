@@ -1,0 +1,714 @@
+id|footprint_m2 x average_height_m, per piece|lots|touching|address (~ = none of its own, this is the nearest)
+4484|50x4.4|1|1|~285 Christie St
+3071|92x5.5|2|1|291 Christie St; 289 Christie St
+11198|258x3.0|6|0|51 Ciamaga Lane
+212|212x6.0|1|0|2 Clinton Pl; 352 Clinton St
+185|220x5.7|2|1|3 Clinton Pl; 1 Clinton Pl
+1728|174x6.3|2|2|7 Clinton Pl; 5 Clinton Pl
+309|191x6.6|3|1|10 Clinton Pl; 8 Clinton Pl; 6 Clinton Pl
+286|195x6.2|2|2|11 Clinton Pl; 9 Clinton Pl
+358|181x6.7|2|1|15 Clinton Pl; 13 Clinton Pl
+477|151x5.2|3|1|16 Clinton Pl; 14 Clinton Pl; 12 Clinton Pl
+654|94x6.2|1|1|57B Clinton St; 57A Clinton St
+10962|57x5.0|1|0|~57B Clinton St
+580|119x7.9|1|1|61 Clinton St
+668|87x6.0|1|1|77 Clinton St
+675|83x6.1|1|0|79 Clinton St
+10960|388x3.0|10|0|~79 Clinton St
+598|115x6.1|1|0|81 Clinton St
+1867|102x7.5|1|1|83 Clinton St
+1866|142x5.7|1|1|85 Clinton St
+620|107x6.7|2|0|87 Clinton St
+656|92x4.7|1|0|89A Clinton St; 89 Clinton St
+259|201x6.3|2|1|95 Clinton St; 97 Clinton St
+10942|209x3.9|5|0|~99 Clinton St
+593|117x5.8|1|0|106 Clinton St
+678|79x5.4|1|0|108 Clinton St
+1855|214x6.1|1|0|108R Clinton St; 108A Clinton St
+665|88x6.7|1|1|110 Clinton St
+384|174x6.3|2|1|114 Clinton St; 112 Clinton St
+566|126x5.8|1|0|116A Clinton St
+642|100x3.8|1|0|116 Clinton St
+1658|66x8.1|1|0|118R Clinton St
+1854|162x7.2|1|0|118 Clinton St; 118A Clinton St
+235|206x6.8|3|1|136 Clinton St; 138 Clinton St
+1847|139x5.6|2|1|140 Clinton St; 142 Clinton St
+613|110x5.0|1|0|144 Clinton St; 144A Clinton St
+585|118x6.4|2|1|146 Clinton St; 148 Clinton St
+696|47x7.9|1|0|146A Clinton St
+659|90x6.3|1|1|150 Clinton St
+583|118x6.3|1|0|152 Clinton St
+597|115x5.3|1|0|154 Clinton St
+257|201x5.4|2|0|158 Clinton St; 156 Clinton St
+631|104x7.9|1|1|160 Clinton St
+520|142x5.5|1|1|162 Clinton St
+373|176x5.7|2|0|171 Clinton St; 169 Clinton St
+1823|89x7.5|1|1|175 Clinton St
+10906|224x3.3|5|0|~175 Clinton St
+344|184x5.0|2|1|179 Clinton St; 177 Clinton St
+653|96x4.9|1|0|181 Clinton St
+1831|63x5.9|1|0|183 Clinton St
+400|168x5.4|2|0|186 Clinton St; 188 Clinton St
+474|151x5.5|2|0|187 Clinton St; 185 Clinton St
+472|151x6.8|2|0|189 Clinton St; 191 Clinton St
+680|76x4.6|1|0|190 Clinton St
+530|140x6.9|2|0|192 Clinton St; 194 Clinton St
+421|163x4.5|1|0|196 Clinton St
+307|192x6.9|2|1|204A Clinton St; 204 Clinton St
+1842|70x2.2|1|1|~204A Clinton St
+623|106x4.9|1|0|207 Clinton St
+10896|183x3.5|5|0|~207 Clinton St
+419|164x6.8|2|2|208 Clinton St; 206 Clinton St
+622|107x5.9|1|1|209 Clinton St
+1836|89x6.0|1|1|210 Clinton St
+594|116x5.9|1|1|212 Clinton St
+647|97x7.7|1|1|214 Clinton St
+689|66x7.2|1|1|216 Clinton St
+275|197x5.3|2|0|217 Clinton St; 219 Clinton St
+10882|165x2.5|5|0|~217 Clinton St
+388|174x6.7|2|1|218 Clinton St; 220 Clinton St
+306|192x5.6|2|0|222 Clinton St; 224 Clinton St
+312|191x6.0|2|1|223 Clinton St; 221 Clinton St
+1826|119x5.5|1|2|225 Clinton St
+575|121x3.7|1|0|226 Clinton St
+567|126x5.3|1|2|227 Clinton St
+496|148x4.4|1|1|229 Clinton St
+619|108x5.2|1|1|231 Clinton St
+1827|124x5.7|1|2|233 Clinton St
+264|200x6.5|1|0|236 Clinton St; 300 Harbord St; 298 Harbord St
+1729|164x6.4|2|0|240 Clinton St; 238 Clinton St
+232|207x6.7|2|2|243 Clinton St; 241 Clinton St
+208|213x6.8|2|0|244 Clinton St; 242 Clinton St
+272|198x5.8|2|0|246 Clinton St; 248 Clinton St
+284|196x5.9|2|1|247 Clinton St; 245 Clinton St
+231|207x6.7|2|1|252 Clinton St; 250 Clinton St
+10870|258x3.0|6|0|~252 Clinton St
+243|204x5.0|2|1|255 Clinton St; 253 Clinton St
+672|84x5.6|1|2|257 Clinton St
+1727|74x6.3|1|1|258 Clinton St
+1735|113x5.1|1|1|260 Clinton St
+383|175x6.4|2|0|268 Clinton St; 266 Clinton St
+1730|185x7.1|2|0|272 Clinton St; 270 Clinton St
+1725|116x8.2|1|0|274 Clinton St
+469|152x6.4|2|1|278 Clinton St; 276 Clinton St
+563|129x4.8|1|1|280 Clinton St
+379|175x6.8|2|1|286 Clinton St; 288 Clinton St
+1731|105x6.7|1|1|290 Clinton St
+372|176x7.2|2|0|305 Clinton St; 303A Clinton St
+10852|248x3.2|6|0|~305 Clinton St
+641|100x8.5|1|0|310 Clinton St
+242|204x7.5|2|1|311 Clinton St; 309 Clinton St
+10848|381x3.3|10|0|~311 Clinton St
+225|208x6.8|2|0|312 Clinton St; 314 Clinton St
+283|196x7.4|2|2|319 Clinton St; 317 Clinton St
+670|86x10.3|1|0|322 Clinton St
+490|148x10.2|1|0|340 Clinton St
+516|143x9.0|2|0|342 Clinton St; 344 Clinton St
+1722|167x6.0|2|0|348 Clinton St; 346 Clinton St
+278|197x7.4|2|1|349 Clinton St; 347 Clinton St
+652|96x8.0|1|1|351 Clinton St
+679|77x8.4|1|0|~354 Clinton St
+1723|107x5.7|1|0|354 Clinton St
+1739|68x5.6|1|1|~354 Clinton St
+676|79x7.9|1|1|357 Clinton St
+1740|87x5.5|1|0|359 Clinton St
+2795|157x7.2|2|0|379 Clinton St; 377 Clinton St
+2788|158x7.0|2|1|381 Clinton St; 383 Clinton St
+3125|83x9.1|1|2|382 Clinton St
+2522|288x3.1|8|0|~384 Clinton St
+4423|115x7.5|1|1|385 Clinton St
+11218|275x3.1|6|0|~385 Clinton St
+3069|92x9.6|1|0|387 Clinton St
+2857|145x8.2|2|0|389 Clinton St; 391 Clinton St
+3077|90x7.1|1|1|393 Clinton St
+2879|137x9.0|2|1|395 Clinton St; 397 Clinton St
+2695|171x7.1|2|0|401 Clinton St; 399 Clinton St
+4421|109x6.0|1|0|403 Clinton St
+2840|149x7.9|2|2|404 Clinton St; 406 Clinton St
+3099|86x6.6|1|1|405 Clinton St
+2813|153x6.2|2|1|407 Clinton St; 409 Clinton St
+2600|200x6.9|2|2|410 Clinton St; 408 Clinton St
+2730|165x6.3|2|0|411 Clinton St; 413 Clinton St
+11216|400x4.1|9|0|~414 Clinton St
+2731|165x6.8|2|1|415 Clinton St; 417 Clinton St
+3116|83x8.3|1|0|416 Clinton St
+2964|113x8.0|1|1|418 Clinton St
+3074|91x7.9|1|1|420 Clinton St
+4422|91x7.1|1|1|421 Clinton St
+3184|67x6.9|1|1|423 Clinton St
+4420|98x6.1|1|2|425 Clinton St
+11214|167x3.5|4|0|~425 Clinton St
+2940|120x7.1|1|1|426 Clinton St
+3066|92x7.8|1|2|427 Clinton St
+3039|96x7.2|1|1|428 Clinton St
+2988|107x7.8|1|1|433 Clinton St
+2904|130x8.9|1|0|434 Clinton St
+2989|107x7.6|1|1|435 Clinton St
+2924|122x6.9|1|0|437 Clinton St
+3093|87x7.6|1|1|439 Clinton St
+3117|83x7.9|1|1|442 Clinton St
+3086|89x7.2|1|0|444 Clinton St
+3115|84x6.1|1|1|445 Clinton St
+3013|101x5.6|1|1|447 Clinton St
+2591|206x6.7|2|1|448 Clinton St; 446 Clinton St
+3180|70x8.1|1|0|449 Clinton St
+3038|97x8.1|1|1|451 Clinton St
+3057|93x7.2|1|1|453 Clinton St
+4501|93x6.8|1|1|454 Clinton St
+3017|100x4.8|1|0|455 Clinton St
+4508|108x7.3|2|2|456 Clinton St
+11206|206x3.2|4|0|~456 Clinton St
+3162|74x11.2|1|0|457 Clinton St
+4502|85x4.6|1|1|458 Clinton St
+3048|95x5.6|1|0|460 Clinton St
+4440|109x8.4|1|1|463 Clinton St
+2991|106x6.4|2|1|465 Clinton St
+3054|94x7.8|1|1|467 Clinton St
+4448|102x6.9|1|2|469 Clinton St
+4434|136x8.8|2|2|471 Clinton St; 469A Clinton St
+2985|108x7.5|2|1|477 Clinton St
+4438|62x7.6|1|1|478 Clinton St
+3016|101x7.7|2|2|485 Clinton St
+4436|117x7.5|1|1|486 Clinton St
+2952|115x6.0|1|1|487 Clinton St
+2932|121x6.0|1|0|488 Clinton St
+2897|133x7.8|2|1|489 Clinton St; 491 Clinton St
+4439|182x5.9|2|0|492 Clinton St; 490 Clinton St
+11183|49x4.6|1|0|~492 Clinton St
+3033|97x6.3|2|1|493 Clinton St
+2594|204x6.5|2|0|494 Clinton St; 496 Clinton St
+4444|182x6.8|2|0|495 Clinton St; 497 Clinton St
+3000|104x6.6|1|0|498 Clinton St
+4446|135x8.8|2|0|499 Clinton St; 501 Clinton St
+3096|86x7.6|1|1|500 Clinton St
+2888|135x8.0|2|1|502 Clinton St; 502A Clinton St
+2810|154x7.4|2|0|505 Clinton St; 503 Clinton St
+2690|172x6.9|2|1|507 Clinton St; 509 Clinton St
+3090|88x9.6|1|1|508 Clinton St
+2963|113x6.5|1|2|511 Clinton St
+3062|93x6.5|1|1|515 Clinton St
+2943|117x6.3|1|1|521 Clinton St
+3182|68x7.7|1|2|522 Clinton St
+2950|115x6.2|1|1|523 Clinton St
+2966|112x6.1|1|1|524 Clinton St
+3156|75x5.4|1|0|525 Clinton St
+2968|111x7.8|1|0|526 Clinton St
+3179|70x5.5|1|1|527 Clinton St
+3147|78x5.7|1|2|528 Clinton St; 530 Clinton St
+3178|70x6.2|1|1|~528 Clinton St
+3171|71x6.6|1|1|529 Clinton St
+11171|141x3.9|3|0|~532 Clinton St
+2620|189x6.8|2|0|535 Clinton St; 537 Clinton St
+11163|369x3.3|9|1|~535 Clinton St
+2669|176x6.9|2|1|539 Clinton St; 541 Clinton St
+2718|167x7.2|2|1|543 Clinton St; 545 Clinton St
+2769|160x6.9|2|1|544 Clinton St; 546 Clinton St
+2686|173x6.5|2|1|552 Clinton St; 554 Clinton St
+11152|230x3.2|5|1|~553 Clinton St
+2673|175x6.7|2|0|558 Clinton St; 556 Clinton St
+2605|196x6.5|2|1|561 Clinton St; 563 Clinton St
+2677|175x6.4|2|0|562 Clinton St; 560 Clinton St
+2626|188x6.9|2|1|567 Clinton St; 565 Clinton St
+11149|279x3.3|7|0|~567 Clinton St
+2712|169x6.7|2|0|570 Clinton St; 572 Clinton St
+11157|250x3.7|6|0|~570 Clinton St
+2835|150x7.9|2|0|571 Clinton St; 569 Clinton St
+2927|122x8.5|2|0|573 Clinton St; 575 Clinton St
+3166|73x9.2|1|0|577 Clinton St
+3151|77x7.1|1|0|578 Clinton St
+3108|85x6.7|1|1|580 Clinton St
+2965|113x4.9|1|0|598 Clinton St; 28 Yarmouth Rd
+2907|127x9.5|1|1|601 Clinton St
+3088|88x9.5|1|2|603 Clinton St
+4479|95x7.5|1|1|604 Clinton St
+3094|87x7.0|1|2|605 Clinton St
+4478|90x7.0|1|2|606 Clinton St
+3154|76x5.9|1|1|607 Clinton St
+3042|96x6.1|1|2|608 Clinton St
+3030|98x6.3|1|1|609 Clinton St
+3109|85x8.5|1|2|610 Clinton St
+3003|104x9.2|1|2|611 Clinton St
+4475|94x7.3|1|1|612 Clinton St
+3081|90x8.8|1|2|613 Clinton St
+2587|207x7.1|2|0|614 Clinton St; 616 Clinton St
+11141|412x3.3|9|0|~614 Clinton St
+3163|74x8.5|1|1|615 Clinton St
+3047|95x8.3|1|0|617 Clinton St
+3139|80x6.1|1|0|618 Clinton St
+4469|95x6.9|1|0|619 Clinton St
+3192|65x5.4|1|0|620 Clinton St
+2948|116x5.7|1|0|621 Clinton St
+4480|83x4.9|1|0|622 Clinton St
+3079|90x6.8|1|0|623 Clinton St
+3101|86x6.5|1|1|624 Clinton St
+4472|83x7.6|1|0|625 Clinton St
+4470|106x6.1|1|0|627 Clinton St
+4473|202x6.4|2|0|629 Clinton St; 631 Clinton St
+3018|100x3.9|1|0|633 Clinton St
+2663|177x6.3|2|2|634 Clinton St; 632 Clinton St
+11131|315x3.3|9|0|~634 Clinton St
+6001|83x8.1|1|2|353 College St
+5984|98x5.8|1|1|~431 College St
+1920|164x5.5|3|2|501 College St; 501A College St
+7638|179x6.9|1|2|5 Cottingham Rd
+7620|184x7.0|1|2|9 Cottingham Rd
+9991|113x9.0|1|0|18 Cottingham Rd
+9994|83x9.7|1|0|20 Cottingham Rd
+9996|79x7.8|1|0|22 Cottingham Rd
+7755|136x6.9|1|0|24 Cottingham Rd
+11030|73x3.6|0|0|~105A Cottingham St
+7349|91x7.9|1|1|135 Cottingham St
+7319|107x10.0|2|0|139 Cottingham St; 141 Cottingham St
+7318|107x8.9|2|1|143 Cottingham St
+7361|80x10.4|1|0|~143 Cottingham St
+7362|75x8.9|1|1|145 Cottingham St
+7311|110x10.8|1|1|156 Cottingham St
+7352|87x12.7|1|1|158 Cottingham St
+7832|99x9.4|1|1|167 Cottingham St
+7856|78x9.3|1|1|176 Cottingham St
+7726|146x9.2|1|1|177 Cottingham St
+7799|119x9.6|1|1|187 Cottingham St
+11031|323x2.6|7|0|~187 Cottingham St
+7543|208x7.2|2|0|188 Cottingham St; 186 Cottingham St
+7510|220x6.7|2|0|190 Cottingham St; 192 Cottingham St
+7685|162x7.5|2|0|193 Cottingham St; 195 Cottingham St
+7777|125x8.0|2|0|197 Cottingham St; 199 Cottingham St
+7757|135x8.6|2|0|201 Cottingham St; 203 Cottingham St
+11034|210x2.4|6|0|~201 Cottingham St
+7732|145x8.6|2|0|205 Cottingham St; 207 Cottingham St
+7754|136x8.1|1|1|210 Cottingham St
+7770|129x8.1|2|0|211 Cottingham St; 209 Cottingham St
+7823|104x8.5|1|1|212 Cottingham St
+7728|146x7.9|2|1|215 Cottingham St; 213 Cottingham St
+7699|157x7.1|2|0|220 Cottingham St; 218 Cottingham St
+7818|108x8.1|1|0|258 Cottingham St
+5648|148x7.0|3|1|18 Croft St
+5647|91x8.0|1|1|20 Croft St; 22 Croft St
+5306|95x6.5|1|0|50 Croft St
+5355|67x5.6|1|0|54 Croft St
+11260|369x3.1|8|0|87 Croft St
+5649|57x6.2|1|1|92 Croft St
+5650|70x7.0|2|1|94 Croft St; 96 Croft St
+11238|150x3.0|3|0|170 Croft St
+8533|105x9.1|1|0|16 Cumberland St
+10319|88x5.6|1|2|~155 Cumberland St
+9591|121x8.4|1|0|5 Dalton Rd
+9597|118x9.4|1|1|6 Dalton Rd
+9619|112x7.3|1|0|7 Dalton Rd
+9505|146x6.3|1|0|8 Dalton Rd
+9618|113x8.4|1|1|13 Dalton Rd
+9599|118x8.5|1|2|15 Dalton Rd
+10607|119x6.7|1|1|18 Dalton Rd
+9572|125x8.7|1|0|20 Dalton Rd
+9571|126x8.3|1|1|21 Dalton Rd
+9551|131x7.8|1|0|22 Dalton Rd
+9604|117x8.0|1|0|24 Dalton Rd
+9643|108x8.2|1|0|25 Dalton Rd
+9559|130x8.2|1|0|26 Dalton Rd
+10602|133x8.6|1|0|27 Dalton Rd
+9620|112x7.8|1|0|28 Dalton Rd
+9632|110x9.4|1|0|29 Dalton Rd
+9594|121x8.6|1|1|30 Dalton Rd
+9607|116x8.9|1|0|31 Dalton Rd
+9603|117x9.5|1|1|33 Dalton Rd
+9583|122x7.8|1|0|39 Dalton Rd
+9612|115x10.0|1|0|41 Dalton Rd
+8193|59x6.2|1|1|2 Dartnell Ave; 4 Dartnell Ave
+8054|135x6.5|1|0|~6 Dartnell Ave
+8075|122x5.9|1|1|6 Dartnell Ave
+8146|89x7.3|1|1|8 Dartnell Ave
+8175|75x7.0|1|2|10 Dartnell Ave
+8172|76x7.2|1|2|12 Dartnell Ave
+8184|69x8.6|1|2|14 Dartnell Ave
+10060|86x7.7|1|1|16 Dartnell Ave
+7999|155x5.2|2|0|18 Dartnell Ave; 20 Dartnell Ave
+10054|64x5.2|1|0|22 Dartnell Ave
+10053|148x5.4|2|0|24 Dartnell Ave; 26 Dartnell Ave
+8141|91x7.3|1|0|30 Dartnell Ave; 32 Dartnell Ave
+10050|100x6.1|1|1|34 Dartnell Ave
+10059|82x7.1|1|2|38 Dartnell Ave
+10246|78x2.5|1|0|~61 Davenport Rd
+10195|124x9.6|1|1|170 Davenport Rd
+8572|76x9.2|1|0|176 Davenport Rd
+10190|90x9.7|1|1|198A Davenport Rd
+10442|91x9.8|1|1|350 Davenport Rd
+9131|88x6.7|2|2|364 Davenport Rd
+7635|180x6.9|2|0|386 Davenport Rd
+7629|181x6.5|1|1|390 Davenport Rd
+7791|121x6.1|2|0|406 Davenport Rd; 404 Davenport Rd
+7790|121x8.4|2|0|408 Davenport Rd; 410 Davenport Rd
+7752|137x6.5|2|0|414 Davenport Rd; 412 Davenport Rd
+7746|139x5.6|2|0|416 Davenport Rd; 418 Davenport Rd
+7782|123x7.6|2|0|422 Davenport Rd; 420 Davenport Rd
+7747|138x6.8|2|0|424 Davenport Rd; 426 Davenport Rd
+7863|61x6.1|1|0|428 Davenport Rd
+7718|150x7.5|1|0|485 Davenport Rd; 485 1/2 Davenport Rd; 744 Huron St
+7828|100x6.2|1|1|487 Davenport Rd
+7549|205x6.4|2|1|489 Davenport Rd; 491 Davenport Rd
+7806|115x7.7|2|0|495 Davenport Rd; 493 Davenport Rd
+7788|122x5.7|2|1|505 Davenport Rd; 503 Davenport Rd
+7774|127x6.5|2|2|507 Davenport Rd; 509 Davenport Rd
+7862|70x5.9|1|1|511 Davenport Rd
+7766|131x5.4|2|0|515 Davenport Rd; 513 Davenport Rd
+8046|137x9.1|1|0|574 Davenport Rd
+8051|137x9.6|1|0|576 Davenport Rd
+8053|136x9.3|1|0|578 Davenport Rd
+8050|137x8.5|1|0|580 Davenport Rd
+8032|142x9.7|1|0|582 Davenport Rd
+8039|140x6.6|1|0|584 Davenport Rd
+9885|121x7.2|3|1|588 Davenport Rd; 586 Davenport Rd
+9891|145x6.9|2|2|592 Davenport Rd; 590 Davenport Rd
+9884|120x6.1|2|2|596 Davenport Rd; 594 Davenport Rd
+9890|120x6.1|2|2|598 Davenport Rd; 600 Davenport Rd
+9883|119x6.3|3|2|604 Davenport Rd; 602 Davenport Rd
+9889|120x6.7|3|2|606 Davenport Rd; 608 Davenport Rd
+8061|129x8.9|2|1|607 Davenport Rd; 609 Davenport Rd
+9882|121x6.4|2|1|612 Davenport Rd; 610 Davenport Rd
+8072|125x6.2|2|2|613 Davenport Rd; 611 Davenport Rd
+10052|70x7.2|1|1|615 Davenport Rd
+9888|121x6.4|2|1|616 Davenport Rd; 614 Davenport Rd
+8188|66x6.4|1|1|617 Davenport Rd
+10049|77x5.6|1|1|619 Davenport Rd
+9881|121x6.5|2|2|620 Davenport Rd; 618 Davenport Rd
+10051|66x8.1|1|1|621 Davenport Rd
+9887|120x7.6|2|1|624 Davenport Rd; 622 Davenport Rd
+10057|130x7.5|2|2|625 Davenport Rd; 623 Davenport Rd
+9886|102x9.8|1|0|626 Davenport Rd
+8018|145x7.7|2|1|629 Davenport Rd; 627 Davenport Rd
+10047|112x8.2|2|0|633 Davenport Rd; 631 Davenport Rd
+7997|156x6.1|3|1|646 Davenport Rd; 648 Davenport Rd
+8003|151x7.1|2|2|652 Davenport Rd; 650 Davenport Rd
+7928|210x6.4|1|1|653 Davenport Rd
+10071|89x6.4|1|2|655 Davenport Rd
+8159|82x5.8|1|1|657 Davenport Rd
+8164|81x6.2|2|2|658 Davenport Rd
+9893|185x5.4|2|2|662 Davenport Rd; 660 Davenport Rd
+9892|156x5.6|2|2|666 Davenport Rd; 664 Davenport Rd
+8185|68x8.0|1|0|669 Davenport Rd
+8090|114x6.4|1|1|670 Davenport Rd; 668 Davenport Rd
+11239|111x4.6|3|0|16 David French Lane
+6050|217x7.1|2|0|16 Denison Sq; 18 Denison Sq
+6046|113x7.1|1|1|20 Denison Sq
+4855|71x3.8|1|0|~124 Devonshire Pl
+9015|146x8.5|2|1|35 Dupont St; 33 Dupont St
+9044|135x8.2|2|2|39 Dupont St; 37 Dupont St
+8870|198x7.5|2|0|46 Dupont St; 44 Dupont St
+9138|81x7.1|1|1|48 Dupont St
+9124|93x7.2|1|2|50 Dupont St
+10096|112x8.8|1|1|54 Dupont St
+9029|141x9.2|2|2|55 Dupont St; 53 Dupont St
+9130|89x8.3|1|0|58 Dupont St
+9057|134x8.6|2|1|59 Dupont St; 57 Dupont St
+10097|132x9.7|2|1|62 Dupont St; 60 Dupont St
+8932|173x6.0|2|0|63 Dupont St; 61 Dupont St
+8983|155x7.1|2|1|68 Dupont St; 66 Dupont St
+9047|135x8.3|2|0|71 Dupont St; 69 Dupont St
+9072|125x8.7|2|1|75 Dupont St; 73 Dupont St
+9036|139x8.8|2|1|76 Dupont St; 74 Dupont St
+9069|126x8.2|2|1|79 Dupont St; 77 Dupont St
+9013|146x7.7|2|2|80 Dupont St; 78 Dupont St
+11332|88x9.0|1|3|95A Dupont St; 95 Dupont St
+11333|88x9.0|1|2|97 Dupont St; 97A Dupont St
+11334|92x9.0|1|2|99 Dupont St
+11335|96x9.0|1|1|101 Dupont St
+10148|71x7.9|1|1|~282 Dupont St
+9673|98x8.5|2|1|303 Dupont St; 301 Dupont St
+9516|143x4.9|1|1|305 Dupont St
+9614|115x8.2|2|1|306 Dupont St; 304 Dupont St; 302 Dupont St
+9530|137x10.1|2|2|350 Dupont St; 352 Dupont St
+10663|132x9.6|3|2|353 Dupont St; 357 Dupont St; 355 Dupont St
+11095|60x8.8|1|4|359 Dupont St
+11096|65x8.8|1|3|361 Dupont St
+9537|136x7.5|2|0|362 Dupont St; 360 Dupont St
+11098|82x8.8|1|3|363 Dupont St
+9495|149x8.7|2|1|366 Dupont St; 364 Dupont St
+9515|143x9.1|2|1|368 Dupont St; 370 Dupont St
+9492|150x7.4|2|0|405 Dupont St; 403 Dupont St
+10144|103x6.2|1|1|412 Dupont St
+9556|130x7.8|3|1|435 Dupont St; 433 Dupont St
+9564|127x5.7|3|1|437 Dupont St; 439 Dupont St
+9550|131x6.1|2|0|441 Dupont St; 443 Dupont St
+9539|135x7.4|2|0|464 Dupont St; 466 Dupont St
+2783|158x6.3|2|0|511 Dupont St; 509 Dupont St
+2354|98x4.6|1|0|525 Dupont St
+3006|102x7.8|1|0|531 Dupont St
+2419|78x9.1|1|1|532 Dupont St
+2898|132x6.6|2|0|533 Dupont St; 535 Dupont St
+2224|149x6.5|2|1|534 Dupont St; 536 Dupont St
+2776|159x6.0|3|1|537 Dupont St; 539 Dupont St
+2213|154x6.9|2|0|538 Dupont St; 540 Dupont St
+3172|71x7.7|1|1|541 Dupont St
+2217|153x6.2|2|0|544 Dupont St; 542 Dupont St; 546 Dupont St
+2123|282x3.5|2|0|550R Dupont St
+2890|135x5.1 + 114x4.1|1|0|567 Dupont St; 931 Manning Ave
+10363|74x8.8|1|0|~14 Elgin Ave
+10364|102x11.9|1|0|14 Elgin Ave
+11073|169x2.8|3|0|~19 Elgin Ave
+8999|150x8.5|1|1|27A Elgin Ave
+9020|144x8.3|1|0|27 Elgin Ave
+9128|91x8.9|2|1|37 Elgin Ave
+9140|75x10.4|1|0|41 Elgin Ave
+9037|139x9.6|2|1|47 Elgin Ave; 45 Elgin Ave
+3390|163x6.0|2|0|10 Essex St; 12 Essex St
+3852|76x7.3|1|1|16 Essex St
+3476|145x7.0|1|1|18 Essex St
+3499|138x6.6|1|0|20 Essex St
+4599|177x5.6|2|0|37 Essex St; 35 Essex St
+3565|107x6.8|1|1|39 Essex St
+3682|92x6.2|1|2|41 Essex St
+4601|90x6.6|1|1|43 Essex St
+3822|79x6.9|1|0|45 Essex St
+3385|163x6.5|2|0|49 Essex St; 47 Essex St
+3935|55x5.9|1|0|51 Essex St
+1374|218x7.4|2|1|351 Euclid Ave; 353 Euclid Ave
+1924|103x7.2|1|1|355 Euclid Ave
+1538|130x6.1|1|1|357 Euclid Ave
+1513|148x5.9|1|0|359 Euclid Ave
+1556|117x7.8|1|1|361 Euclid Ave
+1533|132x4.7|2|0|367R Euclid Ave; 168 Palmira Lane
+543|135x8.5|1|1|425 Euclid Ave
+600|114x9.1|1|1|428 Euclid Ave
+10943|367x4.5|9|0|~432 Euclid Ave
+266|200x7.5|2|1|433 Euclid Ave; 431 Euclid Ave
+10952|206x3.2|5|0|~433 Euclid Ave
+591|117x8.8|1|0|448 Euclid Ave
+614|109x8.7|1|0|454 Euclid Ave
+10932|54x4.6|1|0|~455 Euclid Ave
+10929|439x3.4|9|0|~458 Euclid Ave
+577|121x7.4|1|1|472 Euclid Ave
+655|94x8.1|1|0|473 Euclid Ave
+550|133x8.8|1|0|474 Euclid Ave
+10926|164x2.9|4|0|~475 Euclid Ave
+10919|354x3.2|8|0|~476 Euclid Ave
+596|116x9.2|1|1|485 Euclid Ave
+536|138x6.1|1|0|488 Euclid Ave
+10916|151x3.0|3|0|~491 Euclid Ave
+589|117x7.8|1|0|503 Euclid Ave
+198|216x6.3|2|0|505 Euclid Ave; 507 Euclid Ave
+542|135x9.8|1|1|514 Euclid Ave
+611|112x9.9|1|1|532 Euclid Ave
+626|104x8.3|1|1|534 Euclid Ave
+605|113x7.1|1|0|536 Euclid Ave
+303|193x7.5|2|1|538 Euclid Ave; 540 Euclid Ave
+10871|152x3.3|4|0|~538 Euclid Ave
+636|102x8.7|1|1|541 Euclid Ave
+635|103x8.3|1|2|543 Euclid Ave
+10886|108x4.5|2|0|~543 Euclid Ave
+564|128x6.9|1|1|545 Euclid Ave
+507|146x6.4|1|1|546 Euclid Ave
+574|121x8.2|1|0|547 Euclid Ave
+10873|217x2.8|5|0|~573 Euclid Ave
+1834|213x6.0|2|1|575 Euclid Ave; 577 Euclid Ave
+573|122x5.7|1|1|579 Euclid Ave
+10865|224x2.7|6|0|~589 Euclid Ave
+601|114x5.9|1|0|595 Euclid Ave
+569|125x8.4|1|0|599 Euclid Ave
+10860|161x3.5|3|0|~599 Euclid Ave
+255|201x7.5|2|1|611 Euclid Ave; 609 Euclid Ave
+610|112x9.5|1|0|630 Euclid Ave
+1762|109x10.0|1|1|633 Euclid Ave
+1757|138x8.0|1|1|635 Euclid Ave
+606|113x9.0|2|2|636 Euclid Ave; 638 Euclid Ave
+1763|102x8.9|1|1|637 Euclid Ave
+1759|109x8.9|1|1|639 Euclid Ave
+648|97x8.8|1|0|641 Euclid Ave
+10845|388x3.0|9|0|~641 Euclid Ave
+1761|95x8.5|1|1|643 Euclid Ave
+1756|81x7.9|1|1|645 Euclid Ave
+1760|93x8.6|1|2|651 Euclid Ave
+1764|77x9.0|1|1|653 Euclid Ave
+607|113x8.1|1|0|655 Euclid Ave
+10838|154x3.6|4|0|~661 Euclid Ave
+4409|199x7.4|2|0|696 Euclid Ave; 700 Euclid Ave; 702 Euclid Ave
+11217|278x3.2|6|0|~704 Euclid Ave
+2858|144x6.9|1|1|708 Euclid Ave
+3019|100x6.9|1|2|710 Euclid Ave
+4408|118x5.6|1|1|712 Euclid Ave
+2675|175x6.9|2|2|717 Euclid Ave; 719 Euclid Ave
+3009|102x7.7|1|1|718 Euclid Ave
+2895|133x7.6|1|1|723 Euclid Ave
+2935|120x8.8|1|0|725 Euclid Ave
+2896|133x6.6|1|1|737 Euclid Ave
+2636|185x7.3|2|0|738 Euclid Ave; 740 Euclid Ave
+3197|64x7.6|1|0|741 Euclid Ave
+2846|148x7.5|2|2|744 Euclid Ave; 746 Euclid Ave
+11208|364x3.4|9|0|~744 Euclid Ave
+2777|159x6.7|2|2|748 Euclid Ave; 750 Euclid Ave
+2714|168x6.5|2|1|754 Euclid Ave; 752 Euclid Ave
+2573|216x7.3|3|1|759 Euclid Ave; 755 Euclid Ave; 757 Euclid Ave
+2905|129x8.0|2|1|761 Euclid Ave; 761A Euclid Ave
+3035|97x7.9|1|1|762 Euclid Ave
+2909|126x9.2|1|0|767 Euclid Ave
+3106|85x9.2|1|1|768 Euclid Ave
+2646|181x6.4|2|1|772 Euclid Ave; 770 Euclid Ave
+2881|137x7.8|2|0|773 Euclid Ave; 775 Euclid Ave
+2630|186x5.4|2|0|774 Euclid Ave; 776 Euclid Ave
+2869|140x7.8|2|0|777 Euclid Ave; 779 Euclid Ave
+4372|117x6.0|1|0|782 Euclid Ave
+11185|175x2.8|4|0|~782 Euclid Ave
+2947|116x8.3|1|1|784 Euclid Ave
+3059|93x6.2|1|1|786 Euclid Ave
+3085|89x7.4|1|1|788 Euclid Ave
+3130|82x6.8|1|1|790 Euclid Ave
+2753|163x6.3|2|0|794 Euclid Ave; 792 Euclid Ave
+3123|83x7.0|1|1|796 Euclid Ave
+2939|120x6.2|2|2|798 Euclid Ave
+11174|156x2.8|3|0|~798 Euclid Ave
+2951|115x6.3|1|1|800 Euclid Ave
+2655|179x7.3|2|1|804 Euclid Ave; 808 Euclid Ave; 806 Euclid Ave
+2793|157x7.0|2|1|812 Euclid Ave; 810 Euclid Ave
+3174|71x8.0|1|1|814 Euclid Ave
+4356|152x7.3|2|0|14 Follis Ave; 12 Follis Ave
+2877|138x6.0|2|0|18 Follis Ave; 16 Follis Ave
+2856|145x6.9|2|0|22 Follis Ave; 20 Follis Ave
+2837|149x8.3|2|0|33 Follis Ave; 35 Follis Ave
+2878|137x5.6|2|1|34 Follis Ave; 32 Follis Ave
+2885|136x6.0|2|1|38 Follis Ave; 36 Follis Ave
+3082|90x7.0|1|1|40 Follis Ave
+3136|81x5.8|1|2|44 Follis Ave; 42 Follis Ave
+3141|80x6.2|1|1|52 Follis Ave
+3061|93x9.8|1|2|54 Follis Ave
+3159|75x6.9|1|0|60 Follis Ave
+3145|79x7.0|1|1|66 Follis Ave
+2713|168x7.1|2|2|70 Follis Ave; 68 Follis Ave
+2747|163x6.2|2|2|72 Follis Ave; 74 Follis Ave
+2836|150x6.6|2|2|78 Follis Ave; 76 Follis Ave
+4346|172x7.0|1|1|84 Follis Ave
+3026|99x7.8|1|0|86 Follis Ave
+2746|163x6.6|2|1|90 Follis Ave; 88 Follis Ave
+4338|183x6.5|2|2|92 Follis Ave; 94 Follis Ave
+2970|111x9.4|2|0|93 Follis Ave; 91 Follis Ave
+3043|96x4.6|1|0|95 Follis Ave
+2595|202x6.2|2|1|96 Follis Ave; 98 Follis Ave; 100 Follis Ave
+2916|124x7.6|2|0|97 Follis Ave; 99 Follis Ave
+4457|187x6.1|2|0|104 Follis Ave; 106 Follis Ave
+4463|166x6.9|2|0|108 Follis Ave; 110 Follis Ave
+2923|123x9.1|1|1|113 Follis Ave; 512 Clinton St
+3133|81x9.5|1|0|114 Follis Ave
+2893|133x6.6|2|0|117 Follis Ave; 115 Follis Ave
+11179|248x2.8|6|0|~117 Follis Ave
+10895|250x3.0|5|0|25 Frank Kovac Lane
+3901|71x5.4|1|0|2 Garnet Ave
+3766|84x6.0|1|1|4 Garnet Ave
+3685|91x6.4|1|2|6 Garnet Ave
+3803|81x4.6|1|1|8 Garnet Ave
+3835|78x4.8|1|0|10 Garnet Ave
+3668|93x11.0|1|1|11A Garnet Ave
+4666|54x9.3|1|1|11 Garnet Ave
+3773|83x6.0|1|1|12 Garnet Ave
+3355|167x6.9|2|1|14 Garnet Ave; 16 Garnet Ave
+11158|158x2.8|4|0|~14 Garnet Ave
+3757|84x7.1|1|1|15 Garnet Ave
+3821|79x6.6|1|2|17 Garnet Ave
+3927|61x5.3|1|1|19 Garnet Ave
+3644|95x6.0|1|1|21 Garnet Ave
+11169|225x3.3|5|0|~21 Garnet Ave
+3574|105x6.3|1|1|23 Garnet Ave
+3723|88x5.5|1|1|24 Garnet Ave
+4628|109x6.9|1|1|26 Garnet Ave
+8512|115x9.8|2|1|31 Gibson Ave; 29 Gibson Ave
+8439|148x8.8|2|1|34 Gibson Ave; 32 Gibson Ave
+8466|136x9.3|2|0|35 Gibson Ave; 33 Gibson Ave
+8461|138x8.6|2|0|40 Gibson Ave; 42 Gibson Ave
+6319|86x6.2|1|0|~20 Glasgow St
+6305|121x4.8|2|0|26 Glasgow St; 28 Glasgow St
+6333|134x4.9|2|0|32 Glasgow St; 34 Glasgow St
+6310|110x6.3|2|0|33 Glasgow St; 39 Glasgow St; 31 Glasgow St
+7514|218x6.7|1|0|10 Glen Edyth Dr
+7731|145x9.8|1|1|15 Glen Edyth Dr
+9988|136x8.1|1|1|16 Glen Edyth Dr
+7735|145x9.6|1|1|17 Glen Edyth Dr
+9986|133x7.7|1|0|18 Glen Edyth Dr
+7820|106x10.1|1|0|19 Glen Edyth Dr
+7807|114x10.0|1|0|21 Glen Edyth Dr
+9985|195x6.0|1|0|65 Glen Edyth Dr
+7534|211x5.6|1|0|71 Glen Edyth Dr
+7507|221x6.8|1|0|40 Glen Edyth Pl
+4838|157x6.8|2|0|10 Glen Morris St; 8 Glen Morris St
+5436|116x8.4|1|0|14 Glen Morris St
+5493|120x7.3|1|0|15 Glen Morris St
+4852|95x6.7|1|1|16 Glen Morris St
+4844|138x7.3|1|1|18 Glen Morris St
+560|129x8.1|2|0|221 Grace St
+579|120x8.1|1|1|223 Grace St
+10938|240x3.2|4|0|~223 Grace St
+287|195x7.1|2|0|233 Grace St; 235 Grace St
+615|109x8.6|1|0|237 Grace St
+621|107x7.5|1|0|239 Grace St
+10924|285x3.1|6|0|~239 Grace St
+10922|307x3.0|7|0|~262 Grace St
+835|187x7.3|2|0|274 Grace St; 276 Grace St
+10914|335x3.1|7|0|~274 Grace St
+302|193x7.1|2|1|279 Grace St; 281 Grace St
+10904|171x3.0|4|0|~279 Grace St
+828|188x7.3|2|0|280 Grace St; 278 Grace St
+576|121x7.5|1|2|283 Grace St
+1848|207x7.0|2|0|284 Grace St; 282 Grace St
+454|156x6.3|2|2|285 Grace St; 287 Grace St
+402|168x7.0|2|2|289 Grace St; 291 Grace St
+10905|164x3.1|3|0|~292 Grace St
+1844|174x6.8|2|2|293 Grace St; 295 Grace St
+800|198x7.3|2|1|294 Grace St; 296 Grace St
+436|160x6.8|2|1|297 Grace St; 299 Grace St
+10834|47x3.8|1|0|~306 Grace St
+10897|53x3.8|1|0|~306 Grace St
+1288|54x4.5|1|0|~343 Grace St
+10872|260x3.0|7|0|~343 Grace St
+640|101x8.8|1|1|363 Grace St
+1732|186x6.5|2|1|369 Grace St; 371 Grace St
+663|89x7.0|1|0|373 Grace St
+310|191x7.0|2|0|375 Grace St; 377 Grace St
+314|191x7.4|2|0|381 Grace St; 379 Grace St
+349|183x6.0|2|0|385 Grace St; 383 Grace St
+300|193x7.1|2|0|389 Grace St; 387 Grace St
+10855|130x4.8|2|0|~421 Grace St
+294|194x7.2|2|0|425 Grace St; 427 Grace St
+612|110x7.9|1|0|429 Grace St
+359|180x6.1|2|0|433 Grace St; 431 Grace St
+650|96x7.9|1|1|435 Grace St
+1084|123x8.2|1|0|452 Grace St
+1178|96x9.2|1|0|454 Grace St
+540|136x10.0|2|0|455 Grace St; 453 Grace St
+1724|90x7.8|1|0|457 Grace St
+760|225x6.9|2|0|458 Grace St; 456 Grace St
+928|169x6.8|2|0|460 Grace St; 462 Grace St
+10844|175x3.8|4|0|~460 Grace St
+963|163x6.3|2|0|472 Grace St; 474 Grace St
+5526|49x8.5|1|2|~97 Harbord St
+5644|70x7.9|1|1|~110 Harbord St
+5207|131x7.9|2|0|120 Harbord St; 118 Harbord St
+5531|114x9.7|1|1|126 Harbord St
+5199|136x7.4|2|0|151 Harbord St; 149 Harbord St
+5184|141x7.3|2|1|153 Harbord St; 155 Harbord St
+5219|128x8.8|2|1|177 Harbord St; 179 Harbord St
+677|79x5.5|1|0|304 Harbord St
+1721|103x9.1|2|0|306 Harbord St; 308 Harbord St
+473|151x6.4|2|2|309 Harbord St; 311 Harbord St
+645|97x12.1|2|0|312 Harbord St; 310 Harbord St
+479|150x6.5|2|1|315 Harbord St; 313 Harbord St
+534|138x6.8|2|0|316 Harbord St; 314 Harbord St
+8457|139x8.3|1|1|35A Hazelton Ave
+11066|156x3.3|3|0|~56 Hazelton Ave
+11103|201x2.9|5|0|~57 Hazelton Ave
+11059|58x4.4|1|0|~78 Hazelton Ave
+8489|124x8.0|1|0|91 Hazelton Ave
+8495|122x10.0|1|1|93 Hazelton Ave
+8532|106x8.6|1|0|99 Hazelton Ave
+8551|85x6.6|1|0|104 Hazelton Ave
+8493|123x9.3|1|0|106 Hazelton Ave
+8564|79x7.4|1|0|111 Hazelton Ave
+8505|118x8.1|1|0|113 Hazelton Ave
+8465|136x9.2|1|0|115 Hazelton Ave
+11336|132x9.0|1|1|125 Hazelton Ave
+11337|132x9.0|1|1|127 Hazelton Ave
+6293|138x8.8|1|1|1 Henry St
+6292|138x9.8|1|1|3 Henry St
+6379|155x6.5|1|0|13 Henry St
+6377|146x8.4|1|1|21 Henry St
+6299|129x8.9|1|1|34 Henry St; 4 Cecil St
+6371|209x6.6|2|0|41 Henry St; 39 Henry St
+6254|175x7.4|2|0|44 Henry St; 46 Henry St
+6365|210x6.3|2|0|50 Henry St; 48 Henry St
+11272|264x3.1|6|0|~50 Henry St
+11271|100x6.2|2|0|~66 Henry St
+6303|124x5.9|1|0|67 Henry St

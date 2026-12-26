@@ -1,0 +1,239 @@
+id,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,occupied_pct,residents,jobs,confidence,homes_low,homes_high,why
+7914,95,0,0,0,5,1,95,3,0,medium,1,3,Large detached house on Austin Terrace that probably remains a single family home
+5047,98,0,0,0,2,5,92,11,0,medium,2,8,Tall semi-detached pair near the university likely split into several student flats
+8240,97,0,0,0,3,10,92,20,0,high,9,14,Row of nine Macpherson houses mostly single homes with an occasional basement unit
+4435,97,0,0,0,3,4,94,10,0,high,3,6,Three attached Clinton Street houses with perhaps one basement apartment among them
+56,97,0,0,0,3,5,93,12,0,medium,3,8,Three Markham Street row houses with a couple of rental flats likely
+8309,96,0,0,0,4,3,90,7,0,medium,2,5,Large Roxborough semi-detached pair in a wealthy area with few divided units
+2524,97,0,0,0,3,4,94,10,0,medium,3,6,Three modest houses at a Seaton Village corner with one extra flat
+8602,5,0,2,90,3,0,0,82,45,medium,0,50,Four storey retirement residence with care staff and rooms rather than ordinary homes
+2807,98,0,0,0,2,3,94,8,0,high,2,5,Narrow semi-detached pair on Clinton with probably one basement apartment
+7883,95,0,0,0,5,2,94,6,0,high,2,4,Two wide low houses on upper Walmer probably occupied by single families
+9165,92,0,1,0,7,68,94,102,2,medium,48,88,Nine storey slab on Walmer looks like an older mid-rise rental building
+8790,96,0,0,0,4,4,91,9,0,medium,2,7,Large Annex pair on Elgin Avenue with some division into flats
+244,98,0,0,0,2,5,93,12,0,medium,2,8,Tall Markham Street pair with room for apartments on separate floors
+5393,98,0,0,0,2,4,93,10,0,medium,2,6,Attached Borden Street houses near campus likely including some rented flats
+702,97,0,0,0,3,8,94,19,0,high,6,11,Six small Montrose row houses with one or two basement apartments
+5053,85,0,8,0,7,3,88,6,1,low,1,8,Three storey building on a lane without an address and probably residential
+6045,18,73,4,0,5,9,88,17,56,medium,3,17,Kensington Market block packed with food shops and a few flats above
+742,97,0,0,0,3,3,94,8,0,high,2,5,Two storey Grace Street pair with one likely basement apartment
+6363,96,0,2,0,2,5,92,12,0,medium,2,8,Henry Street pair beside the university probably divided into several student units
+5704,35,0,5,57,3,6,88,11,28,low,0,14,Three storey building housing a private school with possible homes in remaining parts
+8288,97,0,0,0,3,3,92,7,0,high,3,5,Three attached Macpherson houses mostly kept as individual family homes
+263,97,0,0,0,3,4,94,10,0,medium,2,6,Euclid Avenue pair of ordinary size with a couple of secondary flats
+2629,97,0,0,0,3,3,95,8,0,high,2,5,Manning Avenue pair in Seaton Village with one basement flat likely
+2814,97,0,0,0,3,3,95,7,0,high,2,4,Small Palmerston Avenue pair mostly used as two family houses
+5580,97,0,0,0,3,6,92,14,0,medium,3,9,Deep pair of Borden Street houses likely extended and rented as flats
+8928,95,0,3,0,2,3,91,6,0,medium,1,6,Tall single Bedford Road house that could contain several Annex apartments
+10655,97,0,0,0,3,6,93,13,0,medium,3,10,Big Brunswick Avenue pair with three floors and several rental units likely
+11366,0,4,46,44,6,0,0,0,210,medium,0,5,Seven floor College Street block likely holding offices and university or hospital space
+8977,95,0,3,0,2,3,91,7,0,medium,1,6,Detached Huron Street house in the Annex likely divided into flats
+10642,97,0,0,0,3,6,93,13,0,medium,3,10,Large Kendal pair with ample floor space for several Annex apartments
+4954,97,0,0,0,3,5,93,13,0,medium,3,8,Borden Street houses near campus with several units likely across three lots
+7742,97,0,0,0,3,2,93,5,0,high,2,4,Narrow tall Cottingham pair most likely kept as two family houses
+4763,92,0,2,2,4,25,96,43,1,medium,16,36,Three storey housing co-operative on Inkerman with a modest number of units
+8211,26,4,60,5,5,3,88,6,25,low,0,12,Wide two storey building beside Dupont tracks suggests converted offices or studios
+5364,0,85,8,0,7,0,0,0,14,low,0,3,Low retail building on prime Bloor Street with no current business recorded
+9232,97,0,0,0,3,6,93,13,0,medium,3,9,Broad Kendal Avenue pair in the Annex likely containing several flats
+7008,42,42,10,0,6,14,85,22,38,low,0,30,Five storey Yonge Street building with small shops below and probable apartments above
+5027,98,0,0,0,2,5,93,12,0,medium,2,7,Attached Willcocks Street houses by the university with student flats likely
+7895,95,0,0,0,5,2,93,6,0,high,2,4,Wide houses on Castle View Avenue suited to two affluent households
+5794,35,56,4,0,5,14,90,26,58,medium,7,22,Eight Baldwin Street market shops with flats above and food businesses below
+1790,72,22,2,0,4,45,89,76,48,medium,28,65,Nine storey new Bloor block with many small shops under rental apartments
+10715,97,0,0,0,3,5,93,12,0,medium,3,9,Howland Avenue pair in the Annex with rental flats on some floors
+7439,95,0,0,0,5,1,93,3,0,high,1,2,Large detached house on Glen Edyth Drive in a wealthy hillside area
+4982,93,0,4,0,3,7,91,14,1,medium,3,10,Bathurst Street houses near Bloor probably divided into multiple rented apartments
+9403,95,0,3,0,2,3,92,7,0,medium,1,5,Single attached Bathurst house of three floors likely split into flats
+8947,97,0,0,0,3,4,92,7,0,medium,1,7,Detached Madison Avenue house where division into small apartments is common
+10790,82,8,1,0,9,275,88,440,55,medium,210,350,Thirty-two storey condominium tower with bank pharmacy and cafe along its base
+4781,0,0,12,84,4,0,0,0,14,medium,0,2,Former house on Elmsley Place used by the university for college purposes
+4755,14,0,6,74,6,4,85,90,22,low,0,40,Four storey building in the college district likely student residence and academic rooms
+106,97,0,0,0,3,5,93,12,0,medium,2,8,Large Markham Street pair with three floors and probable extra flats
+5400,97,0,0,0,3,6,93,14,0,medium,3,9,Three Robert Street houses near campus with several rental units likely
+7326,97,0,0,0,3,1,94,3,0,high,1,2,Narrow Cottingham Street house most likely lived in by one household
+4713,80,12,1,0,7,82,88,135,20,low,55,115,Stepped Dupont mid-rise likely finished with a Dollarama and apartments above
+7676,97,0,0,0,3,2,93,5,0,high,2,4,Small Macpherson pair near the tracks used as two family houses
+292,97,0,0,0,3,3,94,8,0,high,2,5,Manning Avenue pair of modest height with one likely basement flat
+8950,90,0,8,0,2,4,90,8,1,medium,1,7,Detached Spadina Road house with three floors probably divided into apartments
+30,97,0,0,0,3,6,94,14,0,medium,4,9,Four Manning Avenue houses with a couple of secondary apartments likely
+4482,28,67,0,0,5,1,85,2,6,medium,0,2,Small Dupont Street barbecue restaurant with perhaps one flat on top
+4839,92,0,6,0,2,4,91,9,0,medium,1,7,Tall Washington Avenue house by campus likely converted into several units
+7576,97,0,0,0,3,3,93,7,0,high,2,4,Tall Rathnelly pair mainly used by families with maybe one flat
+8224,0,14,78,0,8,0,0,0,880,high,0,0,Fifteen storey Bay and Bloor office tower with shops at street level
+145,97,0,0,0,3,4,94,9,0,medium,2,6,Markham Street pair with ordinary depth and some rented basement space
+5214,72,14,10,0,4,7,90,13,4,low,2,12,Spadina buildings of three floors near College probably mostly rented flats
+6215,90,0,3,5,2,5,91,12,1,medium,1,9,Large Beverley Street house near the university likely rented as several units
+7894,95,0,0,0,5,2,93,6,0,high,2,4,Two large Castle View houses that appear to be family homes
+8377,38,50,9,0,3,3,87,5,9,medium,0,6,Davenport Road pair with a beauty salon and probable flats above
+16,82,0,3,11,4,14,92,25,2,low,1,24,Large single Clinton Street building shaped like a walk-up or converted hall
+10082,3,46,40,0,11,0,0,0,7,low,0,2,Low former industrial building beside Bathurst with a gym and workspace likely
+133,97,0,0,0,3,5,93,12,0,medium,2,8,Tall Markham Street pair with enough floors for several separate flats
+4884,97,0,0,0,3,8,93,20,0,medium,5,12,Five attached Major Street houses near campus with several rented units
+6993,17,76,3,0,4,5,83,8,43,medium,0,11,Low Yonge Street storefronts dominated by restaurants with limited space upstairs
+9144,1,0,4,92,3,0,0,1,18,high,0,1,Large historic Baptist church with a sanctuary hall and community rooms
+4466,97,0,0,0,3,3,95,8,0,high,2,4,Small Manning Avenue pair with perhaps one basement apartment between them
+10522,96,0,2,0,2,6,92,12,0,medium,2,9,Spadina Road pair of three storeys likely holding several rental apartments
+9413,97,0,0,0,3,3,94,8,0,medium,2,5,Attached Walmer Road pair with modest footprints and one likely flat
+82,91,4,2,0,3,4,93,9,1,medium,2,6,Low corner building at Clinton and Harbord with houses and rear unit
+9399,97,0,0,0,3,3,94,8,0,medium,2,6,North Annex pair on Howland with one or two secondary units
+121,97,0,0,0,3,4,94,10,0,medium,2,7,Markham Street pair with good depth and probably two extra flats
+2511,28,58,9,0,5,3,82,5,5,low,0,7,Bloor Street storefront partly vacant with event space and possible flats above
+10722,97,0,0,0,3,5,93,12,0,medium,2,9,Large Howland Avenue pair in the Annex with several units likely
+10810,0,2,7,84,7,0,0,0,850,high,0,0,Twelve storey education institute with a library and subway station entrance
+409,97,0,0,0,3,3,93,7,0,medium,1,5,Detached Palmerston Boulevard house that may contain a couple of flats
+9344,96,0,1,0,3,4,92,9,0,medium,1,7,Broad detached Brunswick Avenue house commonly divided into several Annex units
+6351,60,0,7,28,5,30,93,50,14,low,0,50,Large Cecil Street complex possibly combining apartments with community or school space
+5387,44,52,0,0,4,2,88,4,5,medium,0,3,Small Brunswick Avenue corner restaurant with a flat or two above
+8835,96,0,2,0,2,5,92,11,0,medium,2,8,Lowther Avenue pair near Bloor with roomy floors and several flats
+10431,90,0,1,0,9,62,87,102,2,medium,40,88,Five storey apartment building on Pears Avenue with underground or internal parking
+5653,0,1,78,14,7,0,0,0,1100,medium,0,0,Large government office complex near the legislature filled with public servants
+750,97,0,0,0,3,4,94,10,0,medium,3,6,Three compact Montrose houses with one likely basement or upper apartment
+5453,2,0,8,86,4,1,90,175,75,medium,0,15,College buildings on Devonshire Place with student rooms dining halls and offices
+5584,97,0,0,0,3,5,93,12,0,medium,2,8,Brunswick Avenue pair south of Harbord with student flats quite likely
+5642,31,62,3,0,4,13,89,25,50,medium,6,20,Six Spadina storefronts full of quick restaurants with apartments on upper floors
+2530,93,2,2,0,3,6,93,12,0,low,1,10,Wide Christie Street building on one lot likely a small apartment house
+9285,95,0,3,0,2,5,92,12,0,medium,2,8,Two Spadina Road houses with deep floors probably divided into flats
+6409,72,20,5,0,3,4,91,9,4,low,2,7,Low Baldwin Street pair near a restaurant strip but no business listed
+8853,97,0,0,0,3,3,92,7,0,high,2,4,Admiral Road attached houses lettered as separate homes in an affluent pocket
+9479,97,0,0,0,3,3,93,7,0,medium,1,5,Detached Walmer Road house of three floors with one or two flats
+4818,86,0,2,9,3,1,95,16,0,medium,0,4,Fraternity house on St George where members rent rooms and share facilities
+8321,97,0,0,0,3,4,91,8,0,high,3,5,Four Marlborough Place addresses indicate a small cluster of attached homes
+8658,52,43,2,0,3,6,90,11,10,medium,2,10,Dupont storefronts with a pizza shop and skin salon beneath several apartments
+8957,97,0,0,0,3,3,92,7,0,medium,2,5,Elgin Avenue pair of modest footprint used mostly as family houses
+9143,8,78,7,0,7,4,85,7,48,low,0,20,Low Bloor Street retail podium with a large pharmacy and tower alongside
+5078,97,0,0,0,3,4,93,10,0,medium,2,6,Robert Street pair near the university with some rented apartments likely
+9203,97,0,0,0,3,6,93,14,0,medium,3,10,Large Howland Avenue pair with space for several apartments in each house
+5583,97,0,0,0,3,5,93,12,0,medium,3,8,Lower Borden Street houses on three lots with several rental units
+5471,3,0,18,76,3,0,0,2,38,medium,0,4,St George Street building within campus likely used for university departments
+7537,97,0,0,0,3,3,92,7,0,high,2,4,Cottingham Street pair with tall roofs and mainly single family use
+10620,97,0,0,0,3,5,93,12,0,medium,2,8,Kendal Avenue pair in the Annex with several apartments quite possible
+81,97,0,0,0,3,5,94,12,0,medium,2,8,Deep Euclid Avenue pair with space for rented flats on some floors
+5782,86,5,2,0,7,830,89,1290,75,medium,650,1000,Very tall Bay Street condominium with a ten storey base and shops
+8905,96,0,1,0,3,4,92,8,0,low,1,6,Bernard Avenue house with three floors on two lots likely divided
+8717,97,0,0,0,3,7,92,14,0,medium,3,11,Broad Madison Avenue pair where conversion into many apartments is common
+8766,96,0,1,0,3,5,91,10,0,medium,2,8,Bedford Road houses with tall floors and an extra lettered address
+2621,97,0,0,0,3,4,94,10,0,medium,2,6,Tall Olive Avenue pair near Bathurst with a couple of flats likely
+5070,97,0,0,0,3,4,93,10,0,medium,2,6,Borden Street pair near campus with some basement or upper apartments
+9340,97,0,0,0,3,5,93,12,0,medium,2,8,Brunswick Avenue pair of three storeys close to Bloor with rental flats
+7642,97,0,0,0,3,1,94,3,0,medium,1,3,Attached Cottingham Road house probably occupied by one well-off household
+1773,3,0,3,92,2,0,0,1,4,high,0,1,Neighbourhood church on Manning Avenue with a small staff and hall
+7070,83,9,0,0,8,790,88,1230,240,medium,640,950,Supertall condominium with several storeys of shops now open at its base
+8359,97,0,0,0,3,2,92,5,0,high,2,4,Attached Macpherson pair most likely kept as two separate family homes
+10517,96,0,1,0,3,6,92,11,0,medium,1,10,Very large detached Madison Avenue house likely divided into several apartments
+2610,97,0,0,0,3,4,94,10,0,medium,2,6,Tall pair on Palmerston Gardens with one or two extra flats
+150,97,0,0,0,3,3,95,8,0,high,2,4,Low Grace Street pair with a likely basement unit in one house
+4337,97,0,0,0,3,3,95,7,0,high,2,4,Small Palmerston Avenue pair in Seaton Village mostly used by families
+2756,97,0,0,0,3,3,94,7,0,high,2,4,Attached Markham Street houses north of Bloor with little spare space
+392,97,0,0,0,3,3,95,8,0,high,2,4,Small Grace Street pair with perhaps one basement apartment rented out
+8279,28,52,16,0,4,3,86,5,13,medium,0,6,Davenport Road building with skin clinics below and a few flats above
+5668,3,0,7,85,5,2,88,130,60,low,0,30,Large college complex on St Joseph Street combining residence rooms and offices
+6204,96,0,1,0,3,6,92,15,0,medium,2,10,Large Ross Street pair near campus likely rented to groups of students
+44,97,0,0,0,3,5,94,13,0,medium,3,8,Three Manning Avenue houses with some rented apartments likely among them
+10261,87,2,1,0,10,78,80,128,5,medium,50,110,Twelve storey luxury mid-rise on Davenport with large condominium homes
+10310,3,75,18,0,4,0,0,0,42,high,0,2,Four storey Yorkville building with restaurant boutiques and personal care clinics upstairs
+6054,62,33,2,0,3,5,92,10,5,medium,3,7,Small Kensington corner with a cafe and several tiny homes on Nassau
+7316,97,0,0,0,3,1,92,3,0,medium,1,3,Tall narrow Sidney Street house likely a single modern or renovated home
+2579,84,8,0,0,8,2,50,2,0,low,1,3,Low older Christie building with a fresh permit suggesting it will be replaced
+2549,95,0,2,0,3,3,94,7,0,medium,2,5,Low Christie Street pair with small floors and one possible basement flat
+9464,97,0,0,0,3,3,93,7,0,medium,1,5,Detached Howland Avenue house likely containing a second or third apartment
+4516,55,41,0,0,4,2,90,4,4,medium,1,3,Bloor Street hair salon with one or two apartments over the shop
+10709,97,0,0,0,3,5,93,12,0,medium,2,8,Howland Avenue pair in the Annex with a few divided floors
+4971,97,0,0,0,3,5,93,13,0,medium,3,7,Three attached Robert Street houses near campus with extra units likely
+5600,22,73,0,0,5,2,85,4,12,medium,0,4,Low College Street storefronts with a diner and bar plus small flats
+410,97,0,0,0,3,3,94,8,0,high,2,4,Narrow Manning Avenue pair with a likely basement apartment in one
+5363,1,0,15,81,3,0,0,4,42,high,0,3,Medieval studies institute on campus with library classrooms and scholar offices
+10462,97,0,0,0,3,4,92,9,0,medium,2,7,Wide Admiral Road pair in the Annex with some apartments likely
+4970,0,88,4,0,8,0,0,0,8,high,0,0,Midas car repair shop on Bathurst with service bays and small office
+10765,96,0,1,0,3,3,94,7,0,medium,2,5,Compact Bathurst Street pair north of Dupont with one likely flat
+4793,2,3,21,58,16,0,0,0,30,low,0,6,Large low building behind Huron Street probably used by the university
+6015,37,57,2,0,4,2,88,4,6,medium,0,3,Augusta Avenue furniture and clothing shop with a small home above
+5004,97,0,0,0,3,5,93,12,0,medium,2,7,Robert Street pair near the university with several student rentals likely
+5599,33,0,8,55,4,4,90,8,12,low,0,12,Wide Lippincott building on two lots may be a school or hall
+5006,97,0,0,0,3,4,93,11,0,medium,2,7,Major Street pair near campus with a couple of rented flats
+4491,97,0,0,0,3,1,94,3,0,medium,1,3,Tall narrow Follis Avenue house likely renovated for a single household
+9254,97,0,0,0,3,5,93,11,0,medium,2,8,Albany Avenue pair close to Bloor with several flats quite likely
+9626,97,0,0,0,3,1,94,3,0,medium,1,3,Tall north Annex house on a small footprint likely one family
+8969,97,0,0,0,3,3,92,7,0,medium,2,5,Compact Huron Street pair in the Annex with perhaps one flat
+5106,97,0,0,0,3,3,93,7,0,medium,1,5,Detached Lippincott house near Bloor that likely has a rented flat
+8330,97,0,0,0,3,3,92,7,0,medium,2,5,Large Macpherson pair used mainly by families with maybe one flat
+6150,97,0,0,0,3,9,94,22,0,medium,7,14,Cecil and Beverley townhouse cluster with eight lettered addresses on one lot
+2627,97,0,0,0,3,3,94,8,0,high,2,5,Barton Avenue pair of typical size with one likely basement unit
+9535,88,0,9,0,3,4,90,7,1,medium,1,7,Tall Walmer Road house beside Bloor likely converted to small apartments
+2647,97,0,0,0,3,3,94,7,0,high,2,4,Euclid Avenue attached houses with separate addresses and one possible flat
+8252,93,0,4,0,3,5,89,9,1,medium,4,7,Four Hazelton Avenue houses in Yorkville mainly used as expensive homes
+1813,97,0,0,0,3,2,94,6,0,medium,1,4,Detached Markham Street house with one probable basement or upper flat
+5029,97,0,0,0,3,4,93,10,0,medium,2,6,Attached Ulster Street houses near campus with one or two flats
+10634,92,0,1,0,7,98,94,148,3,medium,70,125,Ten to twelve storey Spadina Road apartment block near the subway
+2768,97,0,0,0,3,3,95,7,0,high,2,4,Small Palmerston Avenue pair with maybe one secondary apartment between them
+5327,96,0,0,0,4,2,93,5,0,medium,1,3,Tiny attached Brunswick Avenue building with two addresses beside a parkette
+1815,97,0,0,0,3,4,94,10,0,medium,2,7,Markham Street pair with full upper floors and some flats likely
+10043,0,93,0,0,7,0,0,0,21,high,0,0,Single storey Davenport strip with Tim Hortons Pizza Nova and vacant unit
+27,96,0,0,0,4,7,96,20,0,high,7,10,Row of seven Nancy Pocock Place townhouses each holding one household
+10454,97,0,0,0,3,3,91,7,0,medium,1,6,Large detached Admiral Road house that could contain several Annex flats
+9289,97,0,0,0,3,6,93,13,0,medium,3,9,Albany Avenue pair near Bloor with multiple rental apartments quite likely
+6124,48,43,4,0,5,5,90,10,7,low,1,8,Low Kensington building across five lots with probable shops and small flats
+9334,97,0,0,0,3,4,94,10,0,medium,2,7,Tall Howland Avenue pair in the north Annex with some flats
+2492,93,0,1,2,4,58,95,90,2,medium,35,82,Bathurst mid-rise beside Vermont Square most likely a rental apartment building
+10002,95,0,0,0,5,2,92,5,0,medium,2,4,Poplar Plains Crescent pair in a wealthy area with little division
+6209,81,14,2,0,3,4,90,9,2,medium,1,8,Large Beverley Street pair including a bed and breakfast and some homes
+4004,0,0,3,93,4,0,0,0,85,medium,0,0,Very large low building without address most resembles a public school
+9363,96,0,0,0,4,6,93,12,0,high,4,7,Howland Avenue house with lettered addresses showing about six separate units
+977,97,0,0,0,3,3,95,8,0,high,2,4,Small Montrose Avenue pair with one basement apartment reasonably likely
+9249,97,0,0,0,3,6,93,13,0,medium,3,9,Broad Brunswick Avenue pair in the Annex likely split into apartments
+8371,97,0,0,0,3,2,93,5,0,high,2,4,Attached Marlborough Avenue houses mostly kept as single family homes
+10278,8,71,15,0,6,4,78,6,125,medium,0,10,Yorkville corner of restaurants boutiques and salons with limited upper floor homes
+5847,86,5,5,0,4,8,91,17,2,medium,3,12,Three Bathurst Street houses of three storeys likely divided into flats
+10327,4,0,89,0,7,0,0,0,34,high,0,2,Prince Arthur Avenue building occupied by a private financial advisory firm
+8737,95,0,2,0,3,7,92,15,0,medium,3,11,Large Huron Street pair near campus likely holding several rental units
+352,97,0,0,0,3,3,93,7,0,medium,1,5,Detached Palmerston Boulevard house with one or two rented flats likely
+5445,58,0,10,29,3,7,91,20,7,low,0,16,Large St George Street house could be apartments or shared student housing
+10497,95,0,2,0,3,4,91,9,0,medium,1,8,Big detached Bedford Road house with likely conversion into several flats
+5570,97,0,0,0,3,9,94,23,0,high,6,13,Six Major Street row houses near campus with several basement flats
+49,93,3,1,0,3,7,93,15,0,medium,4,10,Markham and Harbord corner with lettered addresses suggesting several separate homes
+9353,94,0,3,0,3,5,92,10,0,medium,2,8,Bathurst Street pair near the subway likely split into rental flats
+7830,97,0,0,0,3,1,94,3,0,medium,1,3,Tall narrow attached Rathnelly house probably used by a single family
+8985,96,0,0,0,4,3,91,6,0,medium,2,5,Tall Tranby Avenue pair in the Annex with maybe one flat
+6398,77,0,5,8,10,13,90,22,2,low,0,24,Six storey unaddressed building behind Cecil Street may be small apartments
+7504,96,0,0,0,4,3,92,7,0,medium,2,5,Tall Poplar Plains pair with mainly family use and one possible flat
+7498,97,0,0,0,3,3,93,7,0,high,2,4,Rathnelly Avenue pair of ordinary size lived in mostly by families
+1794,58,36,3,0,3,6,83,11,8,low,2,12,Older Bathurst storefronts with convenience and food shops still operating despite permit
+218,94,0,3,0,3,5,92,11,0,medium,2,8,Bathurst Street pair near Bloor with three floors and likely flats
+156,94,0,3,0,3,5,92,12,0,medium,2,8,Bathurst Street pair north of College likely rented as several units
+7083,0,86,3,0,11,0,0,0,7,high,0,0,Canadian Tire gas station with a kiosk convenience store and canopy
+4878,97,0,0,0,3,8,93,20,0,high,6,12,Six Borden Street row houses near campus with several rental flats
+8822,97,0,0,0,3,2,91,5,0,medium,1,5,Detached Admiral Road house in an expensive pocket with possible second unit
+10202,93,0,0,0,7,2,90,4,0,low,1,6,Very small Belmont Street footprint shared by several nearby townhouse addresses
+8851,96,0,1,0,3,5,92,11,0,medium,2,8,Huron Street pair in the Annex with full upper floors and flats
+10619,97,0,0,0,3,6,92,13,0,medium,3,9,Large Walmer Road pair with three floors likely divided into apartments
+4488,97,0,0,0,3,5,94,12,0,high,3,7,Three attached Clinton Street houses with a couple of basement flats
+4756,3,0,16,78,3,0,0,8,52,medium,0,5,Victoria University building on Charles Street with academic rooms and offices
+8992,97,0,0,0,3,2,93,5,0,high,2,4,Tall compact Chicora Avenue pair most likely used by two families
+139,97,0,0,0,3,4,94,10,0,medium,2,7,Euclid Avenue pair near Bloor with one or two rented flats
+4347,97,0,0,0,3,3,95,8,0,high,2,4,Modest Palmerston Avenue pair in Seaton Village with maybe one flat
+10510,97,0,0,0,3,5,92,11,0,medium,2,8,Huron Street pair in the Annex with several divided floors likely
+415,97,0,0,0,3,3,93,7,0,medium,1,5,Detached Palmerston Boulevard house with full floors and probable rented units
+8656,96,0,1,0,3,6,91,13,0,medium,2,11,Very large Admiral Road pair with room for several spacious apartments
+4882,97,0,0,0,3,6,94,15,0,medium,4,9,Four Ulster Street houses near campus with a few extra flats
+10040,97,0,0,0,3,5,93,12,0,medium,3,8,Three attached Walmer Road houses with full floors and some flats
+5671,2,0,17,77,4,0,0,6,42,medium,0,4,Unaddressed building on Queen's Park Crescent most likely used by a college
+58,97,0,0,0,3,4,94,10,0,high,3,6,Three small Euclid Avenue row houses with one basement flat likely
+4804,68,3,12,14,3,14,91,27,8,low,3,24,Large Spadina Avenue building near campus likely apartments with some offices
+221,95,0,2,0,3,6,92,13,0,medium,2,9,Tall Bathurst Street pair near College suited to several rental flats
+8636,87,0,9,0,4,8,90,15,3,medium,2,14,Large Lowther Avenue pair near Yorkville likely apartments with some office use
+9417,97,0,0,0,3,3,93,7,0,medium,1,5,Attached Kendal Avenue house of three floors with probable extra flats
+8792,95,0,2,0,3,6,92,13,0,medium,2,9,Tall Spadina Road pair near Dupont likely divided into several apartments
+4749,0,0,2,95,3,0,0,0,88,high,0,0,Large Catholic secondary school on Wellesley with several floors of classrooms
+9210,97,0,0,0,3,7,93,15,0,medium,3,11,Large Howland Avenue pair near Bloor with many possible rental units
+2494,2,14,5,75,4,0,0,0,12,high,0,1,Former Buddhist church now used for community events and martial arts classes
+7430,95,0,0,0,5,2,92,5,0,medium,1,3,Large Glen Edyth Drive building with two addresses in an affluent enclave
+4986,97,0,0,0,3,5,93,12,0,medium,2,8,Brunswick Avenue pair near campus with several student flats likely
+6479,95,0,0,0,5,4,88,8,0,medium,2,5,Small new infill on Glasgow Street with four addresses for separate units
+5479,12,3,22,58,5,2,88,4,34,low,0,15,Tall narrow building behind College Street likely serves university or hospital functions
+9155,79,0,3,13,5,19,91,34,4,low,0,34,Three storey block beside a church is probably apartments or church related
+478,97,0,0,0,3,3,93,7,0,medium,1,5,Corner Palmerston Boulevard house with a second Lennox address suggesting another flat
+2539,97,0,0,0,3,4,94,10,0,high,3,6,Three small Manning Avenue houses with one basement apartment probably rented
+8993,94,0,1,0,5,2,91,5,0,medium,1,4,Compact pair of lots near Admiral Road without its own street address
+10500,87,0,2,8,3,1,95,17,0,medium,0,4,Fraternity house on St George with shared rooms for many student members
+2489,1,0,3,92,4,0,0,145,135,high,0,2,Four storey nursing home with many resident beds and shift care staff
+2633,97,0,0,0,3,3,95,8,0,high,2,4,Olive Avenue pair in Seaton Village with perhaps one basement flat
+3040,95,0,0,0,5,1,50,1,0,low,1,2,Small attached Christie house with a recent permit suggesting replacement is near

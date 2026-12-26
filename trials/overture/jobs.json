@@ -1,0 +1,23 @@
+{
+ "main run": {
+  "total": 28840,
+  "shops": 8827,
+  "office": 16232,
+  "institution": 3431,
+  "homes only": 350
+ },
+ "without": {
+  "total": 27196,
+  "shops": 8221,
+  "office": 15435,
+  "institution": 3192,
+  "homes only": 349
+ },
+ "with": {
+  "total": 32187,
+  "shops": 9928,
+  "office": 18117,
+  "institution": 3742,
+  "homes only": 400
+ }
+}

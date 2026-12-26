@@ -1,0 +1,824 @@
+id|footprint_m2 x average_height_m, per piece|lots|touching|address (~ = none of its own, this is the nearest)
+3399|94x6.8|1|1|9 Heather St
+3420|89x6.4|1|0|10 Heather St
+3461|79x8.7|1|1|12 Heather St
+3220|122x4.6|2|2|14 Heather St
+3408|92x5.8|1|1|16 Heather St
+3325|107x7.0|1|0|35 Heather St
+3156|130x6.9|1|0|36 Heather St
+3234|120x5.3|1|0|37 Heather St
+6796|126x6.1|1|0|2 Heddington Ave
+5489|82x6.6|1|1|4 Heddington Ave
+5635|70x4.8|1|0|11 Heddington Ave
+5248|95x6.4|1|0|15 Heddington Ave
+5537|80x6.2|1|1|16 Heddington Ave
+6793|130x9.8|1|0|17 Heddington Ave
+5626|73x6.2|1|0|18 Heddington Ave
+6797|106x5.9|1|0|20 Heddington Ave
+5189|98x8.0|1|0|24 Heddington Ave
+5268|94x6.5|1|0|28 Heddington Ave
+5454|85x6.9|1|0|31 Heddington Ave
+5519|81x6.5|1|0|32 Heddington Ave
+5270|94x7.2|1|1|33 Heddington Ave
+6791|104x6.2|1|1|35 Heddington Ave
+4952|114x6.8|1|0|36 Heddington Ave
+5166|100x8.3|1|0|38 Heddington Ave
+5478|83x7.1|1|0|39 Heddington Ave
+5471|83x7.5|1|1|41 Heddington Ave
+5372|89x7.0|1|0|42 Heddington Ave
+5336|91x6.9|1|1|43 Heddington Ave
+5190|98x6.5|1|0|44 Heddington Ave
+5497|82x7.4|1|1|45 Heddington Ave
+5143|101x6.6|1|0|48 Heddington Ave
+5386|88x6.7|1|1|49 Heddington Ave
+5005|110x6.6|1|1|50 Heddington Ave
+5455|84x7.5|1|1|51 Heddington Ave
+5299|93x5.8|1|1|53 Heddington Ave
+5564|79x7.0|1|1|55 Heddington Ave
+5410|87x6.4|1|1|56 Heddington Ave
+4802|128x5.8|1|1|57 Heddington Ave
+5112|103x6.6|1|1|58 Heddington Ave
+4988|111x5.6|1|0|59 Heddington Ave
+5594|76x6.3|1|1|60 Heddington Ave
+6792|123x5.9|1|1|61 Heddington Ave
+5271|94x6.5|1|1|62 Heddington Ave
+5428|86x6.3|1|1|63 Heddington Ave
+5412|87x7.0|1|1|64 Heddington Ave
+5240|96x6.9|1|1|65 Heddington Ave
+5413|87x5.6|1|0|66 Heddington Ave
+5351|90x7.4|1|1|67 Heddington Ave
+4946|114x4.8|1|0|69 Heddington Ave
+4810|126x8.3|1|1|84 Heddington Ave
+5014|110x7.6|1|2|86 Heddington Ave
+5296|93x6.6|1|1|88 Heddington Ave
+6321|92x7.6|1|1|90 Heddington Ave
+4680|144x7.3|1|1|91 Heddington Ave
+6324|107x7.1|1|1|92 Heddington Ave
+6315|95x8.5|1|1|94 Heddington Ave
+5103|104x7.5|2|0|95 Heddington Ave
+6325|90x6.7|1|1|96 Heddington Ave
+5549|79x8.8|1|1|97 Heddington Ave
+5443|85x7.9|1|1|98 Heddington Ave
+5563|79x8.0|1|1|99 Heddington Ave
+5327|91x6.5|1|1|101 Heddington Ave
+5404|87x7.1|1|1|104 Heddington Ave
+5402|87x6.2|1|1|105 Heddington Ave
+5181|99x6.6|1|1|106 Heddington Ave
+5400|87x7.3|1|1|107 Heddington Ave
+5420|86x8.4|1|1|108 Heddington Ave
+5625|73x7.3|1|1|109 Heddington Ave
+5439|85x12.1|1|1|110 Heddington Ave
+6319|110x7.7|1|1|111 Heddington Ave
+6322|98x10.0|1|1|112 Heddington Ave
+5405|87x7.3|1|1|114 Heddington Ave
+6311|85x6.9|1|1|115 Heddington Ave
+5379|88x7.1|1|1|116 Heddington Ave
+5503|82x7.3|1|1|117 Heddington Ave
+5052|107x9.2|1|1|118 Heddington Ave
+5229|96x6.8|1|1|121 Heddington Ave
+5341|90x7.2|1|1|122 Heddington Ave
+5472|83x7.7|1|1|123 Heddington Ave
+5325|91x7.4|1|1|124 Heddington Ave
+5238|96x6.3|1|1|127 Heddington Ave
+6320|119x6.8|1|1|128 Heddington Ave
+5553|79x7.3|1|1|129 Heddington Ave
+5153|100x6.5|1|0|130 Heddington Ave
+5608|75x7.2|1|1|131 Heddington Ave
+5364|89x7.4|1|0|132 Heddington Ave
+5570|78x7.2|1|1|133 Heddington Ave
+4798|128x6.5|1|1|134 Heddington Ave
+5638|69x6.2|1|1|135 Heddington Ave
+5569|78x6.5|1|0|137 Heddington Ave
+5369|89x7.1|1|0|138 Heddington Ave
+5363|89x6.2|1|0|140 Heddington Ave
+5411|87x6.0|1|0|142 Heddington Ave
+5562|79x6.2|1|0|144 Heddington Ave
+4446|76x6.2|1|1|36 Helendale Ave
+6628|80x6.2|1|1|38 Helendale Ave
+4397|85x6.9|1|0|40 Helendale Ave
+6631|85x5.8|1|0|50 Helendale Ave
+4399|84x6.2|1|0|58 Helendale Ave; 54 Helendale Ave
+4315|97x4.9|1|0|61 Helendale Ave
+4440|77x6.8|1|0|65 Helendale Ave
+4381|87x7.5|1|0|79 Helendale Ave
+6644|121x5.8|2|0|84 Helendale Ave; 86 Helendale Ave
+6661|60x5.4|1|0|88 Helendale Ave
+4007|146x6.9|1|0|91 Helendale Ave
+4290|100x5.7|1|0|94 Helendale Ave; 96 Helendale Ave
+6678|118x7.3|2|0|95 Helendale Ave; 97 Helendale Ave
+6645|133x4.6|1|1|98 Helendale Ave
+4168|114x7.7|1|1|101 Helendale Ave
+6635|61x6.0|1|1|102 Helendale Ave
+4476|49x5.2|1|1|103 Helendale Ave
+6641|56x4.8|1|0|104 Helendale Ave
+3879|186x6.5|3|0|107 Helendale Ave; 109 Helendale Ave; 105 Helendale Ave
+6660|87x6.2|1|0|108 Helendale Ave
+6652|50x5.7|1|1|112 Helendale Ave
+4135|121x6.8|2|0|113 Helendale Ave; 111 Helendale Ave
+6658|82x7.1|1|2|114 Helendale Ave
+4464|68x7.1|1|1|116 Helendale Ave
+4065|132x6.2|2|0|117 Helendale Ave; 115 Helendale Ave
+6643|72x6.8|1|1|118 Helendale Ave
+6669|121x10.2|1|1|121 Helendale Ave
+6640|101x7.3|1|1|122 Helendale Ave
+6642|77x7.9|1|0|126 Helendale Ave
+4424|80x7.2|1|0|130 Helendale Ave
+4451|74x6.2|1|1|131 Helendale Ave
+6674|98x7.9|1|1|133 Helendale Ave
+6646|80x7.1|1|1|134 Helendale Ave
+4474|59x6.1|1|1|136 Helendale Ave
+4364|89x7.8|1|1|137 Helendale Ave
+4264|103x7.8|1|1|139 Helendale Ave
+6653|109x6.0|2|1|140 Helendale Ave; 138 Helendale Ave
+4151|118x7.2|1|1|143 Helendale Ave
+6647|99x7.1|2|1|144 Helendale Ave; 142 Helendale Ave
+13721|70x6.0|1|1|14 Henning Ave
+13720|78x6.0|1|1|16 Henning Ave
+6680|128x6.6|2|0|17 Henning Ave; 19 Henning Ave
+4011|145x6.6|2|0|18 Henning Ave; 20 Henning Ave
+4109|125x6.3|2|0|21 Henning Ave; 23 Henning Ave
+4006|146x6.4|2|0|24 Henning Ave; 22 Henning Ave
+4012|145x6.6|2|0|26 Henning Ave; 28 Henning Ave
+4107|125x7.2|2|0|27 Henning Ave; 25 Henning Ave
+6679|125x6.6|2|0|29 Henning Ave; 31 Henning Ave
+6684|144x6.8|2|0|32 Henning Ave; 30 Henning Ave
+4083|129x7.4|2|0|33 Henning Ave; 35 Henning Ave
+4002|147x6.6|2|0|36 Henning Ave; 34 Henning Ave
+4458|71x6.2|1|0|37 Henning Ave
+297|136x6.8|1|0|3 Highbourne Rd
+2467|144x7.2|1|0|5 Highbourne Rd
+2449|155x7.0|1|0|7 Highbourne Rd
+2455|149x8.4|1|0|9 Highbourne Rd
+13635|171x3.9|3|0|~9 Highbourne Rd
+13634|188x3.5|4|0|~14 Highbourne Rd
+13631|110x4.2|2|0|~17 Highbourne Rd
+259|142x8.4|1|0|19 Highbourne Rd
+230|150x6.4|1|0|20 Highbourne Rd
+527|101x7.1|1|0|22 Highbourne Rd
+396|119x7.0|1|0|23 Highbourne Rd
+2595|96x3.8|1|1|24 Highbourne Rd
+2459|112x7.5|1|0|25 Highbourne Rd
+2456|149x9.3|1|2|26 Highbourne Rd
+507|104x6.7|1|0|27 Highbourne Rd
+2471|108x8.5|1|0|29 Highbourne Rd
+2469|100x6.1|1|1|30 Highbourne Rd
+2470|165x7.0|1|0|32 Highbourne Rd
+383|121x6.7|1|0|63 Highbourne Rd
+282|138x8.0|1|0|65 Highbourne Rd
+440|113x7.2|1|0|67 Highbourne Rd
+2555|138x3.6|1|0|69 Highbourne Rd
+2534|176x3.4|1|0|70 Highbourne Rd
+150|175x5.8|1|0|71 Highbourne Rd
+476|108x7.0|1|0|72 Highbourne Rd
+2126|154x6.7|1|0|73 Highbourne Rd
+420|116x7.2|1|0|75 Highbourne Rd
+573|93x7.1|1|0|76 Highbourne Rd
+249|143x6.4|1|0|77 Highbourne Rd
+182|166x7.2|1|0|79 Highbourne Rd
+257|142x7.4|1|0|80 Highbourne Rd
+2542|165x4.8|1|0|81 Highbourne Rd
+2128|147x7.9|1|0|82 Highbourne Rd
+183|166x7.2|1|0|84 Highbourne Rd
+262|141x6.7|1|0|89 Highbourne Rd
+224|153x6.5|1|0|90 Highbourne Rd
+2031|112x7.6|1|0|91 Highbourne Rd
+556|96x9.1|1|0|92 Highbourne Rd
+201|157x6.5|1|0|93 Highbourne Rd
+2584|105x6.3|1|0|94 Highbourne Rd
+378|121x6.9|1|1|95 Highbourne Rd
+323|131x8.9|1|0|96 Highbourne Rd
+2026|183x7.2|1|1|97 Highbourne Rd
+347|125x7.4|1|0|98 Highbourne Rd
+2032|169x6.8|2|0|99 Highbourne Rd
+362|124x7.0|1|0|100 Highbourne Rd
+263|141x7.5|2|0|101 Highbourne Rd
+216|155x6.9|1|0|103 Highbourne Rd
+418|116x6.9|1|0|104 Highbourne Rd
+196|160x4.9|2|0|105 Highbourne Rd
+300|135x6.9|1|0|106 Highbourne Rd
+276|138x6.0|1|0|107 Highbourne Rd
+454|111x6.7|1|0|108 Highbourne Rd
+250|143x7.5|1|0|109 Highbourne Rd
+213|155x5.9|1|0|110 Highbourne Rd
+357|124x7.4|1|0|111 Highbourne Rd
+402|118x6.7|1|0|112 Highbourne Rd
+352|125x6.1|1|0|113 Highbourne Rd
+2532|177x3.4|1|1|114 Highbourne Rd
+321|131x7.6|1|0|115 Highbourne Rd
+317|132x6.7|1|1|116 Highbourne Rd
+403|118x7.9|1|0|118 Highbourne Rd
+265|141x7.3|1|0|119 Highbourne Rd
+2551|142x3.8|1|0|120 Highbourne Rd
+271|139x6.9|1|0|121 Highbourne Rd
+302|134x6.5|1|0|123 Highbourne Rd
+401|118x6.8|1|0|124 Highbourne Rd
+247|144x6.5|1|0|125 Highbourne Rd
+301|135x6.7|2|0|126 Highbourne Rd
+344|127x6.9|1|1|127 Highbourne Rd
+251|143x6.2|1|0|128 Highbourne Rd
+2023|149x9.5|1|1|129 Highbourne Rd
+1910|190x7.3|1|0|137 Highbourne Rd
+524|102x6.5|1|0|140 Highbourne Rd
+147|176x6.7|1|0|141 Highbourne Rd
+204|156x7.5|1|0|142 Highbourne Rd
+161|171x7.3|1|0|143 Highbourne Rd
+1909|169x6.2|1|0|152 Highbourne Rd; 152A Highbourne Rd
+13655|168x2.8|4|0|~152 Highbourne Rd
+1903|95x6.9|1|0|154 Highbourne Rd
+289|137x7.7|1|1|168 Highbourne Rd
+187|164x6.3|1|0|169 Highbourne Rd
+366|124x6.4|1|1|170 Highbourne Rd
+441|113x6.7|1|1|172 Highbourne Rd
+636|82x5.8|1|1|174 Highbourne Rd
+576|93x6.6|1|0|176 Highbourne Rd
+1916|132x10.2|1|2|177A Highbourne Rd
+1917|134x8.9|1|2|177B Highbourne Rd
+1906|110x5.4|1|0|178 Highbourne Rd
+641|80x7.5|1|1|179 Highbourne Rd
+513|103x6.1|1|0|180 Highbourne Rd
+654|76x8.3|1|1|181 Highbourne Rd
+1902|88x6.6|1|0|182 Highbourne Rd
+658|76x6.6|1|1|183 Highbourne Rd
+286|137x7.8|1|0|184 Highbourne Rd
+635|82x5.8|1|0|185 Highbourne Rd
+908|186x7.3|2|0|3 Hillholm Rd
+935|174x7.3|1|0|4 Hillholm Rd
+991|160x7.5|1|1|6 Hillholm Rd
+971|165x6.8|1|0|7 Hillholm Rd
+2457|209x6.8|1|0|9 Hillholm Rd
+2663|170x2.4|1|0|10 Hillholm Rd
+1004|156x7.1|1|0|11 Hillholm Rd
+1032|147x6.1|1|0|12 Hillholm Rd
+1014|153x7.5|1|0|13 Hillholm Rd
+1023|149x6.7|1|0|14 Hillholm Rd
+13629|60x3.9|1|0|~14 Hillholm Rd
+2656|180x4.7|1|0|15 Hillholm Rd
+2461|164x7.2|1|0|17 Hillholm Rd
+896|189x6.5|1|0|47 Hillholm Rd
+13654|198x5.0|3|0|~47 Hillholm Rd
+921|180x7.5|1|0|57 Hillholm Rd
+13650|56x4.6|1|0|~57 Hillholm Rd
+2644|195x4.4|1|0|59 Hillholm Rd
+2610|293x3.4|1|0|73 Hillholm Rd
+5072|106x5.7|1|0|2 Hillhurst Blvd
+4617|166x5.7|1|0|3 Hillhurst Blvd
+4616|166x5.4|1|0|4 Hillhurst Blvd
+4583|182x5.2|1|0|5 Hillhurst Blvd
+6469|155x6.7|1|0|6 Hillhurst Blvd
+4986|111x7.8|1|0|7 Hillhurst Blvd
+4710|140x6.4|1|0|8 Hillhurst Blvd
+4696|142x7.8|1|0|10 Hillhurst Blvd
+4624|161x5.9|1|0|11 Hillhurst Blvd
+4794|128x5.1|1|0|14 Hillhurst Blvd
+6473|191x5.6|1|0|15 Hillhurst Blvd
+6482|172x7.1|1|0|16 Hillhurst Blvd
+4599|173x5.4|1|0|18 Hillhurst Blvd
+4807|126x6.5|1|0|19 Hillhurst Blvd
+4605|170x6.4|1|0|20 Hillhurst Blvd
+4572|189x6.9|1|0|21 Hillhurst Blvd
+13604|76x3.6|1|0|~21 Hillhurst Blvd
+5234|96x5.6|1|0|22 Hillhurst Blvd
+6479|133x6.5|1|0|29 Hillhurst Blvd
+4646|151x5.9|1|0|31 Hillhurst Blvd
+4604|171x7.0|1|0|33 Hillhurst Blvd
+4602|172x6.8|1|0|37 Hillhurst Blvd
+5064|106x4.9|1|0|38 Hillhurst Blvd
+4912|117x5.8|1|0|39 Hillhurst Blvd
+6461|167x7.1|1|0|40 Hillhurst Blvd
+4623|162x7.2|1|0|41 Hillhurst Blvd
+6459|131x4.6|1|0|42 Hillhurst Blvd
+4628|158x6.1|1|0|44 Hillhurst Blvd
+4664|148x8.4|1|0|46 Hillhurst Blvd
+4580|184x5.9|1|0|48 Hillhurst Blvd
+4594|176x7.0|1|0|50 Hillhurst Blvd
+5115|103x7.4|1|0|53 Hillhurst Blvd
+6485|194x7.3|1|0|55 Hillhurst Blvd
+4601|172x7.4|1|0|56 Hillhurst Blvd
+4775|130x7.0|1|0|58 Hillhurst Blvd
+4675|146x6.6|1|0|59 Hillhurst Blvd
+6454|140x7.6|1|0|60 Hillhurst Blvd
+4598|173x6.3|1|0|62 Hillhurst Blvd
+4636|157x5.9|1|0|64 Hillhurst Blvd
+4589|177x6.7|1|0|65 Hillhurst Blvd
+6470|179x6.4|1|0|67 Hillhurst Blvd
+6481|164x6.6|1|0|71 Hillhurst Blvd
+4823|124x7.4|1|0|73 Hillhurst Blvd
+4631|157x6.9|1|0|75 Hillhurst Blvd
+4638|155x7.1|1|0|77 Hillhurst Blvd
+4703|141x9.8|1|0|80 Hillhurst Blvd
+4869|121x5.9|1|0|82 Hillhurst Blvd
+4687|143x7.0|1|0|83 Hillhurst Blvd
+4830|124x6.5|1|0|85 Hillhurst Blvd
+4660|148x6.2|1|0|86 Hillhurst Blvd
+4669|147x9.0|1|0|88 Hillhurst Blvd
+4939|115x7.2|1|0|103 Hillhurst Blvd
+5087|104x7.5|1|0|105 Hillhurst Blvd
+4780|130x6.6|1|0|107 Hillhurst Blvd
+8995|66x11.5|1|0|31 Hillsdale Ave E
+8998|59x9.0|1|1|33 Hillsdale Ave E
+9827|91x6.2|1|1|35 Hillsdale Ave E
+9834|92x6.5|1|0|37 Hillsdale Ave E
+9826|176x6.5|2|0|41 Hillsdale Ave E; 39 Hillsdale Ave E
+8665|198x6.0|4|0|~42 Hillsdale Ave E
+8832|104x8.8|1|1|45 Hillsdale Ave E
+8928|84x8.2|1|2|47 Hillsdale Ave E
+9824|95x7.4|1|1|51 Hillsdale Ave E
+9814|97x7.7|1|0|52 Hillsdale Ave E
+9810|85x9.4|1|1|54 Hillsdale Ave E
+9795|92x6.9|1|2|58 Hillsdale Ave E
+9833|124x7.2|1|0|59 Hillsdale Ave E
+9798|113x7.1|1|2|60 Hillsdale Ave E
+8895|89x6.7|1|1|62 Hillsdale Ave E
+9832|120x7.4|1|0|63 Hillsdale Ave E
+13695|66x3.8|1|0|~63 Hillsdale Ave E
+8689|166x7.2|2|0|66 Hillsdale Ave E; 68 Hillsdale Ave E
+8985|72x7.6|1|1|67 Hillsdale Ave E
+9829|114x7.9|1|1|71 Hillsdale Ave E
+8691|166x7.3|2|0|72 Hillsdale Ave E; 74 Hillsdale Ave E
+9830|139x6.7|1|1|75 Hillsdale Ave E
+8887|91x5.4|1|1|77 Hillsdale Ave E
+9808|82x6.0|1|0|78 Hillsdale Ave E
+8881|92x6.3|1|0|79 Hillsdale Ave E
+8818|107x7.5|1|0|80 Hillsdale Ave E
+8948|82x6.8|1|1|83 Hillsdale Ave E
+9804|136x6.5|1|0|84 Hillsdale Ave E
+9828|123x8.0|1|1|87 Hillsdale Ave E
+8747|133x7.6|1|0|90 Hillsdale Ave E
+9803|107x7.4|1|0|96 Hillsdale Ave E
+13686|317x4.1|6|0|~99 Hillsdale Ave E
+8992|67x8.1|1|1|100 Hillsdale Ave E
+8771|122x8.2|1|1|102 Hillsdale Ave E
+8936|84x7.0|1|0|106 Hillsdale Ave E
+8690|166x6.6|1|0|110 Hillsdale Ave E
+9811|84x7.0|1|1|118 Hillsdale Ave E
+8843|101x6.5|1|0|121 Hillsdale Ave E
+8894|89x9.3|1|0|122 Hillsdale Ave E
+8900|89x6.4|1|1|123 Hillsdale Ave E
+9843|82x6.6|1|1|129 Hillsdale Ave E
+8929|84x7.5|1|1|133 Hillsdale Ave E
+8862|95x8.2|1|1|140 Hillsdale Ave E
+8706|155x6.3|2|0|144 Hillsdale Ave E; 142 Hillsdale Ave E
+8959|80x6.6|1|0|147 Hillsdale Ave E
+9797|127x7.1|1|1|148 Hillsdale Ave E
+9840|100x9.7|1|1|149 Hillsdale Ave E
+9841|93x10.8|1|1|153 Hillsdale Ave E
+8810|108x7.8|1|0|156 Hillsdale Ave E
+8968|78x10.4|1|0|157 Hillsdale Ave E
+8829|104x7.6|1|1|159 Hillsdale Ave E
+8828|105x5.6|1|0|160 Hillsdale Ave E
+8870|94x6.3|1|0|164 Hillsdale Ave E
+8963|79x6.9|1|0|166 Hillsdale Ave E
+8986|72x6.2|1|0|168 Hillsdale Ave E
+9846|111x6.7|1|1|169 Hillsdale Ave E
+9852|81x5.3|1|1|171 Hillsdale Ave E
+8903|89x6.7|1|1|174 Hillsdale Ave E
+9856|140x7.7|1|0|175 Hillsdale Ave E
+8856|96x6.3|1|1|176 Hillsdale Ave E
+9801|160x7.2|2|0|180 Hillsdale Ave E; 182 Hillsdale Ave E
+8806|110x7.3|1|0|181 Hillsdale Ave E
+8941|83x8.4|1|0|185 Hillsdale Ave E
+9850|104x7.6|1|1|187 Hillsdale Ave E
+8983|73x7.9|1|1|189 Hillsdale Ave E
+8965|79x6.0|1|0|190 Hillsdale Ave E
+9854|87x7.5|1|1|191 Hillsdale Ave E
+8682|175x5.9|2|0|192 Hillsdale Ave E; 194 Hillsdale Ave E
+9845|104x7.7|1|1|195 Hillsdale Ave E
+9815|157x7.2|2|0|198 Hillsdale Ave E; 196 Hillsdale Ave E
+8882|92x6.3|1|0|199 Hillsdale Ave E
+8725|140x9.4|2|0|208 Hillsdale Ave E; 210 Hillsdale Ave E
+8766|126x6.7|1|0|214 Hillsdale Ave E
+9863|130x9.4|1|2|217 Hillsdale Ave E
+8924|85x7.0|1|0|218 Hillsdale Ave E
+9871|127x9.1|1|2|219 Hillsdale Ave E
+8852|98x5.9|1|0|222 Hillsdale Ave E
+8824|105x7.5|1|1|223 Hillsdale Ave E
+9783|105x6.0|1|1|226 Hillsdale Ave E
+9784|140x6.3|2|1|230 Hillsdale Ave E; 228 Hillsdale Ave E
+8749|133x6.9|1|0|231 Hillsdale Ave E
+8981|74x8.3|1|0|232 Hillsdale Ave E
+8769|123x7.3|2|1|233 Hillsdale Ave E
+8717|145x6.8|2|0|236 Hillsdale Ave E; 234 Hillsdale Ave E
+8964|79x8.6|1|1|239 Hillsdale Ave E
+8889|90x6.4|1|0|240 Hillsdale Ave E
+8851|98x6.4|1|0|241 Hillsdale Ave E
+9789|106x6.8|1|1|242 Hillsdale Ave E
+8799|114x7.7|1|0|245 Hillsdale Ave E
+9786|79x6.2|1|1|246 Hillsdale Ave E
+8967|79x8.6|1|0|247 Hillsdale Ave E
+9790|94x7.4|1|0|248 Hillsdale Ave E
+8814|108x10.7|1|1|252 Hillsdale Ave E
+8861|95x6.2|1|0|253 Hillsdale Ave E
+8969|78x6.6|1|2|254 Hillsdale Ave E
+9858|91x5.8|1|0|255 Hillsdale Ave E
+8826|105x8.1|1|1|256 Hillsdale Ave E
+8816|107x8.3|1|0|257 Hillsdale Ave E
+9864|114x7.1|1|0|259 Hillsdale Ave E
+8989|69x7.3|1|0|260 Hillsdale Ave E
+8925|85x6.6|2|1|261 Hillsdale Ave E
+8898|89x6.6|1|1|264 Hillsdale Ave E
+8939|83x6.3|1|1|266 Hillsdale Ave E
+9866|161x6.3|2|1|267 Hillsdale Ave E; 265 Hillsdale Ave E
+8947|82x8.9|1|1|270 Hillsdale Ave E
+8933|84x7.7|1|1|272 Hillsdale Ave E
+9872|133x5.6|2|1|273 Hillsdale Ave E
+8902|89x6.8|2|0|274 Hillsdale Ave E
+9879|135x9.5|1|1|277 Hillsdale Ave E
+9868|135x9.5|1|1|279 Hillsdale Ave E
+9773|86x6.5|1|0|308 Hillsdale Ave E
+9778|121x6.0|1|0|310 Hillsdale Ave E
+9894|54x8.9|1|1|311 Hillsdale Ave E; 645 1/2 Mount Pleasant Rd
+9892|100x7.2|1|1|313 Hillsdale Ave E
+8260|193x6.3|2|0|314 Hillsdale Ave E; 316 Hillsdale Ave E
+8465|103x6.2|1|0|317 Hillsdale Ave E
+8531|83x5.8|1|0|320 Hillsdale Ave E
+8482|97x7.6|1|0|321 Hillsdale Ave E
+8332|141x6.7|2|0|324 Hillsdale Ave E; 322 Hillsdale Ave E
+8486|95x6.3|1|1|325 Hillsdale Ave E
+8412|116x6.8|2|0|326 Hillsdale Ave E; 328 Hillsdale Ave E
+9882|78x7.3|1|1|329 Hillsdale Ave E
+8487|95x6.0|1|0|330 Hillsdale Ave E
+8516|87x9.6|1|0|335 Hillsdale Ave E
+8546|80x7.4|1|0|337 Hillsdale Ave E
+9779|92x6.8|1|0|340 Hillsdale Ave E
+8479|98x6.9|1|0|343 Hillsdale Ave E
+9774|154x5.9|2|0|344 Hillsdale Ave E; 342 Hillsdale Ave E
+8324|143x6.6|2|0|346 Hillsdale Ave E; 348 Hillsdale Ave E
+9881|188x7.4|1|1|347 Hillsdale Ave E
+9896|127x6.3|1|1|351 Hillsdale Ave E
+8523|85x6.4|1|1|352 Hillsdale Ave E
+8367|128x8.0|1|1|355 Hillsdale Ave E
+8508|89x7.0|1|1|356 Hillsdale Ave E
+8415|114x7.5|1|1|357 Hillsdale Ave E
+8458|105x6.4|1|0|360 Hillsdale Ave E
+9898|80x7.0|1|0|361 Hillsdale Ave E
+8373|127x6.2|2|0|365 Hillsdale Ave E; 367 Hillsdale Ave E
+8327|143x6.6|2|0|366 Hillsdale Ave E; 364 Hillsdale Ave E
+8477|100x6.5|1|0|370 Hillsdale Ave E
+8547|79x6.8|1|0|371 Hillsdale Ave E
+8457|105x5.7|1|0|374 Hillsdale Ave E
+8444|109x7.3|1|0|375 Hillsdale Ave E
+8277|170x6.6|2|1|379 Hillsdale Ave E; 381 Hillsdale Ave E
+8279|168x5.9|2|0|380 Hillsdale Ave E; 378 Hillsdale Ave E
+9780|142x7.0|1|0|380A Hillsdale Ave E; 382 Hillsdale Ave E
+9897|193x6.9|2|1|385 Hillsdale Ave E; 383 Hillsdale Ave E
+8318|145x7.7|2|0|387 Hillsdale Ave E; 389 Hillsdale Ave E
+9887|122x8.4|1|1|391 Hillsdale Ave E
+8489|94x7.2|1|0|394 Hillsdale Ave E
+9886|113x7.6|1|1|395 Hillsdale Ave E
+8460|104x5.8|1|0|396 Hillsdale Ave E
+9899|59x7.2|1|0|397 Hillsdale Ave E
+8509|89x6.8|1|1|400 Hillsdale Ave E
+8542|80x6.5|1|1|402 Hillsdale Ave E
+9890|199x6.5|2|0|405 Hillsdale Ave E; 401 Hillsdale Ave E
+9765|151x6.5|2|0|408 Hillsdale Ave E; 406 Hillsdale Ave E
+9895|104x6.8|1|1|409 Hillsdale Ave E
+9889|87x5.9|1|2|411 Hillsdale Ave E
+8401|119x6.0|2|1|415 Hillsdale Ave E; 413 Hillsdale Ave E
+8603|64x6.5|1|1|416 Hillsdale Ave E
+8395|120x6.6|1|0|417 Hillsdale Ave E
+8494|93x6.8|1|1|419 Hillsdale Ave E
+8543|80x5.4|1|1|420 Hillsdale Ave E
+8425|112x7.8|1|1|421 Hillsdale Ave E
+8387|123x7.9|1|0|422 Hillsdale Ave E
+9888|92x6.0|1|0|423 Hillsdale Ave E
+8450|106x8.6|1|1|424 Hillsdale Ave E
+8223|61x6.3|1|1|426 Hillsdale Ave E
+7485|160x6.6|2|0|435 Hillsdale Ave E; 433 Hillsdale Ave E
+8045|86x6.1|1|0|441 Hillsdale Ave E
+9753|187x5.7|2|0|442 Hillsdale Ave E; 438 Hillsdale Ave E; 440 Hillsdale Ave E
+7702|126x5.8|1|0|443 Hillsdale Ave E
+7433|182x6.7|2|0|446 Hillsdale Ave E; 444 Hillsdale Ave E
+7474|162x6.1|2|0|447 Hillsdale Ave E; 445 Hillsdale Ave E
+9751|75x6.5|1|0|448 Hillsdale Ave E
+9761|168x7.4|2|0|450 Hillsdale Ave E; 452 Hillsdale Ave E
+7461|168x6.2|2|0|453 Hillsdale Ave E; 451 Hillsdale Ave E
+9759|158x5.4|2|0|456 Hillsdale Ave E; 454 Hillsdale Ave E
+7471|164x6.7|2|0|460 Hillsdale Ave E; 458 Hillsdale Ave E
+9913|119x8.7|1|0|461 Hillsdale Ave E; 459 Hillsdale Ave E
+7586|142x5.7|2|0|462 Hillsdale Ave E; 464 Hillsdale Ave E
+7927|100x6.3|1|0|463 Hillsdale Ave E
+7618|136x5.8|2|0|468 Hillsdale Ave E; 466 Hillsdale Ave E
+7489|159x6.2|2|0|469 Hillsdale Ave E; 467 Hillsdale Ave E
+8206|66x6.2|1|0|470 Hillsdale Ave E
+9745|113x6.5|1|0|474 Hillsdale Ave E
+7622|136x5.9|2|0|478 Hillsdale Ave E; 480 Hillsdale Ave E
+7880|105x6.4|1|0|482 Hillsdale Ave E
+7874|106x7.0|1|0|486 Hillsdale Ave E
+7906|103x7.1|1|0|488 Hillsdale Ave E
+8061|85x9.6|1|0|490 Hillsdale Ave E
+8143|74x6.5|1|0|491 Hillsdale Ave E
+8128|75x6.6|1|1|495 Hillsdale Ave E
+7450|174x6.4|2|0|496 Hillsdale Ave E; 494 Hillsdale Ave E
+8232|59x6.2|1|1|497 Hillsdale Ave E
+7520|153x6.6|2|0|500 Hillsdale Ave E; 502 Hillsdale Ave E
+8234|58x6.7|1|0|501 Hillsdale Ave E
+9909|121x8.5|1|0|505 Hillsdale Ave E
+9747|136x6.9|1|1|506 Hillsdale Ave E
+8166|70x5.7|1|1|508 Hillsdale Ave E
+7729|123x7.8|1|0|509 Hillsdale Ave E
+8137|74x7.8|1|0|511 Hillsdale Ave E
+9915|64x9.6|1|0|515 Hillsdale Ave E
+7951|98x7.6|1|0|519 Hillsdale Ave E
+8162|71x7.1|1|0|521 Hillsdale Ave E
+9750|211x6.6|3|1|524 Hillsdale Ave E; 526 Hillsdale Ave E; 528 Hillsdale Ave E
+8024|89x6.7|1|0|529 Hillsdale Ave E
+9758|130x6.5|1|1|530 Hillsdale Ave E
+8163|71x7.1|1|1|533 Hillsdale Ave E
+8141|74x6.3|1|1|535 Hillsdale Ave E
+9920|98x6.5|1|0|537 Hillsdale Ave E
+7491|159x5.9|2|0|538 Hillsdale Ave E; 536 Hillsdale Ave E
+7473|164x7.4|2|0|541 Hillsdale Ave E; 543 Hillsdale Ave E
+9749|126x6.4|2|0|544 Hillsdale Ave E; 542 Hillsdale Ave E
+7751|122x6.4|2|0|548 Hillsdale Ave E; 550 Hillsdale Ave E
+8165|71x7.8|1|1|553 Hillsdale Ave E
+8199|67x5.7|1|0|554 Hillsdale Ave E
+9921|141x8.7|1|1|557 Hillsdale Ave E
+7552|146x5.7|2|0|558 Hillsdale Ave E; 556 Hillsdale Ave E
+8180|69x6.1|1|0|560 Hillsdale Ave E
+7941|99x7.7|1|1|563 Hillsdale Ave E
+8094|80x6.5|2|1|564 Hillsdale Ave E
+7924|101x7.6|1|1|565 Hillsdale Ave E
+8204|66x6.5|1|1|566 Hillsdale Ave E
+8088|81x6.9|1|0|567 Hillsdale Ave E
+7652|130x5.8|2|0|570 Hillsdale Ave E; 568 Hillsdale Ave E
+7912|102x5.5|1|0|571 Hillsdale Ave E
+9757|117x8.7|2|0|576 Hillsdale Ave E
+7508|156x5.9|2|0|577 Hillsdale Ave E; 575 Hillsdale Ave E
+8027|89x6.6|2|0|578 Hillsdale Ave E
+7807|114x4.2|1|0|581 Hillsdale Ave E
+7495|158x6.8|2|0|582 Hillsdale Ave E; 580 Hillsdale Ave E
+7426|189x7.1|2|0|583 Hillsdale Ave E; 585 Hillsdale Ave E
+7437|180x6.1|2|0|584 Hillsdale Ave E; 586 Hillsdale Ave E
+7931|100x4.4|1|0|587 Hillsdale Ave E
+9755|126x6.8|2|0|590 Hillsdale Ave E
+8077|83x7.5|1|1|591 Hillsdale Ave E
+7908|103x6.3|1|2|593 Hillsdale Ave E
+8117|76x6.0|1|1|595 Hillsdale Ave E
+7970|96x11.4|2|1|596 Hillsdale Ave E
+7925|101x8.3|1|1|597 Hillsdale Ave E
+8057|85x10.3|1|1|598 Hillsdale Ave E
+9918|98x8.0|1|1|601 Hillsdale Ave E
+7600|139x9.3|2|0|604 Hillsdale Ave E; 602 Hillsdale Ave E
+2536|172x4.0|2|0|30 Hillsdale Ave W; 28 Hillsdale Ave W
+1974|175x6.2|2|0|35 Hillsdale Ave W; 33 Hillsdale Ave W
+2537|169x4.0|2|0|36 Hillsdale Ave W; 34 Hillsdale Ave W
+2538|169x3.6|2|0|40 Hillsdale Ave W; 42 Hillsdale Ave W
+172|167x6.2|2|0|41 Hillsdale Ave W; 39 Hillsdale Ave W
+2539|169x3.6|2|0|44 Hillsdale Ave W; 46 Hillsdale Ave W
+1975|190x6.5|2|0|47 Hillsdale Ave W; 45 Hillsdale Ave W
+166|169x6.6|2|0|48 Hillsdale Ave W; 50 Hillsdale Ave W
+594|89x6.3|1|1|52 Hillsdale Ave W
+519|102x6.5|1|1|54 Hillsdale Ave W
+167|169x6.8|2|0|58 Hillsdale Ave W; 56 Hillsdale Ave W
+1976|141x9.8|2|0|61 Hillsdale Ave W; 63 Hillsdale Ave W
+2816|169x4.6|2|0|62 Hillsdale Ave W; 60 Hillsdale Ave W
+145|176x7.4|2|0|66 Hillsdale Ave W; 64 Hillsdale Ave W
+2815|188x6.6|2|0|67 Hillsdale Ave W; 65 Hillsdale Ave W
+2817|103x6.4|1|1|68 Hillsdale Ave W
+404|118x7.2|1|1|70 Hillsdale Ave W
+1990|128x6.1|1|1|72 Hillsdale Ave W
+246|144x6.6|1|1|74 Hillsdale Ave W
+223|153x5.8|1|0|76 Hillsdale Ave W
+285|137x6.4|1|0|78 Hillsdale Ave W
+356|125x7.6|1|0|79 Hillsdale Ave W
+1987|145x6.6|1|1|80 Hillsdale Ave W
+504|105x8.3|1|1|81 Hillsdale Ave W
+316|132x6.9|1|1|82 Hillsdale Ave W
+483|108x8.7|1|1|83 Hillsdale Ave W
+348|125x6.4|1|1|85 Hillsdale Ave W
+291|137x6.8|1|1|87 Hillsdale Ave W
+2075|121x7.2|1|1|89 Hillsdale Ave W
+2074|101x7.6|1|1|91 Hillsdale Ave W
+426|115x6.4|1|0|94 Hillsdale Ave W
+358|124x7.7|1|1|96 Hillsdale Ave W
+2056|121x8.8|1|1|97 Hillsdale Ave W
+470|109x6.2|1|1|98 Hillsdale Ave W
+312|132x8.4|1|1|100 Hillsdale Ave W
+2574|116x6.4|1|1|101 Hillsdale Ave W
+2001|141x8.4|1|1|102 Hillsdale Ave W
+374|122x8.8|1|1|103 Hillsdale Ave W
+485|108x7.3|1|1|104 Hillsdale Ave W
+345|126x8.0|1|0|105 Hillsdale Ave W
+2057|116x6.5|1|1|107 Hillsdale Ave W
+486|108x6.0|1|1|110 Hillsdale Ave W
+471|109x6.4|1|1|112 Hillsdale Ave W
+313|132x8.7|1|1|113 Hillsdale Ave W
+2044|118x7.5|1|1|115 Hillsdale Ave W
+2006|137x6.1|1|1|116 Hillsdale Ave W
+484|108x6.8|1|1|117 Hillsdale Ave W
+449|112x7.1|1|1|118 Hillsdale Ave W
+2587|104x6.6|1|0|119 Hillsdale Ave W
+2004|121x6.9|1|1|120 Hillsdale Ave W
+444|113x9.3|1|0|121 Hillsdale Ave W
+2005|136x9.4|1|1|122 Hillsdale Ave W
+2047|116x7.0|1|1|123 Hillsdale Ave W
+2022|132x4.3|1|1|128 Hillsdale Ave W
+482|108x6.2|1|1|130 Hillsdale Ave W
+511|104x6.6|1|0|132 Hillsdale Ave W
+303|134x5.8|1|1|134 Hillsdale Ave W
+280|138x6.6|1|1|136 Hillsdale Ave W
+437|113x6.4|1|1|139 Hillsdale Ave W
+584|91x8.1|1|0|141 Hillsdale Ave W
+582|92x6.2|1|0|143 Hillsdale Ave W
+533|100x7.1|1|0|145 Hillsdale Ave W
+408|117x6.3|1|1|21 Imperial St; 25 Imperial St
+248|144x7.5|1|0|24 Imperial St
+2603|48x1.6|1|0|~25 Imperial St
+2098|138x7.8|1|1|26 Imperial St
+2099|97x5.3|1|1|28 Imperial St
+117|191x4.8|1|0|77 Imperial St; 23 Colin Ave
+2089|159x7.1|1|0|80 Imperial St
+2583|108x6.3|1|0|108 Imperial St
+212|155x5.2|1|0|109 Imperial St
+2592|100x3.4|1|0|114 Imperial St
+494|106x6.2|1|0|116 Imperial St
+379|121x6.5|1|0|118 Imperial St
+2547|154x3.1|1|0|119 Imperial St
+221|153x7.1|1|0|120 Imperial St
+2579|114x3.3|1|0|121 Imperial St
+311|132x5.9|1|0|122 Imperial St
+468|109x7.6|1|0|125 Imperial St
+445|112x6.5|1|0|127 Imperial St
+127|185x5.8|1|0|128 Imperial St
+205|156x6.0|1|0|129 Imperial St
+273|139x5.8|1|0|130 Imperial St; 2 Eastbourne Ave
+2821|156x3.5|1|0|131 Imperial St
+2119|173x5.5|1|0|132 Imperial St
+294|136x4.7|1|0|133 Imperial St
+2118|126x8.6|1|0|134 Imperial St
+460|110x6.2|1|0|135 Imperial St
+243|144x6.3|1|0|136 Imperial St
+281|138x5.6|1|0|138 Imperial St
+2549|150x1.9|1|1|139 Imperial St
+398|118x7.4|1|1|141 Imperial St
+13061|114x8.1|1|1|32 Keewatin Ave
+13070|149x8.0|1|0|38 Keewatin Ave
+12653|96x7.7|1|0|50 Keewatin Ave
+12514|155x5.9|2|0|66 Keewatin Ave; 68 Keewatin Ave
+12583|120x6.6|1|0|84 Keewatin Ave
+12630|105x12.4|1|0|88 Keewatin Ave
+12569|126x9.4|1|0|118 Keewatin Ave
+13062|120x7.8|1|0|122 Keewatin Ave
+13071|142x7.6|1|1|126 Keewatin Ave
+13063|113x8.4|1|1|130 Keewatin Ave
+13072|129x7.2|1|0|134 Keewatin Ave
+13088|117x7.4|1|0|~135 Keewatin Ave
+13064|123x7.9|1|0|138 Keewatin Ave
+12574|125x7.1|1|0|156 Keewatin Ave
+12581|121x6.6|1|1|158 Keewatin Ave
+12488|177x5.6|1|0|168 Keewatin Ave
+12516|155x7.0|1|0|172 Keewatin Ave
+13073|124x8.0|1|0|176 Keewatin Ave
+13066|129x7.6|1|0|180 Keewatin Ave
+12608|111x11.0|1|0|182 Keewatin Ave
+12556|131x9.5|1|0|186 Keewatin Ave
+12618|109x11.5|1|0|188 Keewatin Ave
+12627|105x6.9|1|0|206 Keewatin Ave
+12612|110x7.0 + 98x7.1|1|0|210 Keewatin Ave; 208 Keewatin Ave; 200 Keewatin Ave
+12577|123x7.4|1|0|212 Keewatin Ave
+12669|88x6.7|1|0|214 Keewatin Ave
+13065|99x7.6|1|1|216 Keewatin Ave
+13076|98x8.2|1|1|218 Keewatin Ave
+12372|72x6.2|1|0|251 Keewatin Ave
+12107|111x6.9|1|1|253 Keewatin Ave
+12258|93x8.7|1|1|255 Keewatin Ave
+12770|145x8.6|1|0|257 Keewatin Ave
+12218|99x7.4|1|1|259 Keewatin Ave
+12761|123x6.0|1|0|260 Keewatin Ave
+12337|80x7.7|1|1|261 Keewatin Ave
+12286|88x6.4|1|1|263 Keewatin Ave
+12321|83x6.8|1|1|264 Keewatin Ave
+12306|85x6.8|1|1|268 Keewatin Ave
+12188|102x6.6|1|1|269 Keewatin Ave
+12128|109x6.0|1|0|270 Keewatin Ave
+12189|102x6.4|1|0|273 Keewatin Ave
+12269|90x7.7|1|0|274 Keewatin Ave
+12256|93x6.7|1|0|275 Keewatin Ave
+12376|71x6.0|1|1|277 Keewatin Ave
+12126|109x7.7|1|0|278 Keewatin Ave
+11923|144x6.5|1|0|282 Keewatin Ave
+12278|89x4.4|2|0|~290 Keewatin Ave
+12098|111x8.3|1|1|291 Keewatin Ave
+12763|113x8.7|1|1|293 Keewatin Ave
+12782|81x6.2|1|0|294 Keewatin Ave
+12040|121x8.8|1|1|297 Keewatin Ave
+11855|173x7.1|2|0|298 Keewatin Ave; 300 Keewatin Ave
+12001|127x8.2|1|0|301 Keewatin Ave
+12246|95x8.2|1|0|303 Keewatin Ave
+11986|131x7.1|2|0|304 Keewatin Ave
+12204|100x6.9|1|1|307 Keewatin Ave
+12078|114x5.5|1|0|308 Keewatin Ave
+12201|101x6.8|1|1|309 Keewatin Ave
+11924|144x8.5|1|0|311 Keewatin Ave
+11838|180x7.4|2|1|312 Keewatin Ave; 314 Keewatin Ave
+12168|104x7.8|1|0|315 Keewatin Ave
+12762|115x9.6|1|1|317 Keewatin Ave
+12769|121x6.1|1|1|318 Keewatin Ave
+12764|83x6.3|1|2|319 Keewatin Ave
+12184|102x10.1|1|1|320 Keewatin Ave
+12765|75x5.6|1|1|323 Keewatin Ave
+12067|115x8.9|1|1|324 Keewatin Ave
+11965|135x6.5|1|1|325 Keewatin Ave
+12158|105x8.8|1|0|328 Keewatin Ave
+11949|137x6.3|2|1|329 Keewatin Ave; 331 Keewatin Ave
+12276|89x7.6|1|0|330 Keewatin Ave
+12038|121x9.8|1|0|334 Keewatin Ave
+12244|95x7.8|1|1|336 Keewatin Ave
+12124|109x6.9|1|0|337 Keewatin Ave
+12100|111x10.2|1|1|340 Keewatin Ave
+12070|115x7.8|1|1|341 Keewatin Ave
+11977|132x7.9|1|0|342 Keewatin Ave
+12784|120x6.5|1|1|345 Keewatin Ave
+12114|110x6.7|1|0|346 Keewatin Ave
+12137|108x5.8|1|0|347 Keewatin Ave
+12334|81x6.7|1|0|350 Keewatin Ave
+12776|152x6.0|2|0|351 Keewatin Ave; 353 Keewatin Ave
+11851|175x7.3|2|0|354 Keewatin Ave; 356 Keewatin Ave
+11987|130x6.6|2|0|355 Keewatin Ave; 359 Keewatin Ave
+11871|162x6.4|2|0|360 Keewatin Ave; 362 Keewatin Ave
+13677|56x3.8|2|0|~360 Keewatin Ave
+12197|101x6.3|1|0|366 Keewatin Ave
+12229|97x8.8|1|1|367 Keewatin Ave
+12775|165x7.4|2|1|369 Keewatin Ave; 371 Keewatin Ave
+12781|118x8.0|1|0|370 Keewatin Ave
+12224|98x5.6|1|0|374 Keewatin Ave
+11864|164x7.1|2|0|375 Keewatin Ave; 377 Keewatin Ave
+12383|68x6.0|1|0|378 Keewatin Ave
+12778|112x6.0|1|1|380 Keewatin Ave
+11826|190x6.7|2|0|383 Keewatin Ave; 385 Keewatin Ave
+12130|108x7.5|1|1|384 Keewatin Ave
+12245|95x5.7|1|1|387 Keewatin Ave
+12195|101x8.1|2|0|388 Keewatin Ave; 390 Keewatin Ave
+12785|115x8.9|1|2|389 Keewatin Ave
+12771|146x5.1|1|1|391 Keewatin Ave
+12213|99x7.1|2|0|392 Keewatin Ave; 394 Keewatin Ave
+12316|84x6.5|1|0|395 Keewatin Ave
+11998|127x7.2|2|0|396 Keewatin Ave; 398 Keewatin Ave
+12387|67x6.0|1|0|399 Keewatin Ave
+11957|136x9.5|2|0|400 Keewatin Ave; 402 Keewatin Ave
+12348|79x7.2|1|0|401 Keewatin Ave
+12363|75x6.3|1|1|403 Keewatin Ave; 405 Keewatin Ave
+11879|160x7.4|2|0|406 Keewatin Ave; 408 Keewatin Ave
+12766|139x7.5|2|0|410 Keewatin Ave; 412 Keewatin Ave
+12073|115x7.7|1|1|~411 Keewatin Ave
+12215|99x5.7|1|0|411 Keewatin Ave
+11893|155x6.5|2|0|414 Keewatin Ave; 416 Keewatin Ave
+5070|106x6.8|1|0|11 Kelway Blvd
+6735|147x4.9|1|0|12 Kelway Blvd
+4898|118x5.2|1|0|14 Kelway Blvd
+4932|116x6.3|1|0|15 Kelway Blvd
+6729|135x7.1|1|1|16 Kelway Blvd
+5362|89x7.6|1|0|17 Kelway Blvd
+5601|76x7.0|1|1|18 Kelway Blvd
+6717|121x6.4|1|0|19 Kelway Blvd
+5388|88x6.1|1|0|20 Kelway Blvd
+4763|132x7.4|1|0|21 Kelway Blvd
+5485|82x7.7|1|0|22 Kelway Blvd
+4737|135x7.4|1|0|23 Kelway Blvd
+4959|113x5.6|1|0|24 Kelway Blvd
+4865|121x5.7|1|0|25 Kelway Blvd
+6732|121x6.4|1|0|27 Kelway Blvd
+4726|136x6.2|1|0|29 Kelway Blvd
+5047|107x6.1|1|0|30 Kelway Blvd
+5241|96x6.2|1|0|31 Kelway Blvd
+6814|124x6.6|1|0|32 Kelway Blvd
+5176|99x6.5|1|0|33 Kelway Blvd
+6730|122x7.0|1|0|34 Kelway Blvd
+5060|107x6.6|1|0|35 Kelway Blvd
+5365|89x6.5|1|0|36 Kelway Blvd
+5277|94x6.8|1|0|37 Kelway Blvd
+5394|88x6.6|1|0|38 Kelway Blvd
+1415|154x7.4|1|0|1 Kilbarry Rd
+1457|137x8.4|1|0|5 Kilbarry Rd
+2261|145x9.2|1|0|12 Kilbarry Rd
+2264|147x8.1|1|0|14 Kilbarry Rd
+1439|145x7.2|1|0|15 Kilbarry Rd
+2250|129x8.5|1|0|16 Kilbarry Rd
+1463|135x7.3|1|0|17 Kilbarry Rd
+2253|147x8.4|1|0|18 Kilbarry Rd
+1483|128x7.0|1|0|19 Kilbarry Rd
+2263|137x8.7|1|0|20 Kilbarry Rd
+1431|147x9.5|1|0|21 Kilbarry Rd
+2262|133x9.8|1|1|22 Kilbarry Rd
+1455|137x8.2|1|1|23 Kilbarry Rd
+1561|105x7.0|1|1|25 Kilbarry Rd
+646|78x6.0|1|0|26 Kilbarry Rd
+1585|99x6.5|1|1|27 Kilbarry Rd
+2247|119x6.6|1|0|28 Kilbarry Rd
+1572|102x6.7|1|1|29 Kilbarry Rd
+2255|115x6.2|1|0|30 Kilbarry Rd
+1508|121x6.1|1|0|31 Kilbarry Rd
+2256|148x6.2|1|0|32 Kilbarry Rd
+2259|141x6.8|1|1|34 Kilbarry Rd
+1417|153x6.8|1|0|35 Kilbarry Rd
+1546|87x6.9 + 45x8.5|1|0|37 Kilbarry Rd
+2252|153x6.9|1|0|38 Kilbarry Rd
+1527|115x7.3|1|0|39 Kilbarry Rd
+1485|128x5.7|1|0|41 Kilbarry Rd
+13647|165x2.5|3|0|~41 Kilbarry Rd
+135|181x7.5|1|0|72 Kilbarry Rd; 70 Kilbarry Rd
+284|138x8.3|1|0|76 Kilbarry Rd
+367|124x9.8|1|0|78 Kilbarry Rd
+1081|125x6.9|1|0|80 Kilbarry Rd
+836|206x7.2|1|0|100 Kilbarry Rd
+939|173x7.4|1|0|4 Killarney Rd

@@ -1,0 +1,41 @@
+id,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,occupied_pct,residents,jobs,confidence,homes_low,homes_high,why,photo
+2274,96,0,0,0,4,155,95,245,4,medium,115,200,Fifteen storey apartment slab on a residential street with no businesses mapped inside.,useless
+13724,0,0,0,85,15,0,0,0,8,high,0,0,New Avenue transit station building with glass entrance hall and only station staff.,useful
+2450,92,0,0,0,8,1,96,3,0,high,1,1,Large stucco detached house with a double garage and one household.,useful
+13141,95,0,1,0,4,30,92,46,1,low,12,48,Lowish older block of about four storeys that probably holds walk-up apartments.,some
+13157,0,0,0,95,5,0,0,115,60,medium,0,95,Six storey brick retirement residence whose suites are counted as care home space.,some
+6688,81,13,2,0,4,66,94,108,27,high,50,84,Seven storey condo with balconies above a row of awninged street shops.,useful
+760,95,0,0,0,5,1,96,3,0,high,1,1,Detached Forest Hill house on a street of large single family homes.,some
+2251,98,0,0,0,2,3,95,7,0,medium,2,5,Small house form building with three addresses probably split into three homes.,useless
+1882,0,17,76,0,7,0,0,0,90,high,0,2,Five storey brick medical office building with a pharmacy at street level.,useful
+13107,8,25,52,0,15,45,93,68,980,medium,15,80,Yonge Street block of offices and many shops with some apartments near Broadway.,useful
+13142,0,38,52,0,10,0,0,0,200,medium,0,0,Brick commercial building with a large gym below and several office floors above.,useful
+6778,0,0,0,96,4,0,0,85,58,high,0,75,Five storey retirement residence built into a former church with some worship space.,useful
+3966,97,0,0,0,3,2,95,5,0,medium,1,2,Two storey brick house with two street numbers that suggest two homes.,some
+3800,96,0,0,0,4,140,96,215,4,medium,105,180,White apartment tower of about eleven to fourteen storeys glimpsed behind the trees.,some
+13113,95,0,1,0,4,68,82,88,2,low,35,95,Older midrise apartment block with a recent permit that may bring rebuilding.,useless
+9532,0,0,0,95,5,0,0,90,50,medium,0,85,Eight storey brick seniors residence named The Claremont with suites and care staff.,useful
+54,98,0,0,0,2,3,95,7,0,medium,2,5,House form building behind hedges with three addresses and likely three separate homes.,useless
+6694,98,0,0,0,2,2,96,5,0,high,2,3,Pair of attached houses with rear decks and one household in each.,useful
+7078,98,0,0,0,2,1,96,3,0,high,1,2,Two storey detached family house on a quiet residential street.,useful
+13144,0,8,80,1,11,0,0,0,620,high,0,0,Glass office building of nine storeys with restaurants and pharmacy at ground level.,useful
+3912,98,0,0,0,2,2,96,5,0,high,2,2,Two attached houses on separate lots backing onto a treed path.,useless
+9293,0,92,0,0,8,0,0,0,14,high,0,0,Esso gas station with a convenience store and a Tim Hortons counter.,useful
+12,96,0,0,0,4,24,95,36,1,medium,16,34,Four storey older brick walk-up apartment building with no shops.,useful
+2907,95,0,0,0,5,1,95,3,0,high,1,1,Recently rebuilt stone detached house that looks finished and lived in.,useful
+1896,0,78,17,0,5,0,0,0,46,high,0,3,Two storey commercial row with a vet and bank and coffee shop.,useful
+9523,94,1,1,0,4,140,95,215,5,medium,105,180,Broad midrise residential building of nine to twelve storeys with balconies on Merton.,some
+13083,28,56,10,0,6,28,91,46,185,medium,14,44,Long run of two and three storey Yonge shops with apartments above.,useful
+62,97,0,0,0,3,6,95,10,0,medium,3,10,Small yellow brick walk-up with balconies holding a handful of apartments.,some
+2843,80,16,0,0,4,36,94,60,24,medium,25,50,Six storey brick condo above cleaners and nail salon and small shops.,useful
+10460,95,0,1,0,4,125,95,190,4,medium,95,160,Modern residential tower of about fifteen storeys with balconies beside the Beltline trail.,useful
+13094,25,60,10,0,5,20,91,32,160,medium,10,34,Row of older Yonge storefronts with small apartments and studios on upper floors.,useful
+10054,38,54,4,0,4,9,92,15,34,medium,5,14,Two storey Mount Pleasant shop row with salons and restaurant and flats above.,some
+4534,98,0,0,0,2,3,95,6,0,medium,2,5,Attached Avenue Road house form with two numbers and perhaps an extra flat.,some
+4501,98,0,0,0,2,3,95,7,0,medium,2,4,Tudor style attached houses on Avenue Road spanning two or three lots.,useful
+16,96,0,0,0,4,12,95,18,0,medium,8,18,Ivy covered three storey brick walk-up apartment building at a corner.,useful
+4525,98,0,0,0,2,2,95,5,0,medium,2,4,Two storey attached Avenue Road homes with two street numbers and no shops.,some
+1828,96,0,0,0,4,38,95,57,1,medium,26,50,Three storey older brick apartment building with stone trim and window air conditioners.,useful
+3892,97,0,0,0,3,1,96,3,0,high,1,1,Two storey detached stone house on Lytton with one family inside.,useful
+7236,98,0,0,0,2,1,96,3,0,high,1,2,Tall older detached house with an attic storey and a front garden.,useful
+9782,20,72,4,0,4,3,92,5,30,medium,1,6,Two storey corner row with Starbucks and credit union and pharmacy below.,useful

@@ -1,0 +1,48 @@
+{
+ "with": {
+  "right": 0.864,
+  "average of groups": 0.866,
+  "each": {
+   "house": [
+    67,
+    69
+   ],
+   "apartment": [
+    103,
+    128
+   ],
+   "business or mixed": [
+    149,
+    170
+   ],
+   "institution": [
+    30,
+    37
+   ]
+  }
+ },
+ "without": {
+  "right": 0.854,
+  "average of groups": 0.863,
+  "each": {
+   "house": [
+    69,
+    69
+   ],
+   "apartment": [
+    100,
+    128
+   ],
+   "business or mixed": [
+    146,
+    170
+   ],
+   "institution": [
+    30,
+    37
+   ]
+  }
+ },
+ "fixed": 16,
+ "broken": 12
+}

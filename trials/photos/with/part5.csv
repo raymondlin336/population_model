@@ -1,0 +1,41 @@
+id,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,occupied_pct,residents,jobs,confidence,homes_low,homes_high,why,photo
+3065,100,0,0,0,0,1,96,3,0,high,1,2,Detached brick house with porch and private driveway on a residential street.,some
+9,95,0,0,0,5,20,93,31,1,medium,12,27,Three-storey older brick walk-up with one entrance and no shopfronts on Eglinton.,useful
+68,94,0,0,0,6,6,93,11,0,medium,4,10,One of four matching three-storey apartment blocks with balconies and a rooftop terrace.,useful
+10390,0,24,52,14,10,0,0,0,340,medium,0,40,Large mid-rise commercial complex holding a gym and private school plus offices and clinics.,useless
+4479,0,94,0,0,6,0,0,0,38,high,0,0,Single-storey standalone Shoppers Drug Mart with its own parking lot beside it.,useful
+1283,95,0,0,0,5,60,94,92,2,medium,44,78,Mid-rise rental slab with small balconies beside larger apartment towers on Lawton.,useful
+9527,0,5,85,0,10,0,0,0,310,high,0,0,Concrete office block of about eleven floors with a restaurant at street level.,useful
+2865,97,0,0,0,3,4,94,8,0,medium,3,5,Two-storey corner brick block with four addresses looks like a small fourplex.,useful
+2848,95,0,0,0,5,44,94,70,1,high,33,58,Seven-storey brick apartment house with balconies and no shops at the ground floor.,useful
+58,93,0,0,0,7,6,93,11,0,medium,4,9,Three-storey stucco apartment block with balconies and top terrace matching its neighbours.,useful
+13146,0,10,77,0,13,0,0,0,310,high,0,0,Glass-fronted office building with quick-service restaurants at street level and a parking ramp.,useful
+8253,35,10,50,0,5,3,90,5,11,low,0,6,Small three-storey main street building with a dentist and possibly flats above.,some
+70,97,0,0,0,3,3,95,7,0,high,3,4,Row of three brick townhouses with curved roofs facing a side street.,useful
+6782,15,51,28,0,6,6,90,10,85,medium,1,14,Two-storey retail block with bank and gyms below and clinics or flats upstairs.,useful
+98,100,0,0,0,0,2,95,6,0,high,2,4,Pair of older semi-detached houses with porches sharing one narrow building.,some
+11741,95,0,0,0,5,6,93,11,0,low,2,9,Corner brick building across two lots probably split into several modest apartments.,some
+1830,94,0,0,0,6,38,94,59,1,medium,28,49,Three-storey brick walk-up with central stair and window air conditioners along Oriole Parkway.,useful
+10089,0,0,0,97,3,0,0,0,10,high,0,1,Anglican parish church with hall and small staff on a residential street.,useless
+9534,0,5,83,0,12,0,0,0,75,medium,0,12,Four-storey Merton Street office building with a small cafe on the ground floor.,some
+8241,37,55,4,0,4,9,90,15,33,medium,5,14,Two-storey brick shop row with salons and food below and flats above.,useful
+10454,0,12,65,3,20,0,0,0,240,medium,0,0,Large glass office block with open lower parking decks and retailer offices.,useful
+5662,88,7,0,0,5,40,94,60,6,medium,28,54,Curved five-storey older apartment building with a few small service shops at grade.,useful
+12420,76,8,9,0,7,108,92,165,45,low,45,145,Ten-storey building with large windows above restaurants and convenience shops likely mostly apartments.,some
+9593,40,45,5,0,10,16,91,25,45,low,0,40,Part of a condo tower podium with restaurant and fitness studio beneath glass floors.,useful
+52,98,0,0,0,2,4,94,8,0,medium,2,5,Two-storey brick pair on Avenue Road likely divided into upper and lower flats.,some
+6781,15,65,13,0,7,7,89,12,48,medium,2,14,Row of low shops with sushi and salon and a few rooms upstairs.,some
+721,98,0,0,0,2,4,94,8,0,low,2,6,Tudor-style brick building with two addresses likely holding several stacked flats.,some
+10409,78,9,7,0,6,92,93,145,42,medium,70,115,Blue mid-rise with recessed balconies above a supermarket and a medical clinic.,useful
+10412,94,0,0,0,6,215,95,340,4,high,175,260,Large slab apartment tower of about eighteen floors with balconies on every level.,some
+4523,98,0,0,0,2,3,94,7,0,medium,2,4,Two-storey paired house on Avenue Road possibly with an upper or lower flat.,useless
+1977,100,0,0,0,0,1,96,3,0,high,1,2,Older brick and shingle family house with front porch on Manor Road.,some
+1964,0,8,75,6,11,0,0,0,850,medium,0,0,Large office complex over the subway station with ageing partly empty office space.,some
+10458,0,0,93,0,7,0,0,0,50,medium,0,0,Low brown brick headquarters of a national charity on Merton Street.,some
+6691,0,0,0,96,4,0,0,0,60,high,0,0,Public community centre in Eglinton Park with pool and gym and program rooms.,some
+9525,93,0,0,0,7,235,95,370,5,high,195,285,Large rental slab of about sixteen floors with long balconies beside offices.,useful
+11744,42,54,0,0,4,5,90,9,14,medium,3,8,Five narrow shopfronts with cleaners and salon below and one flat above each.,useful
+6,0,0,0,96,4,0,0,0,5,medium,0,1,Plain sloped-roof church building with a parking lot and few paid staff.,some
+8240,0,0,0,97,3,0,0,0,6,high,0,1,Gabled brick Baptist church on a main street with a small staff.,useful
+717,98,0,0,0,2,3,94,7,0,medium,2,5,Two-storey brick pair on Russell Hill Road possibly containing an extra flat.,some
+59,95,0,0,0,5,7,93,12,0,medium,3,11,Small three-storey apartment block on Avenue Road mostly hidden behind mature trees.,some

@@ -1,0 +1,41 @@
+id,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,occupied_pct,residents,jobs,confidence,homes_low,homes_high,why
+6690,0,2,2,90,6,0,0,0,18,high,0,0,North Toronto Memorial Arena is a city ice rink with a small recreation staff.
+743,98,0,0,0,2,2,94,5,0,high,2,3,Pair of low semi-detached houses on two Avenue Road lots with two addresses.
+34,95,0,0,0,5,7,92,12,0,low,2,12,Three floor Avenue Road building larger than a house and probably small apartments.
+8244,32,65,0,0,3,3,90,5,14,medium,1,6,Small corner row of restaurants and pet grooming with a few flats above.
+712,98,0,0,0,2,2,95,6,0,high,2,3,Two semi-detached Braemar houses on two lots each with its own number.
+1374,97,0,0,0,3,2,94,4,0,medium,1,3,Corner house with addresses on two streets suggesting it is divided in two.
+2246,97,0,0,0,3,2,94,5,0,medium,2,4,Oriole Parkway house with a lettered second address indicating a duplex.
+7080,96,0,0,0,4,1,96,3,0,high,1,2,Large detached Lytton house with one address and no sign of division.
+6585,22,53,18,2,5,16,88,27,115,medium,7,28,Yonge storefront block with banks and dentists and shops plus some upper flats.
+37,95,0,0,0,5,6,92,10,0,low,2,11,Bulky three floor Avenue Road building that is probably a small apartment house.
+9559,0,0,3,94,3,0,0,0,8,high,0,0,Manor Road United Church with hall space and community programs beside a park.
+10470,18,0,42,33,7,0,0,0,55,low,0,30,Unnamed wide two floor Merton building more likely offices or services than homes.
+13743,90,2,0,0,8,215,92,330,8,medium,150,290,Recent midrise tower on a broad podium drawn from plans and apparently now occupied.
+6686,39,16,37,0,8,1050,94,1700,4300,medium,750,1300,Yonge Eglinton Centre combines two office towers and rental towers over a busy mall.
+13115,95,0,0,0,5,145,94,225,4,high,110,185,Redpath apartment tower of about eighteen floors with no commercial listings.
+10408,0,15,77,0,8,0,0,0,390,medium,0,0,Davisville office building with clinics above a pharmacy and grocer and food shops.
+9781,28,64,4,0,4,9,89,15,34,medium,4,15,Mount Pleasant shop row including an old cinema with apartments over some stores.
+13504,8,54,31,0,7,0,0,0,34,low,0,8,Dollarama occupies the lower levels with probable offices on two floors above.
+3571,97,0,0,0,3,1,96,3,0,high,1,2,Compact detached Glencairn house with one address and ordinary two floor height.
+1972,27,64,5,0,4,14,89,24,92,medium,7,23,Yonge restaurant and shop row of two to three floors with flats upstairs.
+10462,5,2,86,0,7,0,0,0,27,low,0,4,Low two floor Merton Street building most likely used by small office firms.
+10447,20,2,72,0,6,0,0,0,16,low,0,5,Small attached two floor Merton building that is probably a converted office.
+10405,24,68,4,0,4,4,87,7,16,medium,1,8,Four low Yonge storefronts with one known takeout tenant and probable flats above.
+10252,30,60,6,0,4,7,89,12,32,medium,3,12,Mount Pleasant shops with an animal hospital and cooking venue below upper flats.
+13124,22,56,8,9,5,5,88,9,34,medium,0,10,Eglinton storefront restaurants and tattoo studio beside the new Mount Pleasant station.
+110,97,0,0,0,3,1,94,3,0,medium,1,3,House-sized Avenue Road building with one listed address and two main floors.
+13,95,0,0,0,5,20,93,33,1,medium,12,28,Four floor walk-up apartment house nearly matching its neighbour on Oriole Parkway.
+9581,3,0,5,88,4,0,0,0,12,medium,0,4,Salvation Army church and community space near Yonge with a small program staff.
+9521,92,0,0,3,5,150,95,170,7,medium,110,190,George Barker Manor appears to be a seniors apartment block of small units.
+10411,95,0,0,0,5,360,94,570,9,high,280,440,Large Davisville slab apartment tower of roughly twenty-three floors with no shops.
+8242,93,0,2,0,5,16,93,26,1,medium,8,24,Three floor Mount Pleasant corner building with typical walk-up apartment proportions.
+13143,0,47,33,13,7,0,0,0,110,medium,0,0,McDonald's at street level with a college and many tiny salon studios upstairs.
+10186,28,60,8,0,4,17,88,29,94,medium,8,28,Yonge storefront row with restaurants and personal services and flats behind lettered doors.
+6685,0,6,85,0,9,0,0,0,250,medium,0,0,Seven floor Eglinton office building housing a law firm and other companies.
+4485,90,0,5,0,5,7,92,12,1,low,1,12,Three floor Avenue Road block larger than a house and likely small apartments.
+4101,98,0,0,0,2,2,95,5,0,high,2,3,Narrow semi-detached pair on Edith Drive spanning two lots with two addresses.
+1295,95,0,0,0,5,38,94,60,1,medium,25,54,Slim Lawton Boulevard apartment building of about nine floors on a small footprint.
+9518,45,5,42,0,8,60,93,95,155,low,0,120,Three joined Merton addresses with energy firms and a bakery and possibly lofts.
+2990,96,0,0,0,4,1,35,1,0,medium,1,2,Existing Lytton house with an August 2026 rebuilding permit so it is probably vacated.
+19,82,0,14,0,4,7,92,11,2,low,1,12,Three floor Eglinton building of small apartment size with no business listings.

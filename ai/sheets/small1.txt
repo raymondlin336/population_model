@@ -1,0 +1,824 @@
+id|footprint_m2 x average_height_m, per piece|lots|touching|address (~ = none of its own, this is the nearest)
+1304|301x3.5|1|0|~
+1308|286x3.7|1|0|~
+1367|182x7.1|1|0|~
+1368|181x5.8|1|0|~
+1371|179x4.5|1|0|~
+1623|87x3.5|1|0|~
+12144|107x4.1|1|0|~
+12305|86x3.5|1|0|~
+12413|46x2.2|1|0|~
+13633|186x3.2|1|0|~
+13646|279x2.9|1|0|~
+13707|80x3.9|1|0|~
+3016|159x7.4|1|0|47 1/2 Glencairn Ave; 47 Glencairn Ave
+3195|125x7.8|1|0|82 1/2 Glencairn Ave; 82 Glencairn Ave
+9912|191x6.4|2|0|290 1/2 Manor Rd E; 292 Manor Rd E
+618|86x7.6|1|0|449 1/2 Oriole Pkwy
+8711|151x7.1|2|0|111 1/2 Soudan Ave; 111 Soudan Ave
+8637|223x6.5|1|0|14 Acacia Rd; 12 Acacia Rd
+8652|201x7.1|1|0|16 Acacia Rd; 18 Acacia Rd
+8672|192x6.5|1|0|20 Acacia Rd; 22 Acacia Rd
+8688|167x7.2|1|0|32 Acacia Rd
+8748|133x7.9|1|0|34 Acacia Rd
+8721|143x7.2|1|0|36 Acacia Rd
+8687|167x7.0|1|0|38 Acacia Rd
+8797|115x6.7|1|0|39 Acacia Rd
+10255|113x6.9|1|0|41 Acacia Rd
+10241|82x6.8|1|0|43 Acacia Rd
+10248|113x4.6|1|0|45 Acacia Rd
+8695|163x6.8|1|0|46 Acacia Rd; 137 Belsize Dr
+10256|96x7.3|1|1|47 Acacia Rd
+8805|111x6.0|1|1|49 Acacia Rd
+8770|122x5.8|1|0|51 Acacia Rd
+10247|115x6.7|1|0|53 Acacia Rd
+6570|119x7.2|1|1|21 Albertus Ave
+6577|130x7.1|1|1|23 Albertus Ave
+7131|95x6.6|1|0|26 Albertus Ave
+3868|190x6.3|2|0|30 Albertus Ave; 34 Albertus Ave
+6579|111x8.8|1|0|31 Albertus Ave
+6568|114x8.7|1|0|35 Albertus Ave
+6572|212x6.8|3|1|37 Albertus Ave; 625 Duplex Ave; 39 Albertus Ave
+3838|218x6.4|3|0|38 Albertus Ave; 42 Albertus Ave
+6574|104x8.4|1|1|43 Albertus Ave
+4235|106x11.5|2|0|47 Albertus Ave
+4422|80x6.4|1|0|52 Albertus Ave
+3999|148x7.2|2|0|53 Albertus Ave; 51 Albertus Ave
+7143|104x7.2|1|0|54 Albertus Ave
+4056|135x6.2|1|0|57 Albertus Ave
+4042|137x9.1|1|0|71 Albertus Ave
+4283|100x8.5|2|0|72 Albertus Ave
+4059|134x7.5|1|0|75 Albertus Ave
+7184|98x6.6|1|0|76 Albertus Ave
+7190|120x6.6|2|1|80 Albertus Ave
+4170|114x5.8|2|1|82 Albertus Ave
+4278|101x6.7|1|0|83 Albertus Ave
+4280|100x6.1|1|1|85 Albertus Ave
+4256|104x12.0|2|0|86 Albertus Ave
+6531|117x6.9|1|1|87 Albertus Ave
+4269|102x7.3|1|1|89 Albertus Ave
+7155|106x8.8|1|2|92 Albertus Ave
+7178|107x8.6|1|1|96 Albertus Ave
+4304|98x6.5|1|1|99 Albertus Ave
+3909|172x7.0|1|0|100 Albertus Ave
+3839|216x7.1|2|0|103 Albertus Ave; 101 Albertus Ave
+6555|119x8.3|1|1|105 Albertus Ave
+7159|119x7.4|1|1|106 Albertus Ave
+4209|109x7.6|1|1|107 Albertus Ave
+7191|91x7.3|1|2|108 Albertus Ave
+6549|99x5.7|1|1|109 Albertus Ave
+7170|95x6.5|1|1|110 Albertus Ave
+4301|98x6.4|2|0|112 Albertus Ave
+6548|98x6.5|1|1|115 Albertus Ave
+7156|104x9.4|2|1|118 Albertus Ave
+6547|127x7.6|1|1|119 Albertus Ave
+4247|105x10.1|2|2|120 Albertus Ave
+6559|69x7.1|1|1|123 Albertus Ave
+7157|93x8.2|2|1|124 Albertus Ave
+4213|110x7.7|1|0|125 Albertus Ave
+7163|107x6.6|2|1|126 Albertus Ave
+4272|102x5.9|1|0|127 Albertus Ave
+7183|73x6.3|1|1|128 Albertus Ave
+6523|92x5.4|1|1|129 Albertus Ave
+6553|111x7.5|1|1|133 Albertus Ave
+4403|84x5.7|1|0|134 Albertus Ave
+4355|91x6.2|1|1|137 Albertus Ave
+6552|113x7.6|1|1|139 Albertus Ave
+4188|112x6.0|1|1|141 Albertus Ave
+4343|92x6.1|1|1|145 Albertus Ave
+7158|142x6.6|1|1|146 Albertus Ave
+6535|113x8.5|1|1|149 Albertus Ave
+4190|112x8.4|1|0|150 Albertus Ave
+4268|102x6.8|1|0|154 Albertus Ave
+6540|108x7.5|1|2|155 Albertus Ave
+4201|111x8.3|1|1|157 Albertus Ave
+7177|77x5.9|1|1|158 Albertus Ave
+4312|97x6.5|1|0|159 Albertus Ave
+7154|95x6.2|1|1|160 Albertus Ave
+4289|100x8.6|1|0|162 Albertus Ave
+4469|62x7.0|1|1|163 Albertus Ave
+7164|101x7.3|1|1|164 Albertus Ave
+4160|116x6.4|1|2|167 Albertus Ave
+7165|117x6.9|1|1|168 Albertus Ave
+4236|106x6.4|1|2|169 Albertus Ave
+4318|96x7.1|1|1|173 Albertus Ave
+7171|88x8.8|1|1|176 Albertus Ave
+4020|143x6.4|2|0|177 Albertus Ave; 179 Albertus Ave
+7189|122x8.3|1|1|178 Albertus Ave
+7152|126x7.1|1|1|180 Albertus Ave
+6528|119x6.8|1|1|183 Albertus Ave
+7185|88x6.5|1|1|184 Albertus Ave
+6530|91x6.8|1|1|185 Albertus Ave
+7168|104x6.5|1|2|188 Albertus Ave
+4442|76x6.4|1|1|189 Albertus Ave
+4378|88x6.0|1|1|191 Albertus Ave
+7186|112x10.4|1|2|192 Albertus Ave
+7169|88x6.5|1|1|194 Albertus Ave
+4163|115x6.5|1|0|195 Albertus Ave
+4330|94x7.4|1|0|198 Albertus Ave
+4183|113x8.1|1|0|202 Albertus Ave
+4207|110x8.0|1|1|205 Albertus Ave
+4095|127x6.6|1|0|206 Albertus Ave
+7192|139x8.1|1|0|210 Albertus Ave
+4351|91x9.4|1|0|214 Albertus Ave
+4369|89x7.7|1|0|218 Albertus Ave
+11517|129x7.0|2|0|1 Aldbury Gdns
+11563|107x6.3|1|0|2 Aldbury Gdns
+11530|123x6.9|1|0|3 Aldbury Gdns
+11559|107x7.0|1|0|4 Aldbury Gdns
+11591|89x6.8|1|0|5 Aldbury Gdns
+11579|93x6.3|1|0|6 Aldbury Gdns
+11585|92x7.9|1|0|7 Aldbury Gdns
+11590|90x6.5|1|0|8 Aldbury Gdns
+13176|90x8.2|1|1|9 Aldbury Gdns
+13177|93x6.5|1|1|10 Aldbury Gdns
+13173|117x8.0|1|2|12 Aldbury Gdns
+11492|143x9.1|1|1|14 Aldbury Gdns
+11588|91x5.3|1|0|15 Aldbury Gdns
+11562|107x7.2|1|1|16 Aldbury Gdns
+11518|129x6.0|1|2|18 Aldbury Gdns
+11586|92x7.1|1|0|19 Aldbury Gdns
+11526|125x6.1|1|2|20 Aldbury Gdns
+11556|109x6.8|1|0|21 Aldbury Gdns
+11539|119x6.1|1|1|22 Aldbury Gdns
+11536|120x6.8|1|0|23 Aldbury Gdns
+11568|101x7.8|1|0|25 Aldbury Gdns
+3046|154x6.9|1|0|16 Alexandra Blvd
+3096|143x7.6|1|0|21 Alexandra Blvd
+2941|180x6.1|1|0|32 Alexandra Blvd
+2970|171x7.0|1|0|43 Alexandra Blvd
+2984|168x6.8|1|0|53 Alexandra Blvd
+2975|170x6.5|1|0|56 Alexandra Blvd
+3128|135x6.4|1|0|57 Alexandra Blvd
+3015|160x6.5|1|0|61 Alexandra Blvd
+3137|133x6.0|1|0|68 Alexandra Blvd
+7120|203x6.4|1|0|76 Alexandra Blvd
+3106|140x7.2|1|0|79 Alexandra Blvd
+2940|180x6.2|1|0|80 Alexandra Blvd
+7122|190x6.8|1|0|83 Alexandra Blvd
+2904|197x7.1|1|0|87 Alexandra Blvd
+3166|129x7.3|1|0|91 Alexandra Blvd
+2967|172x6.7|1|0|103 Alexandra Blvd
+3025|157x7.0|1|0|107 Alexandra Blvd
+2927|184x7.1|1|0|117 Alexandra Blvd
+3089|144x6.1|1|0|120 Alexandra Blvd
+3100|141x6.7|1|0|126 Alexandra Blvd
+13600|73x4.0|2|0|~127 Alexandra Blvd
+2903|198x6.5|1|0|132 Alexandra Blvd
+3075|148x6.1|1|0|134 Alexandra Blvd
+7107|197x6.7|1|0|135 Alexandra Blvd
+2915|192x6.8|1|0|138 Alexandra Blvd
+3098|143x6.9|1|0|139 Alexandra Blvd
+2993|166x6.7|1|0|142 Alexandra Blvd
+2906|196x6.8|1|0|146 Alexandra Blvd
+7102|212x6.9|1|0|147 Alexandra Blvd
+3218|122x6.3|1|0|149 Alexandra Blvd
+2885|214x6.3|1|0|153 Alexandra Blvd
+2878|221x6.4|1|0|154 Alexandra Blvd
+2925|186x6.5|1|0|155 Alexandra Blvd
+2917|190x6.0|1|0|156 Alexandra Blvd
+3033|156x7.0|1|0|157 Alexandra Blvd
+7052|213x6.6|1|0|158 Alexandra Blvd
+7041|202x7.4|1|1|162 Alexandra Blvd
+2933|183x6.3|1|0|173 Alexandra Blvd
+3608|143x7.7|1|0|174 Alexandra Blvd
+2949|176x6.7|1|0|177 Alexandra Blvd
+3539|186x7.1|1|0|178 Alexandra Blvd
+3557|172x7.2|1|0|182 Alexandra Blvd
+2876|225x7.4|1|0|197 Alexandra Blvd
+2888|213x6.0|1|0|199 Alexandra Blvd
+13618|129x6.4|1|0|5 Anderson Ave
+532|100x6.7|1|0|7 Anderson Ave
+2577|116x6.6|1|1|8 Anderson Ave
+1985|120x7.1|1|0|9 Anderson Ave
+542|99x5.7|1|1|10 Anderson Ave
+606|87x6.2|1|0|11 Anderson Ave
+595|89x5.8|1|0|12 Anderson Ave
+1951|101x5.9|1|1|14 Anderson Ave
+637|81x6.1|1|0|15 Anderson Ave
+2575|116x6.6|1|1|16 Anderson Ave
+386|121x6.2|1|1|17 Anderson Ave
+2580|109x3.8|1|1|18 Anderson Ave
+428|115x6.7|1|1|19 Anderson Ave
+335|129x6.7|1|1|20 Anderson Ave
+382|121x7.7|1|1|24 Anderson Ave
+1994|135x8.3|1|1|25 Anderson Ave
+394|119x6.2|1|1|26 Anderson Ave
+1999|114x5.9|1|1|27 Anderson Ave
+322|131x5.6|1|1|28 Anderson Ave
+331|129x6.0|1|1|29 Anderson Ave
+2571|119x2.9|1|1|30 Anderson Ave
+498|106x6.7|1|1|31 Anderson Ave
+467|110x6.4|1|0|32 Anderson Ave
+515|103x7.0|1|1|33 Anderson Ave
+399|118x6.2|1|1|34 Anderson Ave
+465|110x7.4|1|0|35 Anderson Ave
+559|95x8.6|1|1|37 Anderson Ave
+536|99x9.9|1|0|47 Anderson Ave
+472|109x7.2|1|1|49 Anderson Ave
+531|100x7.1|1|1|50 Anderson Ave
+421|116x6.9|1|1|51 Anderson Ave
+563|95x6.5|1|0|52 Anderson Ave
+318|131x6.4|1|0|53 Anderson Ave
+429|114x5.9|1|0|54 Anderson Ave
+541|99x6.2|1|1|55 Anderson Ave
+406|118x6.0|1|0|56 Anderson Ave
+514|103x6.7|1|1|57 Anderson Ave
+509|104x6.0|1|0|58 Anderson Ave
+614|86x6.7|1|1|59 Anderson Ave
+497|106x6.5|1|0|60 Anderson Ave
+546|98x7.3|1|0|66 Anderson Ave
+2013|102x9.9|1|0|67 Anderson Ave
+436|114x9.3|1|0|68 Anderson Ave
+2015|102x7.7|1|0|69 Anderson Ave
+512|104x5.9|1|0|70 Anderson Ave
+400|118x7.2|1|1|71 Anderson Ave
+2573|117x4.1|1|0|72 Anderson Ave
+2565|124x3.7|1|1|73 Anderson Ave
+2570|119x3.3|1|0|75 Anderson Ave
+7234|202x6.2|1|0|8 Ansley St
+795|223x6.0|2|0|732 Avenue Rd; 734 Avenue Rd
+2609|307x4.3|1|1|740 Avenue Rd
+2466|144x8.6|1|1|742 Avenue Rd
+2713|78x3.4|1|0|744 Avenue Rd
+108|197x7.4|1|0|745 Avenue Rd
+2452|83x8.5|1|0|746 Avenue Rd
+648|78x6.3|1|0|747 Avenue Rd
+656|76x6.5|1|0|749 Avenue Rd
+2601|79x6.8|1|0|751 Avenue Rd
+1211|92x8.1|1|1|778 Avenue Rd
+235|148x4.0|1|0|861 Avenue Rd
+2135|142x7.4|1|0|872 Avenue Rd
+1049|139x7.7|1|0|874 Avenue Rd
+1041|142x8.1|1|0|878 Avenue Rd
+889|192x7.3|1|0|880 Avenue Rd
+13656|192x2.1|4|0|~880 Avenue Rd
+2526|211x5.5|2|2|883 Avenue Rd
+2133|211x7.0|1|0|884 Avenue Rd
+2529|191x5.1|1|1|887 Avenue Rd
+95|203x7.0|2|1|889 Avenue Rd
+875|198x7.1|1|0|896 Avenue Rd
+977|163x6.9|1|0|898 Avenue Rd
+870|199x7.4|1|0|900 Avenue Rd
+854|203x6.7|1|0|902 Avenue Rd
+1087|124x6.8|1|0|904 Avenue Rd
+847|204x6.7|1|0|908 Avenue Rd; 906 Avenue Rd
+1123|114x8.2|1|1|910 Avenue Rd
+141|178x6.9|1|0|919 Avenue Rd
+807|217x6.5|1|0|920 Avenue Rd
+895|189x7.0|1|0|922 Avenue Rd
+2033|192x6.4|2|0|923 Avenue Rd
+2034|189x6.0|1|0|925 Avenue Rd
+862|201x7.4|1|0|926 Avenue Rd
+848|204x7.5|1|0|930 Avenue Rd
+797|223x6.1|1|1|942 Avenue Rd
+13622|162x3.8|3|0|~942 Avenue Rd
+1227|87x3.5|1|1|948 Avenue Rd
+1182|99x3.7|1|0|950 Avenue Rd
+234|149x7.5|1|1|969 Avenue Rd
+13620|212x2.6|7|0|~972 Avenue Rd
+1905|147x8.3|1|1|973 Avenue Rd
+1901|120x7.3|1|1|981 Avenue Rd
+1904|120x7.7|1|0|983 Avenue Rd
+88|208x5.9|1|0|1003 Avenue Rd; 1001 Avenue Rd
+94|203x7.2|2|0|1005 Avenue Rd; 1007 Avenue Rd
+2675|143x2.7|1|0|1006 Avenue Rd
+1086|124x7.8|1|0|1008 Avenue Rd
+1070|131x5.9|1|0|1010 Avenue Rd
+5261|95x7.2|1|0|1053 Avenue Rd; 1053A Avenue Rd
+4960|113x6.8|1|0|1055 Avenue Rd
+4584|182x7.2|1|0|1057 Avenue Rd
+5343|90x6.9|1|0|1059 Avenue Rd
+5104|104x6.6|1|1|1061 Avenue Rd
+5328|91x5.5|1|1|1063 Avenue Rd
+5317|91x7.6|1|1|1065 Avenue Rd
+5505|81x5.7|1|0|1073 Avenue Rd
+4831|124x7.7|1|0|1076 Avenue Rd
+4818|125x7.8|1|1|1078 Avenue Rd
+4544|220x6.3|1|0|1079 Avenue Rd; 1077 Avenue Rd
+4837|123x7.6|1|1|1080 Avenue Rd
+4772|131x8.9|1|0|1082 Avenue Rd
+4548|217x5.7|1|0|1083 Avenue Rd; 1081 Avenue Rd
+4816|125x8.3|1|0|1100 Avenue Rd
+4828|124x7.3|1|0|1102 Avenue Rd
+4809|126x6.4|1|0|1104 Avenue Rd
+6704|120x8.6|1|0|1117 Avenue Rd
+5001|111x4.6|1|0|1118 Avenue Rd
+5484|83x6.0|1|0|1119 Avenue Rd
+5481|83x6.1|1|0|1120 Avenue Rd
+5524|81x9.3|1|1|1121 Avenue Rd
+5491|82x7.1|1|1|1123 Avenue Rd
+4553|208x6.9|1|0|1124 Avenue Rd
+5545|80x7.4|1|0|1125 Avenue Rd
+5145|101x6.6|1|0|1165 Avenue Rd
+13614|90x10.1|1|2|1177 Avenue Rd; 1175 Avenue Rd
+13613|92x10.1|1|1|1179 Avenue Rd; 1181 Avenue Rd
+4733|136x5.6|2|0|1185 Avenue Rd
+4557|200x6.6|1|0|1188 Avenue Rd; 1190 Avenue Rd
+4600|173x7.5|1|1|1198 Avenue Rd
+4559|199x6.5|1|0|1201 Avenue Rd
+6884|125x7.3|1|0|1250 Avenue Rd
+6877|119x7.9|1|0|1252 Avenue Rd
+6890|229x0.5|3|0|1254 Avenue Rd; 1256 Avenue Rd; 11 Strathallan Blvd
+7042|151x6.2|1|0|1307 Avenue Rd
+3589|151x5.9|1|0|1311 Avenue Rd
+7043|150x6.8|1|0|1317 Avenue Rd
+13685|433x4.1|1|0|~221 Balliol St
+9548|111x7.2|2|0|295 Balliol St; 293 Balliol St
+9547|112x8.9|1|0|297 Balliol St
+9309|171x6.3|2|0|327 Balliol St; 329 Balliol St
+9316|155x6.4|2|0|331 Balliol St; 333 Balliol St
+10440|169x5.9|2|0|335 Balliol St; 337 Balliol St
+9415|103x8.5|1|0|343 Balliol St
+9466|83x7.6|1|0|345 Balliol St
+9450|90x10.9|1|0|349 Balliol St
+9418|102x8.5|1|0|351 Balliol St
+9321|149x6.7|2|0|353 Balliol St; 355 Balliol St
+9325|145x6.3|2|0|357 Balliol St; 359 Balliol St
+9505|63x6.7|1|0|362 Balliol St
+9423|101x4.9|1|1|365 Balliol St
+9344|133x5.6|1|0|366 Balliol St; 366A Balliol St
+9456|88x6.3|1|1|367 Balliol St
+9465|83x8.9|1|0|368 Balliol St
+9410|104x8.3|1|0|369 Balliol St
+9346|133x8.2|1|1|373 Balliol St
+9442|93x9.8|1|0|374 Balliol St
+9333|137x8.2|1|1|375 Balliol St
+9409|105x6.9|1|0|376 Balliol St
+9455|88x7.5|1|0|377 Balliol St
+9435|98x9.3|1|0|380 Balliol St
+9429|99x5.4|1|0|385 Balliol St
+9391|115x6.5|1|0|387 Balliol St; 393 Balliol St
+9478|79x7.6|1|0|390 Balliol St
+9437|96x6.9|1|0|392 Balliol St
+13703|165x3.1|3|0|~392 Balliol St
+10419|113x8.8|2|0|394 Balliol St
+9489|71x5.4|1|0|~395 Balliol St
+9500|67x5.2|1|0|395 Balliol St
+9347|132x7.4|1|0|396 Balliol St
+9515|53x11.2|1|1|397 Balliol St
+10420|105x8.8|1|1|400 Balliol St
+9499|67x6.2|1|1|401 Balliol St
+9378|122x7.1|1|1|402 Balliol St
+9461|86x6.3|1|0|405 Balliol St
+9448|91x5.7|1|1|406 Balliol St
+9366|125x6.7|2|1|408 Balliol St; 410 Balliol St
+9417|103x7.3|1|0|411 Balliol St
+9452|89x9.2|1|0|414 Balliol St
+9444|92x6.6|1|0|415 Balliol St
+9447|91x10.9|1|0|418 Balliol St
+9332|139x6.7|1|0|419 Balliol St
+9395|114x7.4|1|1|422 Balliol St
+13702|313x3.5|6|0|~422 Balliol St
+9337|137x7.0|1|0|423 Balliol St
+9397|112x7.0|1|1|424 Balliol St
+10418|98x9.0|1|0|426 Balliol St
+9336|137x7.7|1|0|427 Balliol St
+10421|105x8.8|1|0|430 Balliol St
+9472|81x8.3|1|0|431 Balliol St
+9407|106x8.3|1|0|432 Balliol St
+9380|121x7.6|1|0|434 Balliol St
+9303|207x6.3|2|0|437 Balliol St; 435 Balliol St
+9387|117x8.5|2|0|438 Balliol St; 440 Balliol St
+9508|62x9.3|1|0|439 Balliol St
+9491|69x7.1|1|0|444 Balliol St
+9471|81x7.3|1|0|446 Balliol St
+9480|76x8.7|1|0|448 Balliol St
+9459|86x7.1|1|0|450 Balliol St
+9458|86x5.8|1|0|452 Balliol St
+9413|104x5.4|1|0|456 Balliol St
+9327|144x6.4|2|0|460 Balliol St; 462 Balliol St
+9433|98x6.4|1|0|466 Balliol St
+9474|80x6.0|1|0|468 Balliol St
+9355|129x5.9|2|0|470 Balliol St; 472 Balliol St
+9428|99x6.7|1|0|474 Balliol St
+9425|100x6.7|1|0|476 Balliol St
+9488|72x6.6|1|0|478 Balliol St
+9486|73x6.3|1|1|480 Balliol St
+9445|91x7.1|1|1|482 Balliol St
+7741|122x6.7|2|0|12 Banff Rd; 14 Banff Rd
+7778|118x6.7|2|0|18 Banff Rd; 16 Banff Rd
+7920|101x9.7|1|1|19 Banff Rd
+7707|126x7.3|2|0|20 Banff Rd; 22 Banff Rd
+9685|125x7.3|1|1|21 Banff Rd
+9693|119x7.5|2|1|25 Banff Rd
+7442|178x5.8|2|0|26 Banff Rd; 24 Banff Rd
+9681|128x7.3|1|1|27 Banff Rd
+7688|127x7.1|2|0|28 Banff Rd; 30 Banff Rd
+7716|125x7.2|2|1|31 Banff Rd
+7731|123x8.1|1|0|32 Banff Rd
+8067|84x5.3|1|1|33 Banff Rd
+7734|123x8.1|2|1|34 Banff Rd
+7855|108x6.9|1|1|36 Banff Rd
+7794|117x8.8|1|1|37 Banff Rd
+9679|127x9.1|2|1|38 Banff Rd
+7711|125x8.6|1|1|39 Banff Rd
+9688|118x7.4|1|1|40 Banff Rd
+7752|122x9.5|1|1|43 Banff Rd
+7664|129x7.4|1|1|45 Banff Rd
+9691|102x4.7|1|1|46 Banff Rd
+7826|112x6.7|1|1|49 Banff Rd
+7828|111x7.4|1|0|50 Banff Rd
+9698|124x7.7|1|1|51 Banff Rd
+7709|126x6.6|2|0|54 Banff Rd; 52 Banff Rd
+8044|87x5.5|1|0|55 Banff Rd
+9696|130x7.3|1|0|57 Banff Rd
+7953|97x5.4|1|0|61 Banff Rd
+7624|136x8.8|1|0|63 Banff Rd
+7684|127x7.2|2|0|64 Banff Rd; 66 Banff Rd
+7934|100x7.9|1|0|67 Banff Rd
+7754|121x6.9|2|0|72 Banff Rd; 70 Banff Rd
+7518|153x7.1|2|0|73 Banff Rd; 75 Banff Rd
+7643|132x6.5|2|0|76 Banff Rd; 74 Banff Rd
+7873|106x8.0|1|0|77 Banff Rd
+7766|120x6.2|2|0|78 Banff Rd
+9680|129x5.5|2|0|79 Banff Rd
+12079|114x8.4|1|1|108 Banff Rd
+12392|62x6.0|1|0|110 Banff Rd
+12913|94x4.1|1|0|111 Banff Rd
+12384|68x6.8|1|1|112 Banff Rd
+12408|54x6.4|1|1|114 Banff Rd
+12279|89x4.8|1|1|115 Banff Rd
+12382|69x6.5|1|0|116 Banff Rd
+12303|86x4.0|1|1|117 Banff Rd
+12940|89x6.5|1|1|119 Banff Rd
+12359|76x7.4|1|1|120 Banff Rd
+12339|80x6.8|1|2|122 Banff Rd
+12909|95x5.9|1|1|124 Banff Rd
+12918|82x5.8|1|1|125 Banff Rd
+12931|71x6.7|1|0|127 Banff Rd
+12937|84x6.3|1|1|128 Banff Rd
+12196|101x7.5|1|1|130 Banff Rd
+12944|85x6.3|1|0|131 Banff Rd
+12936|70x7.4|1|0|132 Banff Rd
+12919|107x7.0|1|0|133 Banff Rd
+12926|130x8.2|1|0|135 Banff Rd
+12932|120x4.1|1|0|137 Banff Rd
+12061|117x8.0|2|0|138 Banff Rd; 136 Banff Rd
+12867|107x6.0|1|0|142 Banff Rd
+13682|82x3.6|2|0|~142 Banff Rd
+12858|68x8.4|1|1|144 Banff Rd
+12135|108x4.4|1|0|147 Banff Rd
+12862|100x7.7|1|1|148 Banff Rd
+12023|124x6.5|1|0|149 Banff Rd
+12859|70x6.5|1|1|150 Banff Rd
+12088|113x4.8|1|0|151 Banff Rd
+12122|109x6.6|1|1|152 Banff Rd
+12266|90x7.7|1|0|153 Banff Rd
+12855|138x5.6|1|0|154 Banff Rd
+12016|124x6.9|1|0|155 Banff Rd
+12289|88x6.5|1|0|157 Banff Rd
+12341|80x3.9|1|0|159 Banff Rd
+12839|124x6.3|1|0|161 Banff Rd
+12072|115x7.5|1|0|162 Banff Rd
+11980|131x7.2|1|0|163 Banff Rd
+11936|140x6.9|1|0|164 Banff Rd
+12835|143x8.8|1|0|165 Banff Rd
+12863|146x8.4|1|0|170 Banff Rd
+12846|141x8.3|1|0|171 Banff Rd
+11945|138x4.8|1|0|172 Banff Rd
+12742|124x9.7|1|0|182 Banff Rd
+12732|148x8.3|1|0|183 Banff Rd
+12175|103x5.3|1|0|184 Banff Rd
+12739|131x6.8|1|0|185 Banff Rd
+11890|156x6.7|1|0|186 Banff Rd
+12730|64x4.4|1|0|187 Banff Rd
+12728|105x4.2|1|0|188 Banff Rd
+12740|216x7.0|1|1|191 Banff Rd
+12743|93x3.8|1|0|192 Banff Rd
+9971|132x7.7|1|0|19 Belcourt Rd
+9970|153x7.2|1|0|21 Belcourt Rd
+8011|91x7.2|1|1|22 Belcourt Rd
+8176|70x6.5|1|0|25 Belcourt Rd
+7835|110x8.0|1|0|26 Belcourt Rd
+9968|184x6.2|2|0|27 Belcourt Rd; 29 Belcourt Rd
+9983|142x7.1|1|0|28 Belcourt Rd
+9987|128x5.8|1|0|32 Belcourt Rd
+7430|187x6.2|2|0|33 Belcourt Rd; 31 Belcourt Rd
+9974|107x6.0|1|0|35 Belcourt Rd
+7786|117x7.6|1|0|36 Belcourt Rd
+9969|162x6.3|2|0|39 Belcourt Rd; 41 Belcourt Rd
+9981|110x7.6|1|1|40 Belcourt Rd
+7615|137x6.1|2|0|43 Belcourt Rd; 45 Belcourt Rd
+8133|75x6.7|1|1|44 Belcourt Rd
+8151|73x7.5|1|1|46 Belcourt Rd
+8106|79x5.8|1|1|48 Belcourt Rd
+9973|151x7.0|1|0|49 Belcourt Rd
+7462|168x5.8|1|0|51 Belcourt Rd
+8046|86x5.6|1|0|52 Belcourt Rd
+7469|166x5.6|2|0|54 Belcourt Rd; 56 Belcourt Rd
+8317|148x6.9|2|0|2 Belle Ayre Blvd; 4 Belle Ayre Blvd
+8355|134x6.7|2|0|3 Belle Ayre Blvd; 1 Belle Ayre Blvd
+8597|67x8.5|1|1|5 Belle Ayre Blvd
+8562|76x6.7|1|1|6 Belle Ayre Blvd
+8611|54x8.4|1|1|7 Belle Ayre Blvd
+8499|92x5.9|1|1|8 Belle Ayre Blvd
+10363|65x7.0|1|1|9 Belle Ayre Blvd
+8466|103x5.6|1|1|10 Belle Ayre Blvd
+10362|78x6.0|1|1|11 Belle Ayre Blvd
+8518|87x5.5|1|1|12 Belle Ayre Blvd
+10378|94x7.0|1|1|14 Belle Ayre Blvd
+8565|75x6.8|1|1|15 Belle Ayre Blvd
+10379|97x6.4|1|1|16 Belle Ayre Blvd
+8528|84x6.0|1|1|17 Belle Ayre Blvd
+10386|84x6.8|1|1|18 Belle Ayre Blvd
+8522|85x7.4|1|1|19 Belle Ayre Blvd
+8500|91x6.0|1|1|20 Belle Ayre Blvd
+8566|75x6.9|1|1|21 Belle Ayre Blvd
+10380|102x6.5|1|1|22 Belle Ayre Blvd
+8581|71x6.7|1|0|23 Belle Ayre Blvd
+10384|71x6.7|1|1|24 Belle Ayre Blvd
+8525|85x5.6|1|0|25 Belle Ayre Blvd
+8551|79x6.5|1|0|26 Belle Ayre Blvd
+8519|86x7.1|1|0|27 Belle Ayre Blvd
+8886|91x6.6|1|1|7 Belsize Dr
+8872|93x6.2|1|0|9 Belsize Dr
+10195|90x6.5|1|0|12 Belsize Dr
+8780|118x6.5|2|1|14 Belsize Dr
+8743|134x6.4|1|1|15 Belsize Dr
+8661|198x7.2|2|1|18 Belsize Dr; 16 Belsize Dr
+8888|91x6.5|1|1|19 Belsize Dr
+8657|200x6.8|2|0|20 Belsize Dr; 22 Belsize Dr
+8908|88x7.2|1|0|21 Belsize Dr
+8850|99x7.2|1|1|23 Belsize Dr
+10193|140x7.8|1|0|24 Belsize Dr
+10228|137x6.6|1|1|25 Belsize Dr
+8788|116x6.1|1|0|26 Belsize Dr
+8897|89x8.5|1|0|27 Belsize Dr
+8809|109x8.2|1|0|29 Belsize Dr
+10194|113x7.9|1|1|30 Belsize Dr
+8904|88x9.0|1|0|31 Belsize Dr
+10192|109x9.9|1|1|32 Belsize Dr
+10232|76x6.8|1|0|33 Belsize Dr
+10199|102x8.5|1|0|34 Belsize Dr
+10223|129x8.9|1|0|35 Belsize Dr
+10188|113x8.5|1|0|36 Belsize Dr
+10198|127x8.3|1|0|38 Belsize Dr
+8822|106x8.0|1|1|40 Belsize Dr
+10203|122x7.2|1|0|41 Belsize Dr
+8827|105x8.2|1|1|42 Belsize Dr
+8979|74x5.6|1|0|44 Belsize Dr
+8730|138x7.2|1|1|45 Belsize Dr
+8867|94x11.1|2|1|46 Belsize Dr
+10204|96x6.2|1|1|47 Belsize Dr
+8857|96x12.9|1|1|48 Belsize Dr
+10224|157x5.6|2|0|49 Belsize Dr; 51 Belsize Dr
+8993|67x6.8|1|0|50 Belsize Dr
+8960|80x9.2|1|0|52 Belsize Dr
+10182|147x7.1|1|1|68 Belsize Dr
+10184|134x7.4|1|1|70 Belsize Dr
+10229|156x6.9|1|0|71 Belsize Dr
+10225|199x6.1|2|0|75 Belsize Dr; 73 Belsize Dr
+8751|132x7.9|1|0|77 Belsize Dr
+8846|100x9.3|1|1|78 Belsize Dr
+8802|113x7.3|1|0|79 Belsize Dr
+8954|81x7.5|1|0|80 Belsize Dr
+8764|127x6.4|1|0|81 Belsize Dr
+10075|110x6.9|1|0|82 Belsize Dr
+10217|100x7.5|1|1|83 Belsize Dr
+8777|120x6.0|1|1|84 Belsize Dr
+8905|88x8.6|1|1|85 Belsize Dr
+10083|108x7.3|1|1|86 Belsize Dr
+8951|81x7.2|1|1|87 Belsize Dr
+8935|84x6.6|1|0|88 Belsize Dr
+10220|120x8.0|1|1|89 Belsize Dr
+10084|109x6.6|2|1|90 Belsize Dr
+10085|141x6.7|1|1|92 Belsize Dr
+10087|145x6.1|1|0|94 Belsize Dr
+8739|135x5.8|1|0|96 Belsize Dr
+8699|161x7.4|1|0|99 Belsize Dr
+8710|151x5.2|1|0|100 Belsize Dr
+8899|89x8.3|1|1|101 Belsize Dr
+8722|142x6.3|1|1|102 Belsize Dr
+8841|102x8.3|1|2|103 Belsize Dr
+8740|135x6.7|1|1|104 Belsize Dr
+10211|184x7.1|1|1|105 Belsize Dr
+10226|109x7.7|1|0|107 Belsize Dr
+8692|165x6.8|1|0|108 Belsize Dr
+8974|76x7.1|1|0|109 Belsize Dr
+10076|159x6.2|1|0|110 Belsize Dr
+8915|86x7.1|1|0|111 Belsize Dr
+8724|141x8.2|2|1|112 Belsize Dr
+8917|86x6.4|1|0|113 Belsize Dr
+8723|142x8.0|1|1|114 Belsize Dr
+8758|129x6.6|1|0|115 Belsize Dr
+8783|117x6.3|1|1|116 Belsize Dr
+8838|102x6.8|1|1|121 Belsize Dr
+8860|96x5.5|1|0|123 Belsize Dr
+8825|105x6.0|1|0|125 Belsize Dr
+8821|106x6.8|1|0|126 Belsize Dr; 1 Thurloe Ave; 3 Thurloe Ave
+8750|133x7.5|1|0|127 Belsize Dr
+8823|106x7.0|1|1|128 Belsize Dr
+8874|93x7.3|1|0|129 Belsize Dr
+8815|107x8.5|1|2|130A Belsize Dr
+8831|104x7.8|1|1|130B Belsize Dr
+8859|96x7.2|1|0|131 Belsize Dr
+8958|81x6.7|1|1|132 Belsize Dr
+10219|119x7.2|1|1|133 Belsize Dr
+8994|66x5.7|1|1|134 Belsize Dr
+13699|77x6.2|1|0|136 Belsize Dr
+8737|136x6.2|2|0|153 Belsize Dr
+10239|118x6.6|1|1|155 Belsize Dr
+8955|81x6.8|1|1|157 Belsize Dr
+8890|90x6.1|1|0|159 Belsize Dr
+10238|98x6.3|1|1|161 Belsize Dr
+10257|105x6.7|1|1|163 Belsize Dr
+10253|97x6.0|1|1|165 Belsize Dr
+10246|94x6.1|1|1|167 Belsize Dr
+10240|81x7.2|1|1|169 Belsize Dr
+10258|97x6.5|1|1|171 Belsize Dr
+10245|124x5.8|2|0|175 Belsize Dr; 173 Belsize Dr
+10259|119x9.1|1|0|177 Belsize Dr
+8848|99x8.1|1|0|179 Belsize Dr
+8419|114x6.6|1|0|180 Belsize Dr
+10237|123x9.5|1|0|181 Belsize Dr
+8510|89x8.8|1|0|186 Belsize Dr
+10041|92x7.3|1|1|188 Belsize Dr
+8435|111x5.7|1|1|190 Belsize Dr
+8319|145x6.3|2|0|194 Belsize Dr; 192 Belsize Dr
+10043|92x8.8|1|1|196 Belsize Dr
+10042|92x5.5|1|1|198 Belsize Dr
+8449|107x11.3|1|1|200 Belsize Dr
+8579|71x11.1|1|1|202 Belsize Dr
+8322|144x7.4|1|0|203 Belsize Dr
+8394|120x9.7|1|0|204 Belsize Dr
+8490|94x6.5|1|0|205 Belsize Dr
+8372|127x7.0|1|0|206 Belsize Dr
+8505|91x6.4|1|0|207 Belsize Dr
+8431|111x6.4|1|1|208 Belsize Dr
+8590|70x6.8|1|1|210 Belsize Dr
+10015|122x7.0|1|1|212 Belsize Dr
+8480|98x7.8|1|1|213 Belsize Dr
+8515|88x6.5|1|1|214 Belsize Dr
+8410|116x7.2|1|1|216 Belsize Dr
+8313|149x7.4|2|0|217 Belsize Dr; 215 Belsize Dr
+8591|70x7.6|1|1|218 Belsize Dr
+10282|92x6.7|1|1|219 Belsize Dr
+8596|67x6.3|1|1|220 Belsize Dr
+10288|127x6.8|1|1|221 Belsize Dr
+8443|109x6.8|1|1|222 Belsize Dr
+8513|88x5.6|1|0|223 Belsize Dr
+8555|78x6.1|1|1|224 Belsize Dr
+8321|144x7.5|2|0|225 Belsize Dr; 227 Belsize Dr
+8507|90x6.9|1|1|226 Belsize Dr
+10023|107x8.8|1|0|228 Belsize Dr
+8529|84x6.4|1|0|230 Belsize Dr
+8470|101x6.3|1|1|232 Belsize Dr
+8585|71x6.5|1|1|234 Belsize Dr
+8364|128x5.8|1|0|235 Belsize Dr
+8554|78x7.0|1|1|236 Belsize Dr
+8360|131x7.9|1|0|237 Belsize Dr
+8577|72x6.8|1|1|238 Belsize Dr
+10271|133x8.5|1|1|239 Belsize Dr
+8570|74x6.4|1|0|240 Belsize Dr
+10265|128x7.8|1|2|241 Belsize Dr
+8451|106x6.5|1|1|243 Belsize Dr
+8476|100x6.3|1|1|245 Belsize Dr
+8524|85x6.0|1|1|247 Belsize Dr
+10279|124x8.0|1|1|249 Belsize Dr
+8485|95x5.4|1|1|251 Belsize Dr
+8469|102x6.7|1|1|253 Belsize Dr
+10298|76x6.9|1|1|255 Belsize Dr
+8453|106x6.0|1|1|257 Belsize Dr
+8043|87x5.9|1|0|258 Belsize Dr
+8526|85x8.6|1|1|259 Belsize Dr
+8400|119x6.6|1|1|261 Belsize Dr
+7583|142x6.8|2|0|262 Belsize Dr; 260 Belsize Dr
+8463|103x5.6|1|1|263 Belsize Dr
+7425|189x6.9|2|0|264 Belsize Dr; 266 Belsize Dr
+8357|133x5.5|1|0|265 Belsize Dr
+8474|100x6.6|1|1|267 Belsize Dr
+7505|156x6.2|2|0|268 Belsize Dr; 270 Belsize Dr
+8488|95x6.6|1|1|269 Belsize Dr
+8495|92x6.4|1|1|271 Belsize Dr
+7509|156x6.2|2|0|272 Belsize Dr; 274 Belsize Dr
+8572|73x6.4|1|1|273 Belsize Dr
+8545|80x7.1|1|1|275 Belsize Dr
+8595|68x6.2|1|1|277 Belsize Dr
+7432|183x6.5|2|0|278 Belsize Dr; 276 Belsize Dr
+10270|108x7.3|1|1|279 Belsize Dr
+10264|118x6.7|1|1|281 Belsize Dr
+9988|164x6.1|2|0|282 Belsize Dr; 280 Belsize Dr
+8573|72x6.4|1|0|283 Belsize Dr
+8536|82x6.5|1|0|285 Belsize Dr
+8564|75x6.4|1|0|287 Belsize Dr
+7682|127x7.6|1|0|290 Belsize Dr
+7623|136x8.5|2|0|291 Belsize Dr; 289 Belsize Dr; 125 Forman Ave
+9984|104x9.4|1|0|292 Belsize Dr
+7863|107x7.0|1|0|294 Belsize Dr
+7527|152x6.9|2|0|295 Belsize Dr
+7850|108x7.9|1|1|296 Belsize Dr
+8171|70x5.7|1|0|297 Belsize Dr
+7910|102x7.4|1|1|298 Belsize Dr
+8177|69x7.0|1|1|299 Belsize Dr
+7676|128x9.8|1|0|300 Belsize Dr
+8093|80x6.5|1|1|301 Belsize Dr
+7444|176x6.4|2|0|303 Belsize Dr; 305 Belsize Dr
+7571|143x7.4|2|0|304 Belsize Dr; 302 Belsize Dr
+9978|103x7.4|1|0|306 Belsize Dr
+10293|99x6.5|1|0|307 Belsize Dr
+8129|75x7.4|1|0|309 Belsize Dr
+9977|146x6.6|1|0|310 Belsize Dr
+7819|112x7.7|1|1|311 Belsize Dr
+9976|121x6.4|1|0|312 Belsize Dr
+10294|93x8.4|1|1|313 Belsize Dr
+8119|76x7.3|1|0|315 Belsize Dr
+7556|145x7.1|2|0|316 Belsize Dr; 314 Belsize Dr
+7985|94x6.3|1|0|317 Belsize Dr
+10287|63x6.1|1|1|319 Belsize Dr
+7986|93x6.1|1|1|321 Belsize Dr
+10273|102x6.6|1|1|323 Belsize Dr
+7818|112x7.7|1|1|325 Belsize Dr
+7764|120x7.7|1|1|327 Belsize Dr
+7783|118x6.4|1|1|329 Belsize Dr
+10281|124x8.2|1|1|331 Belsize Dr
+7843|109x6.5|1|1|333 Belsize Dr
+8013|91x7.1|1|1|335 Belsize Dr
+516|103x6.6|1|0|29 Berwick Ave
+2600|83x3.7|1|0|31 Berwick Ave
+650|77x6.6|1|0|41 Berwick Ave
+175|167x6.6|2|0|45 Berwick Ave; 43 Berwick Ave
+642|79x7.1|1|0|47 Berwick Ave
+610|87x9.0|1|0|49 Berwick Ave
+136|180x6.7|2|0|51 Berwick Ave; 53 Berwick Ave
+589|90x7.0|1|0|63 Berwick Ave
+1973|163x7.3|2|0|71 Berwick Ave; 69 Berwick Ave
+4412|82x6.1|1|0|20 Birdsall Ave
+3853|198x6.1|2|0|24 Birdsall Ave; 22 Birdsall Ave
+4394|85x7.2|1|0|25 Birdsall Ave
+4223|108x5.8|1|0|26 Birdsall Ave
+12560|129x7.2|1|0|1 Blythwood Cres
+13197|197x6.8|1|1|2 Blythwood Cres
+12597|116x7.2|1|0|3 Blythwood Cres
+13189|153x6.5|1|0|4 Blythwood Cres
+12616|110x7.2|1|1|5 Blythwood Cres
+12582|121x7.6|1|0|6 Blythwood Cres
+12602|114x7.2|1|1|7 Blythwood Cres
+12610|111x8.2|1|0|8 Blythwood Cres
+12646|98x7.5|1|0|9 Blythwood Cres
+12623|106x7.2|1|0|10 Blythwood Cres
+12639|101x8.9|1|0|11 Blythwood Cres
+12565|127x8.2|1|0|12 Blythwood Cres
+12509|158x5.9|2|0|14 Blythwood Cres
+12603|113x9.7|1|0|5 Blythwood Gdns
+12586|120x6.1|1|0|6 Blythwood Gdns
+12625|105x7.7|1|0|7 Blythwood Gdns
+12624|106x6.9|1|0|9 Blythwood Gdns
+12633|104x10.4|1|0|10 Blythwood Gdns
+13196|131x6.0|1|0|11 Blythwood Gdns
+11567|102x8.8|1|1|16 Blythwood Rd
+11429|177x6.7|1|0|20 Blythwood Rd
+13198|145x7.8|1|0|25 Blythwood Rd
+13185|126x6.4|1|0|29 Blythwood Rd
+13199|129x7.2|1|0|33 Blythwood Rd
+11550|112x5.8|1|1|36 Blythwood Rd
+12573|125x6.5|1|1|37 Blythwood Rd
+11480|149x7.9|1|1|38 Blythwood Rd
+12555|131x7.7|1|1|41 Blythwood Rd
+12525|147x6.3|1|0|51 Blythwood Rd
+12667|89x6.0|1|0|57 Blythwood Rd
+12666|89x4.6|1|0|63 Blythwood Rd
+12650|97x4.5|1|0|67 Blythwood Rd
+12640|99x4.6|1|0|71 Blythwood Rd
+12641|99x4.6|1|0|75 Blythwood Rd
+12657|95x4.6|1|0|79 Blythwood Rd
+12647|98x4.1|1|0|83 Blythwood Rd
+11594|85x4.4|1|0|~88 Blythwood Rd
+12584|120x4.4|1|0|89 Blythwood Rd
+12575|124x6.7|1|0|95 Blythwood Rd
+12528|144x7.7|1|0|103 Blythwood Rd
+12553|131x6.8|1|0|107 Blythwood Rd
+12544|136x7.1|1|0|111 Blythwood Rd
+12461|211x6.6|1|0|115 Blythwood Rd
+11366|212x5.9|1|1|122 Blythwood Rd
+11351|225x6.4|1|1|124 Blythwood Rd
+13665|91x4.3|1|0|~132 Blythwood Rd
+11596|82x8.2|1|0|134 Blythwood Rd
+12457|230x4.4|1|0|137 Blythwood Rd
+13674|125x4.7|2|0|~137 Blythwood Rd
+12524|149x5.3|1|0|139 Blythwood Rd
+12493|174x6.7|1|0|141 Blythwood Rd
+11528|123x8.5|1|0|154 Blythwood Rd
+12607|112x5.4|1|0|157 Blythwood Rd
+13000|123x7.3|1|1|159 Blythwood Rd
+11555|110x5.8|1|0|162 Blythwood Rd
+13001|93x12.5|1|1|163 Blythwood Rd
+12988|117x7.2|1|0|172 Blythwood Rd
+12649|98x7.8|1|1|173 Blythwood Rd
+12564|128x6.8|1|2|177 Blythwood Rd
+13170|100x5.6|1|0|180 Blythwood Rd
+12568|126x7.5|1|1|181 Blythwood Rd
+12986|102x5.3|1|0|182 Blythwood Rd
+12588|120x7.9|1|0|185 Blythwood Rd
+12571|126x7.2|1|0|189 Blythwood Rd
+12601|114x6.8|1|0|193 Blythwood Rd
+12506|163x7.3|1|0|197 Blythwood Rd
+11885|158x7.4|1|0|241 Blythwood Rd
+12191|102x8.9|1|0|253 Blythwood Rd
+12222|98x4.1|1|0|~255 Blythwood Rd
+12352|78x9.3|2|0|255 Blythwood Rd
+12029|122x6.8|1|0|275 Blythwood Rd
+11917|148x6.9|1|0|279 Blythwood Rd
+12193|101x12.0|1|0|285 Blythwood Rd
+7670|128x7.5|2|0|17 Boyton Rd; 15 Boyton Rd
+7445|175x6.1|2|0|19 Boyton Rd; 21 Boyton Rd

@@ -1,0 +1,824 @@
+id|footprint_m2 x average_height_m, per piece|lots|touching|address (~ = none of its own, this is the nearest)
+4324|94x6.8|1|1|125 Orchard View Blvd
+4345|92x6.6|1|1|127 Orchard View Blvd
+4081|130x9.7|1|0|128 Orchard View Blvd
+6676|176x6.6|2|0|132 Orchard View Blvd; 130 Orchard View Blvd
+6689|189x7.4|1|0|146 Orchard View Blvd; 56 Edith Dr
+2530|187x5.8|2|0|7 Oriole Cres; 5 Oriole Cres
+2824|214x6.0|1|0|11 Oriole Cres; 9 Oriole Cres
+2527|207x6.0|2|0|15 Oriole Cres; 17 Oriole Cres
+2248|205x6.8|1|0|16 Oriole Cres; 14 Oriole Cres
+2258|202x6.9|2|0|18 Oriole Cres; 20 Oriole Cres
+2245|225x6.5|1|0|24 Oriole Cres; 22 Oriole Cres
+2267|205x6.9|1|0|28 Oriole Cres; 26 Oriole Cres
+1416|153x7.3|1|0|45 Oriole Pkwy
+1375|177x6.7|1|1|49 Oriole Pkwy
+1438|145x10.2|1|0|51 Oriole Pkwy
+2743|155x6.7|1|0|53 Oriole Pkwy
+2746|146x3.6|1|0|71 Oriole Pkwy
+1456|137x7.7|1|0|73 Oriole Pkwy
+1490|126x8.9|1|0|75 Oriole Pkwy
+1575|102x8.0|1|0|77 Oriole Pkwy
+2249|121x7.2|1|0|93 Oriole Pkwy
+456|110x7.5|1|0|97 Oriole Pkwy
+2219|108x6.4|1|0|255 Oriole Pkwy
+2206|102x8.3|1|0|256 Oriole Pkwy
+2588|102x5.6|1|0|~256 Oriole Pkwy
+423|115x7.1|1|0|257 Oriole Pkwy
+270|140x5.8|1|0|262 Oriole Pkwy
+443|113x6.4|1|0|264 Oriole Pkwy
+447|112x6.1|1|0|266 Oriole Pkwy
+490|107x6.1|1|0|268 Oriole Pkwy
+198|159x6.2|1|0|269 Oriole Pkwy
+455|111x6.4|1|0|270 Oriole Pkwy
+2562|126x5.9|1|0|271 Oriole Pkwy
+395|119x7.2|1|0|272 Oriole Pkwy
+2554|138x5.9|1|0|273 Oriole Pkwy
+279|138x8.1|1|0|274 Oriole Pkwy
+2120|149x8.0|1|0|275 Oriole Pkwy
+159|171x4.6|1|0|276 Oriole Pkwy
+2116|157x5.1|1|0|277 Oriole Pkwy
+195|160x6.4|1|0|278 Oriole Pkwy
+237|147x8.8|1|0|280 Oriole Pkwy
+2123|180x7.3|1|0|281 Oriole Pkwy
+245|144x7.0|1|0|283 Oriole Pkwy
+2552|140x6.2|1|0|285 Oriole Pkwy
+2520|325x3.1|1|0|287 Oriole Pkwy
+2030|183x6.8|1|0|290 Oriole Pkwy
+132|183x7.1|1|0|292 Oriole Pkwy
+211|155x6.6|1|0|293 Oriole Pkwy
+106|197x6.5|1|0|294 Oriole Pkwy
+168|168x6.6|1|0|295 Oriole Pkwy
+143|177x6.5|1|0|296 Oriole Pkwy
+153|172x6.5|1|0|297 Oriole Pkwy
+154|172x6.6|1|0|298 Oriole Pkwy
+2028|175x7.3|1|0|300 Oriole Pkwy
+209|155x6.7|1|0|301 Oriole Pkwy
+2564|125x5.5|1|0|302 Oriole Pkwy
+181|166x6.8|1|0|303 Oriole Pkwy
+2819|232x2.1|1|0|304 Oriole Pkwy
+2040|161x6.3|1|0|305 Oriole Pkwy
+241|145x6.9|1|0|306 Oriole Pkwy
+2522|238x3.3|1|0|307 Oriole Pkwy
+493|106x6.3|1|0|308 Oriole Pkwy
+133|182x6.9|1|0|309 Oriole Pkwy
+2027|143x7.2|1|0|310 Oriole Pkwy
+226|153x7.2|1|0|311 Oriole Pkwy
+296|136x7.3|1|0|312 Oriole Pkwy
+87|210x6.8|1|0|313 Oriole Pkwy
+2543|164x3.5|2|0|314 Oriole Pkwy
+521|102x6.6|1|0|316 Oriole Pkwy
+2029|146x6.4|1|0|318 Oriole Pkwy
+2540|168x3.9|1|0|439 Oriole Pkwy
+2020|200x6.0|1|0|445 Oriole Pkwy
+601|88x7.2|1|0|449 Oriole Pkwy
+588|90x6.7|1|0|451 Oriole Pkwy
+633|82x5.0|1|0|451A Oriole Pkwy
+2018|134x5.9|1|0|453 Oriole Pkwy
+100|201x6.6|1|0|455 Oriole Pkwy
+218|154x6.9|1|0|464 Oriole Pkwy
+156|172x7.5|1|0|472 Oriole Pkwy
+2535|174x5.9|1|0|474 Oriole Pkwy
+144|177x6.8|1|0|478 Oriole Pkwy
+6770|94x8.5|1|0|564 Oriole Pkwy
+6771|98x6.7|1|1|566 Oriole Pkwy
+5160|100x5.8|1|1|568 Oriole Pkwy
+4152|117x6.5|1|1|569 Oriole Pkwy
+6745|142x6.0|1|0|570 Oriole Pkwy
+4288|100x5.2|1|0|571 Oriole Pkwy
+4166|115x4.1|1|1|573 Oriole Pkwy
+3976|155x6.0|1|2|577 Oriole Pkwy
+6758|142x6.3|1|1|581 Oriole Pkwy
+4116|124x6.5|1|0|585 Oriole Pkwy
+4048|136x6.4|1|0|587 Oriole Pkwy
+6753|106x6.3|1|0|589 Oriole Pkwy
+4085|129x7.2|1|0|593 Oriole Pkwy
+4018|144x7.4|1|0|595 Oriole Pkwy
+6741|109x5.5|1|0|596 Oriole Pkwy
+4073|132x8.6|1|0|597 Oriole Pkwy
+4778|130x5.8|1|0|600 Oriole Pkwy
+4691|142x6.3|1|0|604 Oriole Pkwy
+4132|121x7.8|1|0|605 Oriole Pkwy
+6740|142x6.2|1|0|608 Oriole Pkwy
+4147|118x8.6|1|0|609 Oriole Pkwy
+4193|112x6.9|1|0|615 Oriole Pkwy
+4198|111x7.0|1|0|619 Oriole Pkwy
+4453|73x8.8|1|0|621 Oriole Pkwy
+6762|107x6.1|1|0|625 Oriole Pkwy
+5223|97x7.2|1|0|640 Oriole Pkwy
+5550|79x8.6|1|1|644 Oriole Pkwy
+5591|77x5.8|1|1|648 Oriole Pkwy
+4286|100x7.3|1|0|651 Oriole Pkwy
+5508|81x8.1|1|0|652 Oriole Pkwy
+4148|118x7.7|1|1|653 Oriole Pkwy
+5502|82x6.3|1|0|656 Oriole Pkwy
+4009|145x6.7|1|1|657 Oriole Pkwy
+5611|75x4.9|1|0|658 Oriole Pkwy
+6767|101x9.2|1|1|659 Oriole Pkwy
+4281|100x6.4|1|1|661 Oriole Pkwy
+6750|93x7.4|1|1|663 Oriole Pkwy
+6757|100x7.2|1|1|665 Oriole Pkwy
+6764|136x6.3|1|0|666 Oriole Pkwy
+6761|134x7.0|1|1|667 Oriole Pkwy
+5225|97x6.1|1|0|668 Oriole Pkwy
+6746|112x5.1|1|1|669 Oriole Pkwy
+5158|100x6.0|1|1|670 Oriole Pkwy
+4182|113x9.8|1|0|671 Oriole Pkwy
+5547|80x6.4|1|1|672 Oriole Pkwy
+6744|110x9.4|1|0|673 Oriole Pkwy
+5326|91x6.5|1|1|674 Oriole Pkwy
+5081|105x6.3|1|1|676 Oriole Pkwy
+6756|121x10.1|1|1|677 Oriole Pkwy
+4866|121x5.7|1|1|678 Oriole Pkwy
+4179|113x8.8|1|0|679 Oriole Pkwy
+5006|110x8.1|1|1|680 Oriole Pkwy
+4064|133x9.7|1|0|681 Oriole Pkwy
+6768|121x8.2|1|0|682 Oriole Pkwy
+4192|112x10.2|1|0|683 Oriole Pkwy
+4694|142x7.8|1|0|684 Oriole Pkwy
+4350|92x10.9|3|0|685 Oriole Pkwy
+4754|133x8.1|1|0|686 Oriole Pkwy
+4225|107x8.7|1|0|687 Oriole Pkwy
+4903|117x7.8|1|0|688 Oriole Pkwy
+6748|126x4.2|1|0|689 Oriole Pkwy
+4719|138x7.8|1|0|690 Oriole Pkwy
+6751|139x5.2|1|1|691 Oriole Pkwy
+4685|143x7.4|1|0|692 Oriole Pkwy
+6759|148x5.7|1|0|694 Oriole Pkwy
+6742|82x6.8|2|1|695 Oriole Pkwy
+5170|100x8.5|1|0|696 Oriole Pkwy
+6749|113x9.3|1|0|697 Oriole Pkwy
+5536|80x10.0|1|1|698 Oriole Pkwy
+5612|75x10.6|1|2|700 Oriole Pkwy
+4257|104x7.9|1|0|701 Oriole Pkwy
+5577|78x10.3|1|1|702 Oriole Pkwy
+5588|77x10.3|1|1|704 Oriole Pkwy
+6737|124x9.4|1|0|705 Oriole Pkwy
+5444|85x8.7|1|1|706 Oriole Pkwy
+4136|121x9.5|1|0|711 Oriole Pkwy
+4051|135x8.4|1|0|713 Oriole Pkwy
+6760|113x5.7|1|0|715 Oriole Pkwy
+10097|126x6.9|1|1|3 Oswald Cres
+10092|106x6.4|1|1|5 Oswald Cres
+10109|103x7.5|1|1|6 Oswald Cres
+10093|153x7.0|1|0|7 Oswald Cres
+10113|122x6.1|1|1|8 Oswald Cres
+10133|110x6.5|1|0|12 Oswald Cres
+10101|189x6.7|2|0|15 Oswald Cres; 13 Oswald Cres
+10114|140x6.6|1|0|16 Oswald Cres
+8865|95x8.6|1|1|17 Oswald Cres
+10135|113x6.2|1|0|18 Oswald Cres
+10095|137x6.7|1|1|19 Oswald Cres
+8756|130x7.0|1|0|20 Oswald Cres
+10102|101x7.2|1|1|21 Oswald Cres
+8950|81x6.9|1|0|22 Oswald Cres
+8977|75x7.2|1|1|23 Oswald Cres
+8934|84x9.0|1|1|24 Oswald Cres
+8745|134x7.9|1|1|26 Oswald Cres
+8943|83x6.1|1|0|27 Oswald Cres
+8774|120x6.1|1|0|28 Oswald Cres
+8720|143x5.8|1|0|30 Oswald Cres
+10130|154x6.2|1|0|34 Oswald Cres
+10110|110x8.3|1|0|36 Oswald Cres
+341|127x10.1|1|0|22 Oxton Ave
+2209|146x8.8|2|0|24A Oxton Ave; 24B Oxton Ave
+2602|72x5.9|1|0|26 Oxton Ave
+432|114x8.2|1|0|28 Oxton Ave
+557|96x6.0|1|0|40A Oxton Ave
+8679|183x7.2|1|0|2 Penrose Rd
+8759|129x7.4|2|0|14 Penrose Rd
+8072|83x6.9|1|0|2 Petman Ave
+7706|126x7.2|2|0|8 Petman Ave; 6 Petman Ave
+7560|145x6.6|2|0|12 Petman Ave; 14 Petman Ave
+7869|106x8.1|2|0|19 Petman Ave; 21 Petman Ave
+9662|135x6.6|2|0|20 Petman Ave; 18 Petman Ave
+8161|71x7.0|1|0|23 Petman Ave
+7597|140x7.5|1|0|25 Petman Ave
+9663|148x5.9|2|0|26 Petman Ave; 24 Petman Ave; 26A Petman Ave
+7739|123x5.9|2|0|28 Petman Ave; 30 Petman Ave
+9674|101x7.1|2|0|33 Petman Ave; 31 Petman Ave
+8132|75x6.7|1|0|35 Petman Ave
+7575|143x6.9|2|0|36 Petman Ave; 34 Petman Ave
+8193|67x6.9|1|0|37 Petman Ave
+7563|144x6.1|2|0|38 Petman Ave; 40 Petman Ave
+7757|121x6.9|2|0|41 Petman Ave; 43 Petman Ave
+9661|166x5.9|2|0|46 Petman Ave; 44 Petman Ave
+7817|112x8.3|1|0|47 Petman Ave
+7811|114x5.7|2|0|48 Petman Ave; 50 Petman Ave
+7868|106x8.1|1|0|51 Petman Ave
+9668|123x6.4|1|0|55 Petman Ave
+7838|110x7.7|1|0|57 Petman Ave
+7490|159x6.3|2|0|58 Petman Ave; 56 Petman Ave
+8115|77x3.1|1|0|60 Petman Ave
+7593|141x4.5|1|0|66 Petman Ave
+9664|109x6.7|1|0|67 Petman Ave
+7447|174x5.7|1|1|68 Petman Ave
+8062|85x6.7|1|0|69 Petman Ave
+9666|142x8.3|1|1|70 Petman Ave
+8188|68x5.8|1|0|82 Petman Ave
+7717|125x6.7|2|0|86 Petman Ave; 84 Petman Ave
+9678|112x8.5|1|0|87 Petman Ave
+7693|126x8.3|2|0|93 Petman Ave; 91 Petman Ave
+11899|153x6.3|2|0|49 Rawlinson Ave; 47 Rawlinson Ave
+11887|157x6.6|2|0|51 Rawlinson Ave; 53 Rawlinson Ave
+12917|90x4.3|1|0|55 Rawlinson Ave
+12329|81x11.1|1|0|61 Rawlinson Ave
+12871|114x7.5|1|0|75 Rawlinson Ave
+10477|63x5.6|1|1|40 Redpath Ave
+10476|118x5.8|1|1|42 Redpath Ave
+8767|124x7.2|1|0|55 Redpath Ave
+8875|93x6.3|1|0|74 Redpath Ave
+8839|102x6.9|1|0|76 Redpath Ave
+13133|104x3.6|3|0|~136 Redpath Ave
+13114|121x4.5|1|0|~177 Redpath Ave
+12611|111x6.2|1|1|~77 Roehampton Ave
+12559|129x6.2|1|1|247 Roehampton Ave
+12590|119x7.5|1|1|249 Roehampton Ave
+12482|183x6.3|1|0|251 Roehampton Ave; 820 Mount Pleasant Rd
+11989|129x6.5|2|0|329 Roehampton Ave; 331 Roehampton Ave
+11928|143x5.5|2|0|335 Roehampton Ave; 337 Roehampton Ave
+11910|149x5.9|2|0|339 Roehampton Ave; 341 Roehampton Ave
+12015|124x6.5|2|0|345 Roehampton Ave; 343 Roehampton Ave
+12018|124x6.4|2|0|347 Roehampton Ave; 349 Roehampton Ave
+12379|71x5.4|1|0|350 Roehampton Ave
+12343|79x6.4|1|1|352 Roehampton Ave
+11976|132x7.0|2|1|353 Roehampton Ave; 351 Roehampton Ave
+12365|74x6.8|1|1|354 Roehampton Ave
+12211|99x4.7|1|2|355 Roehampton Ave
+12273|89x6.5|1|1|356 Roehampton Ave
+11905|151x7.1|1|1|357 Roehampton Ave
+12873|75x6.4|1|1|362 Roehampton Ave
+12889|118x8.3|1|1|364 Roehampton Ave
+12877|106x7.1|1|1|366 Roehampton Ave
+11877|160x6.5|2|0|370 Roehampton Ave; 368 Roehampton Ave
+11908|150x5.9|2|0|372 Roehampton Ave; 374 Roehampton Ave
+11927|143x8.1|2|0|378 Roehampton Ave; 376 Roehampton Ave
+12121|109x7.1|1|0|379 Roehampton Ave
+12143|107x4.7|1|1|380 Roehampton Ave
+12322|83x6.4|1|1|381 Roehampton Ave
+12120|110x5.0|1|1|382 Roehampton Ave
+12037|121x6.2|1|0|386 Roehampton Ave
+12172|104x12.2|1|0|390 Roehampton Ave
+12167|105x9.5|1|0|394 Roehampton Ave
+12270|90x8.6|1|1|395 Roehampton Ave
+12254|93x6.2|1|1|397 Roehampton Ave
+12875|112x8.3|1|0|398 Roehampton Ave
+12187|102x6.5|1|1|399 Roehampton Ave
+12896|121x9.9|1|0|400 Roehampton Ave
+12360|75x6.1|1|1|401 Roehampton Ave
+12902|115x9.5|1|0|402 Roehampton Ave
+11940|139x7.2|1|0|403 Roehampton Ave
+12347|79x7.4|1|0|405 Roehampton Ave
+12235|97x5.7|1|0|406 Roehampton Ave
+12929|74x6.3|1|0|407 Roehampton Ave
+12185|102x10.8|1|0|410 Roehampton Ave
+12320|84x6.6|1|1|412 Roehampton Ave
+12242|96x6.2|1|1|414 Roehampton Ave
+12093|112x6.4|1|0|416 Roehampton Ave
+12055|118x8.0|1|0|418 Roehampton Ave
+11868|164x6.3|2|0|419 Roehampton Ave; 417 Roehampton Ave
+12271|89x4.3|1|0|420 Roehampton Ave
+12312|85x6.1|1|0|422 Roehampton Ave
+12876|138x8.8|1|0|424 Roehampton Ave
+11865|164x5.9|2|0|425 Roehampton Ave; 431 Roehampton Ave; 423 Roehampton Ave
+13684|169x7.4|1|0|426 Roehampton Ave
+12901|96x3.6|1|0|428 Roehampton Ave
+11944|138x6.7|2|0|429 Roehampton Ave; 431 Roehampton Ave; 433 Roehampton Ave
+11863|167x6.1|2|0|435 Roehampton Ave; 437 Roehampton Ave
+11982|131x6.9|2|0|440 Roehampton Ave; 442 Roehampton Ave
+12275|89x7.1|1|0|447 Roehampton Ave
+12239|96x7.1|1|1|449 Roehampton Ave
+12219|98x6.8|1|1|453 Roehampton Ave
+12920|112x7.0|1|0|455 Roehampton Ave
+12368|73x6.4|1|0|456 Roehampton Ave
+11968|134x4.3|1|1|457 Roehampton Ave
+11898|153x6.6|2|0|460 Roehampton Ave; 458 Roehampton Ave
+12249|95x7.7|1|0|462 Roehampton Ave
+12879|134x5.7|2|0|464 Roehampton Ave; 466 Roehampton Ave
+12238|96x6.3|1|1|467 Roehampton Ave
+12895|122x7.7|2|0|470 Roehampton Ave; 468 Roehampton Ave; 30 Cardiff Rd
+12930|119x7.3|2|0|479 Roehampton Ave; 481 Roehampton Ave
+12941|129x6.7|2|0|485 Roehampton Ave; 483 Roehampton Ave
+11996|128x6.5|2|0|489 Roehampton Ave; 487 Roehampton Ave
+4022|142x6.6|1|0|26 Roselawn Ave
+4016|144x7.8|1|0|30 Roselawn Ave
+4138|120x7.3|1|0|34 Roselawn Ave
+4191|112x7.4|1|1|38 Roselawn Ave
+6583|82x6.7|1|0|47 Roselawn Ave
+6586|88x5.8|1|0|49 Roselawn Ave
+6590|92x8.6|1|0|50 Roselawn Ave
+6584|103x9.2|1|0|57 Roselawn Ave
+4425|80x10.2|2|0|~68 Roselawn Ave
+4431|79x6.1|1|0|68 Roselawn Ave
+4296|99x6.3|2|0|74 Roselawn Ave
+6588|109x9.9|2|0|78 Roselawn Ave
+4189|112x9.8|2|0|80 Roselawn Ave
+4294|99x6.7|2|0|90 Roselawn Ave
+4307|97x7.2|2|0|96 Roselawn Ave
+4164|115x7.1|2|1|98 Roselawn Ave
+4253|104x7.6|2|1|102 Roselawn Ave
+4153|117x5.9|2|0|112 Roselawn Ave
+4108|125x7.1 + 85x6.5|2|1|118 Roselawn Ave; 116 Roselawn Ave
+4463|68x7.2|2|0|119 Roselawn Ave; 117 Roselawn Ave
+4462|69x9.4|1|0|121 Roselawn Ave
+4287|100x6.3|2|1|122 Roselawn Ave
+4196|112x7.9|2|0|126 Roselawn Ave
+4119|123x9.8|2|1|127 Roselawn Ave; 129 Roselawn Ave; 121B Roselawn Ave
+4023|142x8.3|1|2|131 Roselawn Ave
+4185|113x5.8 + 95x6.5|2|0|132 Roselawn Ave; 130 Roselawn Ave
+4326|94x7.7|1|2|133 Roselawn Ave
+3845|206x6.7|3|0|136 Roselawn Ave; 138 Roselawn Ave
+3910|171x6.7|1|2|137 Roselawn Ave
+6715|88x5.9|1|1|141 Roselawn Ave
+3928|164x6.0|3|0|144 Roselawn Ave; 142 Roselawn Ave
+4340|92x6.7|2|1|148 Roselawn Ave
+4347|92x6.5|2|1|150 Roselawn Ave
+4271|102x6.5|2|1|154 Roselawn Ave
+4093|128x6.8|1|0|157 Roselawn Ave
+4077|131x7.2|2|2|162 Roselawn Ave
+4447|76x9.1|1|1|163 Roselawn Ave
+3978|153x5.0|2|1|166 Roselawn Ave
+4416|81x5.7|2|1|168 Roselawn Ave
+4239|106x6.2|2|1|170-172 Roselawn Ave; 170 Roselawn Ave
+4470|62x6.1|1|0|174 Roselawn Ave
+4471|61x7.2|1|0|176 Roselawn Ave
+6706|76x6.8|1|0|178 Roselawn Ave
+4090|128x8.0|2|0|192 Roselawn Ave
+4071|132x8.1|3|1|196 Roselawn Ave; 194 Roselawn Ave; 198 Roselawn Ave
+4072|132x7.7|3|1|200 Roselawn Ave; 202 Roselawn Ave
+4249|105x7.2|2|0|204 Roselawn Ave
+6699|74x6.4|1|1|208 Roselawn Ave
+6710|180x6.5|2|1|216 Roselawn Ave; 212 Roselawn Ave
+4127|122x6.2|2|1|220 Roselawn Ave; 218 Roselawn Ave
+4084|129x6.5|2|1|226 Roselawn Ave; 224 Roselawn Ave
+3993|150x9.0|2|1|240 Roselawn Ave; 238 Roselawn Ave
+3917|168x7.3|2|0|244 Roselawn Ave; 242 Roselawn Ave
+4047|137x7.3|2|0|248 Roselawn Ave; 246 Roselawn Ave
+4171|114x6.5|3|0|254 Roselawn Ave; 252 Roselawn Ave
+4199|111x6.5|2|0|258 Roselawn Ave; 256 Roselawn Ave
+4254|104x6.1|3|1|262 Roselawn Ave; 260 Roselawn Ave
+4245|105x7.0|2|2|264 Roselawn Ave
+4237|106x7.2|3|2|270 Roselawn Ave; 266 Roselawn Ave; 268 Roselawn Ave
+4184|113x6.4|3|2|274 Roselawn Ave; 272 Roselawn Ave
+4221|109x5.8|3|1|276 Roselawn Ave; 278 Roselawn Ave
+4128|122x5.4|2|1|282 Roselawn Ave; 280 Roselawn Ave
+4892|118x5.5|2|2|286 Roselawn Ave; 284 Roselawn Ave
+5090|104x5.5|2|1|290 Roselawn Ave; 288 Roselawn Ave
+6769|116x6.7|1|0|294 Roselawn Ave
+4563|196x7.2|2|0|302 Roselawn Ave; 298 Roselawn Ave
+4822|125x8.0|2|1|303 Roselawn Ave; 301 Roselawn Ave
+4734|136x7.1|1|0|304 Roselawn Ave
+4656|149x7.1|2|1|307 Roselawn Ave; 305 Roselawn Ave
+4904|117x9.7|1|0|308 Roselawn Ave
+4757|132x5.8|2|0|311 Roselawn Ave; 309 Roselawn Ave
+6696|103x8.2|1|0|314 Roselawn Ave
+4711|139x6.3|2|0|315 Roselawn Ave; 313 Roselawn Ave
+6695|105x8.3|1|1|316 Roselawn Ave
+4649|150x6.1|2|0|319 Roselawn Ave; 317 Roselawn Ave
+6712|93x8.4|1|1|322 Roselawn Ave
+6708|104x7.4|1|0|324 Roselawn Ave
+4626|159x5.8|2|0|328 Roselawn Ave; 326 Roselawn Ave
+5533|80x5.0|1|0|330 Roselawn Ave
+6702|117x8.9|1|0|332 Roselawn Ave
+4722|137x6.8|2|0|338 Roselawn Ave; 336 Roselawn Ave
+4545|219x7.3|1|0|342 Roselawn Ave; 344 Roselawn Ave
+5656|58x6.2|1|0|346 Roselawn Ave
+5504|82x5.2|1|1|348 Roselawn Ave
+5647|67x5.7|1|1|350 Roselawn Ave
+6721|110x7.5|1|1|396 Roselawn Ave
+4808|126x7.9|1|2|398 Roselawn Ave
+5198|98x6.4|1|1|400 Roselawn Ave; 402 Roselawn Ave
+5610|75x5.3|1|1|407 Roselawn Ave
+5584|77x6.2|1|1|409 Roselawn Ave
+5069|106x4.5|1|0|410 Roselawn Ave; 414 Roselawn Ave
+5593|77x6.7|1|1|411 Roselawn Ave
+5367|89x6.7|1|1|413 Roselawn Ave
+5239|96x7.1|1|1|415 Roselawn Ave
+6734|112x9.6|1|1|416 Roselawn Ave
+5456|84x8.3|1|1|417 Roselawn Ave
+5539|80x5.9|1|1|418 Roselawn Ave
+5094|104x9.2|1|0|419 Roselawn Ave
+5595|76x6.6|1|1|420 Roselawn Ave
+4704|141x7.8|1|1|421 Roselawn Ave
+5486|82x10.1|1|1|422 Roselawn Ave
+5063|106x6.8|1|1|423 Roselawn Ave
+5432|85x6.4|1|0|425 Roselawn Ave
+6719|82x6.0|1|1|426 Roselawn Ave
+5522|81x6.7|1|0|427 Roselawn Ave
+5614|74x6.9|1|1|428 Roselawn Ave
+5314|92x7.9|1|1|429 Roselawn Ave
+4870|121x5.2|1|1|430 Roselawn Ave
+5546|80x5.8|1|1|432 Roselawn Ave
+6725|114x9.2|1|1|433 Roselawn Ave
+5392|88x6.0|1|1|434 Roselawn Ave
+6720|98x7.3|1|1|437 Roselawn Ave
+5033|108x6.7|1|1|439 Roselawn Ave
+5298|93x7.6|1|1|440 Roselawn Ave
+5623|73x7.5|1|1|443 Roselawn Ave
+5028|109x5.6|1|1|444 Roselawn Ave
+4921|116x6.6|1|1|446 Roselawn Ave
+5535|80x8.5|1|1|447 Roselawn Ave
+4954|114x7.0|1|1|450 Roselawn Ave
+5598|76x5.3|1|0|453 Roselawn Ave
+5278|94x6.2|1|1|454 Roselawn Ave
+4750|134x5.9|1|0|455 Roselawn Ave
+5609|75x7.1|1|1|456 Roselawn Ave
+5422|86x5.8|1|1|460 Roselawn Ave
+5560|79x5.6|1|1|462 Roselawn Ave
+5636|70x5.9|1|0|467 Roselawn Ave; 465 Roselawn Ave
+5479|83x6.5|1|1|469 Roselawn Ave
+4944|115x5.2|1|1|470 Roselawn Ave
+5574|78x6.0|1|1|471 Roselawn Ave
+5329|91x5.5|1|0|472 Roselawn Ave
+5600|76x6.4|1|0|473 Roselawn Ave
+6818|157x6.6|1|1|474 Roselawn Ave
+4968|112x6.5|1|1|476 Roselawn Ave
+4972|112x6.8|1|0|478 Roselawn Ave
+4845|122x6.9|1|0|480 Roselawn Ave
+6817|115x6.0|1|1|482 Roselawn Ave
+6815|102x5.5|1|1|484 Roselawn Ave
+5457|84x6.1|1|1|486 Roselawn Ave
+5518|81x6.1|1|1|488 Roselawn Ave
+5350|90x5.9|1|1|490 Roselawn Ave
+4984|111x5.7|1|1|492 Roselawn Ave
+5302|92x6.6|1|0|494 Roselawn Ave
+5316|91x6.5|1|0|496 Roselawn Ave
+5148|101x5.5|1|0|498 Roselawn Ave
+5260|95x6.4|1|0|500 Roselawn Ave
+5295|93x7.1|1|1|501 Roselawn Ave
+5323|91x5.9|1|0|502 Roselawn Ave
+6334|135x6.4|1|1|504 Roselawn Ave
+5267|94x7.2|1|1|505 Roselawn Ave
+5483|83x5.8|1|1|506 Roselawn Ave
+5529|81x6.7|1|1|507 Roselawn Ave
+5301|92x6.6|1|1|509 Roselawn Ave
+5597|76x9.0|1|1|511 Roselawn Ave
+5096|104x7.3|1|0|513 Roselawn Ave
+5449|85x7.6|1|1|515 Roselawn Ave
+5586|77x7.2|1|1|517 Roselawn Ave
+5523|81x6.5|1|1|522 Roselawn Ave
+5607|75x7.1|1|1|524 Roselawn Ave
+5360|89x6.5|1|1|526 Roselawn Ave
+5521|81x6.2|1|1|528 Roselawn Ave
+5554|79x7.8|1|0|530 Roselawn Ave
+6329|84x5.9|1|0|532 Roselawn Ave
+5437|85x7.8|1|1|534 Roselawn Ave
+5602|76x7.4|1|1|536 Roselawn Ave
+5429|86x6.2|1|1|538 Roselawn Ave
+4958|113x5.0|1|0|547 Roselawn Ave
+5548|79x7.3|1|0|551 Roselawn Ave
+5374|89x7.5|1|1|552 Roselawn Ave
+5629|72x6.4|1|1|553 Roselawn Ave
+6317|103x7.7|1|2|555 Roselawn Ave
+4916|117x6.7|1|1|557 Roselawn Ave
+6118|102x6.9|1|0|560 Roselawn Ave
+6022|117x6.3|1|1|562 Roselawn Ave
+6056|112x8.2|1|1|564 Roselawn Ave
+4702|141x8.6|1|1|567 Roselawn Ave; 128 Castlewood Rd
+4812|126x5.4|1|2|569 Roselawn Ave
+4817|125x5.8|1|2|571 Roselawn Ave
+4998|111x5.7|1|1|573 Roselawn Ave
+4037|139x7.2|2|0|4 Rosewell Ave; 2 Rosewell Ave
+3990|151x7.0|2|0|6 Rosewell Ave; 8 Rosewell Ave
+6711|134x5.9|4|0|11 Rosewell Ave
+4028|141x7.6|2|0|12 Rosewell Ave; 10 Rosewell Ave
+4466|68x10.4|1|0|14 Rosewell Ave
+3843|213x5.1|2|0|15 Rosewell Ave; 17 Rosewell Ave
+4461|70x7.5|1|0|16 Rosewell Ave
+4322|95x10.8|1|0|29 Rosewell Ave; 25 Rosewell Ave
+6503|132x7.8|1|0|34 Rosewell Ave
+6498|137x8.3|1|0|40 Rosewell Ave
+4395|85x6.6|1|0|51 Rosewell Ave
+4212|110x6.5|1|0|53 Rosewell Ave
+4443|76x9.1|1|1|92 Rosewell Ave
+4435|79x6.7|1|1|94 Rosewell Ave
+6525|80x6.2|1|0|96 Rosewell Ave
+6526|74x7.2|1|0|98 Rosewell Ave
+6541|77x7.5|1|0|100 Rosewell Ave
+6543|86x6.3|1|0|102 Rosewell Ave
+4216|109x7.5|1|1|111 Rosewell Ave; 131 Rosewell Ave
+4161|116x8.1|1|0|130 Rosewell Ave
+4379|87x6.9|1|0|132 Rosewell Ave
+4017|144x7.6|1|0|136 Rosewell Ave
+4375|88x6.0|1|0|141 Rosewell Ave
+7072|114x6.5|1|0|145 Rosewell Ave
+4230|107x7.7|1|0|148 Rosewell Ave
+4366|89x7.4|1|1|149 Rosewell Ave
+7094|95x6.9|1|1|151 Rosewell Ave
+7118|82x7.7|1|1|153 Rosewell Ave
+4352|91x6.8|1|1|155 Rosewell Ave
+7076|90x7.0|1|1|157 Rosewell Ave
+7096|130x7.5|1|1|159 Rosewell Ave
+3863|192x6.0|2|0|168 Rosewell Ave; 170 Rosewell Ave
+7075|177x5.9|1|0|176 Rosewell Ave
+7097|110x7.2|1|1|177 Rosewell Ave
+7077|111x6.3|1|1|179 Rosewell Ave
+4299|99x7.0|1|1|181 Rosewell Ave
+4279|100x6.0|1|1|183 Rosewell Ave
+4226|107x6.2|1|0|185 Rosewell Ave
+3707|95x5.2|1|0|296 Rosewell Ave
+7064|170x6.4|1|0|297 Rosewell Ave
+3711|93x7.1|1|0|298 Rosewell Ave
+3001|164x7.0|1|0|299 Rosewell Ave
+3038|156x5.9|1|0|309 Rosewell Ave
+3572|161x7.0|1|0|310 Rosewell Ave
+3702|99x6.6|1|0|312 Rosewell Ave
+3148|131x5.3|1|0|313 Rosewell Ave
+3714|92x9.2|1|0|314 Rosewell Ave
+3284|112x6.3|1|0|315 Rosewell Ave
+2613|278x3.0|1|0|500 Russell Hill Rd
+884|193x6.2|1|0|503 Russell Hill Rd
+2698|112x3.5|2|0|521 Russell Hill Rd
+1166|104x7.6|1|0|523 Russell Hill Rd
+1165|104x7.5|1|0|525 Russell Hill Rd
+1146|107x7.1|1|0|527 Russell Hill Rd
+1848|156x7.3|2|0|528 Russell Hill Rd
+1852|156x6.1|1|0|529 Russell Hill Rd
+1850|167x6.1|2|0|530 Russell Hill Rd
+1220|91x6.5|1|0|532 Russell Hill Rd
+1144|108x7.6|1|0|534 Russell Hill Rd
+1103|118x5.5|1|0|536 Russell Hill Rd
+8782|118x7.4|1|0|16 Servington Cres
+8733|137x6.1|1|0|20 Servington Cres; 18 Servington Cres
+13687|46x4.0|1|0|~20 Servington Cres
+10078|104x9.6|1|0|32 Servington Cres
+10080|106x7.0|1|0|34 Servington Cres
+10072|107x7.1|1|0|36 Servington Cres
+10086|153x7.2|1|1|38 Servington Cres
+10071|144x6.9|1|1|40 Servington Cres
+10070|108x7.0|1|0|42 Servington Cres
+8795|115x5.8|1|1|44 Servington Cres
+10062|107x5.8|1|0|54 Servington Cres
+8853|97x6.1|1|0|56 Servington Cres
+10068|130x6.2|1|0|58 Servington Cres
+12557|130x7.4|2|0|25 Sheldrake Blvd
+12673|85x7.4|1|0|27 Sheldrake Blvd
+12609|111x8.0|1|0|29 Sheldrake Blvd
+12539|138x8.2|1|0|31 Sheldrake Blvd
+13155|110x6.2|1|0|33 Sheldrake Blvd
+12620|108x8.1|1|0|37 Sheldrake Blvd
+12632|104x4.4|1|0|40 Sheldrake Blvd
+12644|99x5.2|1|0|50 Sheldrake Blvd
+12604|113x7.1|1|0|60 Sheldrake Blvd
+12605|112x5.0|1|0|70 Sheldrake Blvd
+13167|140x7.9|1|1|79 Sheldrake Blvd
+12535|140x6.8|1|0|87 Sheldrake Blvd
+12576|124x6.0|1|0|100 Sheldrake Blvd
+12614|110x7.1|1|1|102 Sheldrake Blvd
+13165|122x6.6|1|0|103 Sheldrake Blvd
+13166|103x6.3|1|1|107 Sheldrake Blvd
+12594|117x7.6|1|1|108 Sheldrake Blvd
+13161|117x5.9|1|1|115 Sheldrake Blvd
+12551|131x6.6|1|1|119 Sheldrake Blvd
+13058|184x5.6|1|1|123 Sheldrake Blvd
+12501|168x7.0|1|0|128 Sheldrake Blvd
+13044|135x6.8|1|0|129 Sheldrake Blvd
+12566|127x7.2|1|0|131 Sheldrake Blvd
+13018|203x6.5|1|0|136 Sheldrake Blvd
+13050|118x7.3|1|0|137 Sheldrake Blvd
+13159|130x6.2|1|0|139 Sheldrake Blvd
+13042|132x7.2|1|0|145 Sheldrake Blvd
+12465|206x6.2|1|1|148 Sheldrake Blvd
+12567|127x7.0|1|0|151 Sheldrake Blvd
+12998|79x6.6|2|1|152 Sheldrake Blvd
+12515|155x7.2|1|1|159 Sheldrake Blvd
+13035|138x8.9|1|2|164 Sheldrake Blvd
+13017|136x8.8|1|2|166 Sheldrake Blvd
+13013|153x7.0|1|1|170 Sheldrake Blvd
+13020|195x6.8|1|1|174 Sheldrake Blvd
+13676|153x3.0|4|0|~174 Sheldrake Blvd
+12635|102x11.3|1|0|177 Sheldrake Blvd
+12599|115x8.3|1|1|178 Sheldrake Blvd
+12654|95x5.1|1|0|182 Sheldrake Blvd
+12572|126x6.9|1|0|186 Sheldrake Blvd
+13051|147x7.1|1|0|187 Sheldrake Blvd
+12520|151x7.4|1|0|189 Sheldrake Blvd
+13012|111x6.7|1|0|192 Sheldrake Blvd
+12671|87x6.0|1|0|194 Sheldrake Blvd
+12680|81x6.8|1|0|196 Sheldrake Blvd
+12655|95x6.3|2|0|203 Sheldrake Blvd
+13027|131x6.4|1|0|204 Sheldrake Blvd
+12660|93x8.4|1|0|207 Sheldrake Blvd
+13011|126x9.9|1|0|210 Sheldrake Blvd
+12529|144x7.5|2|1|211 Sheldrake Blvd; 209 Sheldrake Blvd
+13026|101x10.1|2|0|214 Sheldrake Blvd
+13004|98x11.7|1|0|216 Sheldrake Blvd
+12478|188x5.0|1|1|217 Sheldrake Blvd
+12494|173x7.5|1|0|227 Sheldrake Blvd
+12552|131x7.7|2|0|229 Sheldrake Blvd; 231 Sheldrake Blvd
+12153|106x7.2|1|1|236 Sheldrake Blvd
+12545|136x5.9|1|0|237 Sheldrake Blvd
+11981|131x8.2|1|1|238 Sheldrake Blvd
+12097|111x7.1|1|0|240 Sheldrake Blvd
+12116|110x10.2|1|0|242 Sheldrake Blvd
+11921|145x6.6|2|0|243 Sheldrake Blvd; 245 Sheldrake Blvd
+12976|127x8.9|1|1|249 Sheldrake Blvd
+12970|125x8.5|1|1|251 Sheldrake Blvd
+12083|113x9.4|1|0|252 Sheldrake Blvd
+12975|169x6.8|1|1|258 Sheldrake Blvd
+12264|92x6.1|1|0|259 Sheldrake Blvd
+12962|131x7.4|1|1|262 Sheldrake Blvd
+11849|176x5.7|2|0|265 Sheldrake Blvd; 263 Sheldrake Blvd
+12973|102x9.8|1|0|266 Sheldrake Blvd
+11860|169x5.7|2|0|269 Sheldrake Blvd; 271 Sheldrake Blvd
+12968|75x7.8|1|0|272 Sheldrake Blvd
+11837|182x6.3|2|0|274 Sheldrake Blvd; 276 Sheldrake Blvd
+12150|107x9.0|1|0|275 Sheldrake Blvd
+12367|74x7.1|1|0|278 Sheldrake Blvd
+12140|107x7.0|1|1|282 Sheldrake Blvd
+12081|114x6.9|1|1|283 Sheldrake Blvd
+12961|144x5.6|1|1|286 Sheldrake Blvd
+12180|102x6.9|1|1|287 Sheldrake Blvd
+11800|215x6.1|2|0|290 Sheldrake Blvd; 292 Sheldrake Blvd
+11848|177x6.9|2|0|294 Sheldrake Blvd; 296 Sheldrake Blvd
+12134|108x6.9|1|0|298 Sheldrake Blvd
+12051|118x8.3|1|1|303 Sheldrake Blvd
+12243|96x6.4|1|0|305 Sheldrake Blvd
+12101|111x7.4|1|0|307 Sheldrake Blvd
+11809|204x7.0|1|1|317 Sheldrake Blvd
+12969|162x6.0|1|1|319 Sheldrake Blvd
+12013|125x4.6|1|0|323 Sheldrake Blvd
+12971|106x5.5|1|1|325 Sheldrake Blvd
+12978|87x6.2|1|1|331 Sheldrake Blvd
+12119|110x5.9|1|1|332 Sheldrake Blvd
+12963|78x6.7|1|1|333 Sheldrake Blvd
+12080|114x5.7|1|2|334 Sheldrake Blvd
+12309|85x6.2|1|1|336 Sheldrake Blvd
+12966|69x7.5|1|1|337 Sheldrake Blvd
+12397|60x6.4|1|0|338 Sheldrake Blvd
+12002|126x6.6|1|0|339 Sheldrake Blvd
+12562|129x6.6|2|0|12 Sherwood Ave; 12 1/2 Sherwood Ave
+12549|133x6.0|2|1|14 Sherwood Ave; 16 Sherwood Ave
+12690|67x5.4|1|0|20 Sherwood Ave
+12474|191x6.1|2|0|26 Sherwood Ave; 28 Sherwood Ave
+12652|97x5.8|2|0|34B Sherwood Ave; 34A Sherwood Ave
+12554|131x6.4|1|0|35 Sherwood Ave
+12684|75x6.8|1|0|36 Sherwood Ave
+12634|103x7.2|1|0|37 Sherwood Ave
+12651|97x6.6|1|0|38 Sherwood Ave
+12541|137x7.5|1|0|39 Sherwood Ave
+12480|184x7.4|2|0|40 Sherwood Ave; 40A Sherwood Ave
+12693|65x8.2|1|0|42 Sherwood Ave
+12521|151x7.0|1|0|43 Sherwood Ave
+12579|122x6.5|1|0|44 Sherwood Ave
+13075|203x6.4|2|0|46 Sherwood Ave; 48 Sherwood Ave
+12489|177x6.0|2|0|47 Sherwood Ave; 49 Sherwood Ave
+12503|165x5.5|2|0|50 Sherwood Ave; 52 Sherwood Ave
+12504|164x6.3|1|0|53 Sherwood Ave
+12659|94x12.0|1|0|54 Sherwood Ave
+12495|173x6.7|2|0|60 Sherwood Ave
+12677|83x6.2|1|1|62 Sherwood Ave
+12470|198x6.2|2|2|64 Sherwood Ave
+13052|88x6.3|1|0|65 Sherwood Ave
+12530|142x5.1|1|1|66 Sherwood Ave
+13056|132x6.6|1|1|67 Sherwood Ave
+13047|154x6.2|1|1|69 Sherwood Ave
+12467|199x6.8|2|1|71 Sherwood Ave; 73 Sherwood Ave
+12490|176x6.1|2|0|72 Sherwood Ave; 74 Sherwood Ave
+12484|182x6.6|2|1|75 Sherwood Ave; 77 Sherwood Ave
+12631|105x9.6|1|0|79 Sherwood Ave
+12517|155x7.0|1|0|81 Sherwood Ave
+12595|117x5.5|1|0|83 Sherwood Ave
+12492|174x6.5|2|1|84 Sherwood Ave; 86 Sherwood Ave
+13043|131x5.9|1|1|85 Sherwood Ave
+13040|139x8.4|1|2|87 Sherwood Ave
+12585|120x6.1|1|0|88 Sherwood Ave
+13041|108x6.7|1|1|91 Sherwood Ave
+12663|92x5.9|1|0|93 Sherwood Ave
+12498|169x3.6|2|0|94A Sherwood Ave; 94B Sherwood Ave
+12665|90x5.9|1|1|95 Sherwood Ave
+12662|93x7.2|1|0|96 Sherwood Ave
+13046|184x5.5|2|1|97A Sherwood Ave; 97B Sherwood Ave
+12619|108x7.7|1|1|102 Sherwood Ave
+12628|105x5.9|1|0|103 Sherwood Ave
+12679|82x8.5|1|1|104 Sherwood Ave
+12617|109x7.0|1|1|105 Sherwood Ave
+12563|128x6.8|1|1|107 Sherwood Ave
+12676|83x6.0|1|0|110 Sherwood Ave
+13038|181x7.5|2|0|111 Sherwood Ave; 109 Sherwood Ave
+12558|130x9.0|1|0|112 Sherwood Ave
+12500|168x7.3|2|0|113 Sherwood Ave; 115 Sherwood Ave
+12638|101x6.7|1|0|114 Sherwood Ave
+12580|121x6.9|1|0|116 Sherwood Ave
+12661|93x7.0|1|0|117 Sherwood Ave
+12626|105x7.7|1|0|118 Sherwood Ave
+13060|109x6.9|1|0|119 Sherwood Ave
+12548|134x6.3|1|0|121 Sherwood Ave; 121A Sherwood Ave
+13049|118x7.6|1|0|123 Sherwood Ave
+13037|78x5.9|1|1|125 Sherwood Ave
+12658|94x7.3|2|1|126 Sherwood Ave
+13059|87x6.5|1|1|127 Sherwood Ave
+13053|112x7.2|1|0|128 Sherwood Ave
+13039|178x6.3|2|0|129 Sherwood Ave; 131 Sherwood Ave
+12691|66x7.7|1|0|130 Sherwood Ave
+12689|69x7.1|1|0|133 Sherwood Ave
+12274|89x8.5|1|0|144 Sherwood Ave
+11953|137x6.5|2|0|150 Sherwood Ave; 148 Sherwood Ave
+12282|88x8.9|1|0|151 Sherwood Ave
+11845|179x6.2|2|0|152 Sherwood Ave; 154 Sherwood Ave
+12958|129x7.7|1|0|153 Sherwood Ave
+12361|75x6.9|1|0|155 Sherwood Ave
+12132|108x5.6|1|0|156 Sherwood Ave
+12412|48x2.9|1|0|~156 Sherwood Ave
+12106|111x7.6|1|0|157 Sherwood Ave
+12957|134x6.6|1|0|159 Sherwood Ave
+12234|97x8.3|1|0|160 Sherwood Ave
+11975|132x8.2|1|0|161 Sherwood Ave
+12285|88x5.5|1|0|163 Sherwood Ave
+11833|183x7.2|1|0|165 Sherwood Ave
+12959|144x7.3|1|0|169 Sherwood Ave
+12045|120x8.3|1|0|171 Sherwood Ave
+12228|97x6.0|1|0|174 Sherwood Ave
+12318|84x6.4|1|0|176 Sherwood Ave
+12350|78x6.6|1|1|177 Sherwood Ave
+12237|96x7.7|1|0|178 Sherwood Ave
+12351|78x6.4|1|1|179 Sherwood Ave
+11948|138x9.0|2|0|180 Sherwood Ave; 182 Sherwood Ave
+12042|121x8.2|1|0|181 Sherwood Ave
+12095|112x7.3|1|0|184 Sherwood Ave
+13663|95x7.7|1|1|~13 Sherwood Lane
+13664|64x7.7|1|1|13 Sherwood Lane
+5180|99x5.2|1|0|7 Shields Ave
+5119|103x4.3|1|0|9 Shields Ave
+5098|104x6.1|1|0|11 Shields Ave
+5073|106x6.0|1|0|12 Shields Ave
+5458|84x7.3|1|1|15 Shields Ave
+5346|90x6.5|1|0|16 Shields Ave
+5194|98x6.6|1|1|17 Shields Ave
+5493|82x6.5|1|0|18 Shields Ave
+5624|73x7.3|1|1|19 Shields Ave
+5628|72x7.4|1|1|20 Shields Ave
+5506|81x6.3|1|1|21 Shields Ave
+6788|95x6.8|1|1|22 Shields Ave
+5575|78x5.0|1|0|23 Shields Ave
+5632|71x7.0|1|0|24 Shields Ave
+5210|97x6.2|1|0|25 Shields Ave
+6789|147x6.9|1|0|26 Shields Ave
+6790|145x5.7|1|0|27 Shields Ave
+5530|81x5.0|1|0|28 Shields Ave
+4784|130x5.3|1|0|29 Shields Ave
+5559|79x5.7|1|0|30 Shields Ave
+4971|112x6.1|1|0|45 Shields Ave
+5487|82x7.0|1|0|46 Shields Ave
+5490|82x8.0|1|1|47 Shields Ave
+5552|79x6.7|1|1|48 Shields Ave
+5035|108x6.6|1|1|49 Shields Ave
+5517|81x7.4|1|1|50 Shields Ave
+5259|95x6.1|1|1|51 Shields Ave
+5357|89x8.3|1|0|52 Shields Ave
+5469|84x6.3|1|1|53 Shields Ave
+5534|80x6.5|1|0|54 Shields Ave
+5495|82x7.1|1|1|55 Shields Ave
+5516|81x7.6|1|1|56 Shields Ave
+5605|75x6.0|1|1|57 Shields Ave
+5263|94x5.7|1|1|58 Shields Ave
+5416|86x7.3|1|0|59 Shields Ave
+6811|89x7.2|1|1|60 Shields Ave
+4919|117x9.2|1|0|61 Shields Ave
+6802|90x5.6|1|1|62 Shields Ave
+4863|121x8.3|1|1|63 Shields Ave
+6800|75x7.6|1|1|64 Shields Ave
+6807|93x6.8|1|1|65 Shields Ave
+6799|91x6.5|1|1|66 Shields Ave
+4906|117x8.9|1|0|67 Shields Ave
+6809|76x7.6|1|1|68 Shields Ave
+5004|110x6.5|1|0|69 Shields Ave
+6808|119x6.5|1|1|70 Shields Ave
+5445|85x7.2|1|1|71 Shields Ave
+5631|71x8.1|1|1|72 Shields Ave
+5509|81x6.2|1|1|73 Shields Ave
+6801|70x7.6|1|1|74 Shields Ave
+5514|81x6.5|1|1|75 Shields Ave
+6810|82x6.9|1|1|76 Shields Ave
+5043|108x5.1|1|1|77 Shields Ave
+6805|90x6.7|1|1|78 Shields Ave
+5409|87x6.9|1|1|79 Shields Ave
+6804|100x6.3|1|1|80 Shields Ave
+6803|74x5.8|1|1|82 Shields Ave
+4550|214x7.2|2|1|83A Shields Ave; 83 Shields Ave; 81 Shields Ave
+5138|101x6.4|1|2|89 Shields Ave
+5571|78x4.7|1|1|91 Shields Ave
+9809|96x6.5|1|0|47 Soudan Ave
+8932|84x7.0|1|1|51 Soudan Ave
+9818|105x6.9|1|1|53 Soudan Ave
+8765|126x7.3|1|0|57 Soudan Ave
+9806|146x6.1|2|0|63 Soudan Ave; 61 Soudan Ave
+8970|78x7.0|1|0|65 Soudan Ave
+9805|174x6.2|2|0|71 Soudan Ave; 69 Soudan Ave
+8873|93x6.7|1|1|77 Soudan Ave
+8804|112x8.2|1|1|81 Soudan Ave
+8884|91x6.2|1|1|85 Soudan Ave
+8984|72x6.3|1|1|87 Soudan Ave
+9807|86x6.4|1|1|89 Soudan Ave
+8999|57x6.5|1|1|91 Soudan Ave
+9813|97x7.0|1|1|93 Soudan Ave
+9817|86x6.4|1|1|95 Soudan Ave
+9802|74x6.1|1|1|97 Soudan Ave
+8988|69x6.8|1|0|99 Soudan Ave
+8718|143x6.4|2|0|101 Soudan Ave; 103 Soudan Ave
+8696|163x6.5|2|0|105 Soudan Ave; 107 Soudan Ave
+8847|99x5.8|1|0|109 Soudan Ave
+9816|169x6.5|2|0|113 Soudan Ave; 113 1/2 Soudan Ave
+8975|76x7.1|1|1|115 Soudan Ave
+8937|84x8.1|1|1|117 Soudan Ave
+9794|119x8.3|1|1|119 Soudan Ave

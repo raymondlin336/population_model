@@ -1,0 +1,133 @@
+{
+ "name": "Spadina and Bloor",
+ "centre": [
+  -79.4037,
+  43.6672
+ ],
+ "radius": 1500,
+ "box": [
+  -79.4267,
+  43.6494,
+  -79.3807,
+  43.685
+ ],
+ "wide": [
+  -79.4455,
+  43.6345,
+  -79.362,
+  43.7
+ ],
+ "bounds": [
+  -79.4365,
+  43.6395,
+  -79.371,
+  43.695
+ ],
+ "clue_box": "43.6520,-79.4237,43.6824,-79.3837",
+ "census_box": "-79.4237,43.6527,-79.3837,43.6817",
+ "postal": {
+  "a": [
+   "M5R",
+   "M5S"
+  ],
+  "b": [
+   "M6G",
+   "M5T"
+  ],
+  "c": [
+   "M4Y",
+   "M5G",
+   "M6J",
+   "M6H"
+  ],
+  "d": [
+   "M4W",
+   "M5P",
+   "M4V",
+   "M6C"
+  ]
+ },
+ "tiles": [
+  "50H_NORTH",
+  "51H_NORTH",
+  "50J",
+  "51J",
+  "50H_SOUTH_3",
+  "50H_SOUTH_2",
+  "50H_SOUTH_1",
+  "49H",
+  "49J"
+ ],
+ "jobs": {
+  "total": 22890,
+  "office": 2360,
+  "shops": 2520,
+  "institution": 17960
+ },
+ "demo": {
+  "stations": [
+   [
+    "Spadina station",
+    -84,
+    147,
+    50
+   ],
+   [
+    "St George station",
+    389,
+    145,
+    50
+   ],
+   [
+    "Bathurst station",
+    -605,
+    -152,
+    50
+   ],
+   [
+    "Dupont station",
+    -281,
+    828,
+    50
+   ],
+   [
+    "Museum station",
+    835,
+    -23,
+    50
+   ],
+   [
+    "Christie station",
+    -1178,
+    -366,
+    50
+   ],
+   [
+    "Bay station",
+    1076,
+    352,
+    50
+   ],
+   [
+    "Queen’s Park station",
+    1105,
+    -814,
+    50
+   ]
+  ],
+  "streets": [
+   "Bloor Street West",
+   "Spadina Avenue",
+   "Bathurst Street",
+   "College Street",
+   "Dupont Street",
+   "Harbord Street",
+   "Avenue Road",
+   "Yonge Street"
+  ],
+  "jobs": "Jobs, University of Toronto area",
+  "background": "This is the second neighbourhood tried. Nothing was tuned for it, and it did worse than Yonge and Eglinton, where main use was right 97% of the time and the typical miss on homes was 17%.",
+  "unfinished": "and at least one looks wrong: 153 St George Street is on the rental registry, which lists buildings in use.",
+  "weak": "Apartments are the weak spot here. Small ones are often taken for houses or mixed buildings, and get too few homes. Many old houses are joined in rows, and each joined row counts as one building."
+ }
+}

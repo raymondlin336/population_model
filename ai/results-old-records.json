@@ -1,0 +1,312 @@
+{
+ "n": 8466,
+ "missing": 0,
+ "totals": {
+  "homes": 53646,
+  "people": 85752,
+  "jobs": 29256
+ },
+ "use": {
+  "n": 3542,
+  "right": 0.9692,
+  "balanced": 0.8323,
+  "each": {
+   "house": [
+    3060,
+    3067
+   ],
+   "apartment": [
+    199,
+    241
+   ],
+   "business or mixed": [
+    141,
+    191
+   ],
+   "institution": [
+    33,
+    43
+   ]
+  }
+ },
+ "use, not house-sized": {
+  "n": 996,
+  "right": 0.9066,
+  "balanced": 0.8588,
+  "each": {
+   "house": [
+    532,
+    536
+   ],
+   "apartment": [
+    199,
+    239
+   ],
+   "business or mixed": [
+    139,
+    182
+   ],
+   "institution": [
+    33,
+    39
+   ]
+  }
+ },
+ "confused": [
+  [
+   "business or mixed called apartment",
+   38
+  ],
+  [
+   "apartment called business or mixed",
+   21
+  ],
+  [
+   "apartment called house",
+   19
+  ],
+  [
+   "business or mixed called house",
+   11
+  ],
+  [
+   "institution called business or mixed",
+   5
+  ],
+  [
+   "house called institution",
+   3
+  ],
+  [
+   "institution called house",
+   3
+  ],
+  [
+   "apartment called institution",
+   2
+  ],
+  [
+   "institution called apartment",
+   2
+  ]
+ ],
+ "confidence": {
+  "high": [
+   2628,
+   2634
+  ],
+  "medium": [
+   707,
+   775
+  ],
+  "low": [
+   98,
+   133
+  ]
+ },
+ "confidence, not house-sized": {
+  "high": [
+   388,
+   391
+  ],
+  "medium": [
+   449,
+   510
+  ],
+  "low": [
+   66,
+   95
+  ]
+ },
+ "counted homes": {
+  "AI": {
+   "n": 187,
+   "median miss": 0.1702,
+   "within 25%": 117,
+   "too low": 141,
+   "est total": 22898,
+   "real total": 25121
+  },
+  "floor area / 90": {
+   "n": 187,
+   "median miss": 0.3077,
+   "within 25%": 79,
+   "too low": 164,
+   "est total": 20268,
+   "real total": 25121
+  }
+ },
+ "range holds": [
+  124,
+  187
+ ],
+ "areas": {
+  "n": 66,
+  "homes": {
+   "AI": {
+    "miss share": 0.3097,
+    "est total": 49606,
+    "real total": 40451.0,
+    "total off": 0.2263
+   },
+   "floor area / 90": {
+    "miss share": 0.5701,
+    "est total": 54880,
+    "real total": 40451.0,
+    "total off": 0.3567
+   }
+  },
+  "people": {
+   "AI": {
+    "miss share": 0.2088,
+    "est total": 76927,
+    "real total": 67752.0,
+    "total off": 0.1354
+   }
+  }
+ },
+ "jobs": {
+  "est": 28840,
+  "city": 31950,
+  "year": 2025,
+  "floor covered": 0.9303,
+  "split": {
+   "shops": 8827.4381,
+   "office": 16231.5346,
+   "institution": 3431.0273,
+   "none": 350.0
+  },
+  "city split": {
+   "office": 20530,
+   "shops": 8220,
+   "institution": 3080
+  }
+ },
+ "unfinished": {
+  "n": 12,
+  "homes": 4383.0,
+  "but on a rental registry": [
+   "73 Broadway Ave; 75 Broadway A",
+   "65 Broadway Ave; 55 Broadway A"
+  ],
+  "list": [
+   [
+    "",
+    16.0
+   ],
+   [
+    "2161 Yonge St; 24 Soudan Ave",
+    270.0
+   ],
+   [
+    "8 Manor Rd W; 2108 Yonge St",
+    82.0
+   ],
+   [
+    "105 Eglinton Ave E; 107 Egli",
+    490.0
+   ],
+   [
+    "728 Avenue Rd; 730 Avenue Rd",
+    17.0
+   ],
+   [
+    "2106 Yonge St; 2100 Yonge St",
+    13.0
+   ],
+   [
+    "30 Merton St; 32 Merton St; ",
+    500.0
+   ],
+   [
+    "2400 Yonge St; 25 Roselawn A",
+    440.0
+   ],
+   [
+    "73 Broadway Ave; 75 Broadway",
+    500.0
+   ],
+   [
+    "65 Broadway Ave; 55 Broadway",
+    1200.0
+   ],
+   [
+    "110 Broadway Ave; 141R Erski",
+    750.0
+   ],
+   [
+    "2430 Yonge St; 2400 Yonge St",
+    105.0
+   ]
+  ]
+ },
+ "homes in use": 38047.6,
+ "area ids": [
+  "35202912",
+  "35202918",
+  "35202928",
+  "35202930",
+  "35202931",
+  "35202932",
+  "35202935",
+  "35202936",
+  "35202937",
+  "35202938",
+  "35202943",
+  "35202944",
+  "35202945",
+  "35202947",
+  "35202384",
+  "35202899",
+  "35202900",
+  "35202902",
+  "35202903",
+  "35202904",
+  "35202905",
+  "35202906",
+  "35202907",
+  "35202910",
+  "35202911",
+  "35204009",
+  "35202328",
+  "35202336",
+  "35202337",
+  "35202338",
+  "35202339",
+  "35203984",
+  "35204465",
+  "35204466",
+  "35204467",
+  "35204468",
+  "35204469",
+  "35204470",
+  "35202649",
+  "35202650",
+  "35202653",
+  "35202654",
+  "35202655",
+  "35202656",
+  "35202657",
+  "35202666",
+  "35202669",
+  "35202670",
+  "35202671",
+  "35202672",
+  "35202673",
+  "35202674",
+  "35202675",
+  "35202676",
+  "35204389",
+  "35204390",
+  "35204380",
+  "35204381",
+  "35204383",
+  "35204384",
+  "35204385",
+  "35204386",
+  "35204387",
+  "35204388",
+  "35205035",
+  "35205036"
+ ]
+}

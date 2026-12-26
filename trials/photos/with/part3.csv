@@ -1,0 +1,42 @@
+id,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,occupied_pct,residents,jobs,confidence,homes_low,homes_high,why,photo
+1829,0,2,60,31,7,0,0,0,430,medium,0,0,Seven or eight storey office block above Davisville station with small shops at street level.,useful
+13139,0,7,85,0,8,0,0,0,400,high,0,0,Mid-century office tower with clinics upstairs and a few street-level shops and restaurant.,some
+10052,24,53,9,11,3,23,91,37,155,medium,12,36,Long two-storey shopping strip with library and old cinema plus flats and offices upstairs.,some
+2277,95,0,0,0,5,105,95,162,2,high,82,130,Postwar rental apartment slab of about twelve storeys on a residential side street.,some
+13147,0,57,39,0,4,0,0,0,27,medium,0,2,Two-storey commercial building with noodle shop and salon below and dental office upstairs.,useful
+9633,30,55,13,0,2,10,90,16,48,medium,5,17,Row of two-storey shops with small flats and a few practices on upper floors.,some
+9604,94,0,0,0,6,220,94,340,7,high,175,270,Large condominium with balconies rising from a podium and no visible street shops.,useful
+9836,38,55,5,0,2,24,91,38,85,medium,13,34,Continuous brick shopping rows on Yonge with many flats above the narrow storefronts.,some
+96,100,0,0,0,0,1,96,3,0,high,1,2,Detached two-storey older house on Avenue Road with no sign of business use.,some
+851,100,0,0,0,0,1,96,3,0,high,1,1,Large detached Forest Hill house with attached garage and one front entrance.,useful
+7218,24,58,16,0,2,14,90,22,85,medium,6,24,Two and three storey Yonge shopping row with upper flats and small offices.,some
+669,97,0,0,0,3,22,95,36,1,medium,14,32,Older brick walk-up apartment building of about four levels on a corner lot.,useful
+2519,0,0,0,88,12,0,0,0,2,high,0,0,Small secondary subway entrance building with access space and mechanical rooms.,some
+9565,42,48,10,0,0,3,89,5,6,medium,1,4,Small two-storey main street building with storefronts and probably a few upstairs flats.,some
+9587,0,14,80,0,6,0,0,0,340,high,0,0,Seven-storey office building with a call centre above a food shop and sushi counter.,useful
+2081,100,0,0,0,0,2,96,5,0,high,2,3,Pair of attached brick houses under one curved roof on two separate lots.,useful
+3010,100,0,0,0,0,1,96,3,0,high,1,1,Detached family house in Lytton Park largely hidden behind trees and hedges.,useless
+7694,100,0,0,0,0,1,96,3,0,high,1,2,Modest detached house on a residential street lined with similar older brick homes.,some
+8616,92,0,0,0,8,115,94,172,6,medium,85,150,Residential tower of about fourteen storeys with balconies and a garage car wash.,useful
+13120,96,0,0,0,4,44,95,68,1,medium,28,60,Compact older apartment building of five or six storeys on a side street.,useless
+9555,0,14,56,22,8,0,0,0,255,medium,0,0,Midrise office building housing a film school and clinics above a street-level pub.,useful
+13145,0,4,88,0,8,0,0,0,930,high,0,0,Two linked brick and glass office blocks with small food outlets at street level.,useful
+9564,35,53,12,0,0,4,90,6,14,medium,2,7,Four narrow two-storey storefront buildings with gift shops and sushi below upstairs flats.,some
+12435,0,16,77,0,7,0,0,0,225,high,0,0,Slim eleven-storey office tower with small firms and beauty studios above street shops.,some
+128,100,0,0,0,0,1,96,3,0,high,1,2,Detached two-storey house on Oriole Parkway hidden behind mature trees in the picture.,useless
+9526,93,2,0,0,5,240,95,370,14,high,190,300,Large rental apartment tower on a podium with management office and small fitness centre.,useful
+9572,0,14,79,1,6,0,0,0,490,high,0,0,Nine-storey office block at the main intersection with bank and convenience store below.,useful
+8612,0,8,82,3,7,0,0,0,220,high,0,0,Eight-storey older office building with bubble tea and Indian restaurants on the ground floor.,useful
+3580,100,0,0,0,0,1,96,3,0,high,1,1,Two-storey family house on a quiet residential street of large detached homes.,some
+67,100,0,0,0,0,2,94,4,0,medium,1,4,Large older house on Avenue Road which may be split into two flats.,some
+9528,0,94,0,0,6,0,0,0,55,high,0,0,Single-storey supermarket with front parking and probably a boxing gym on another level.,useful
+2104,17,65,16,0,2,3,88,5,38,medium,0,7,Two-storey row with Irish pub and florist below services and perhaps few flats.,useful
+1963,0,2,90,0,8,0,0,0,1050,medium,0,0,Large dark glass office tower with a staff cafeteria at a major transit hub.,useful
+4510,98,0,0,0,2,4,94,8,0,medium,3,6,Brick two-storey residential building with three addresses likely split into several flats.,some
+1878,0,14,82,0,4,0,0,0,38,high,0,0,Four-storey glass and brick office building with tutoring at street level and space leasing.,useful
+13132,31,64,3,0,2,5,90,8,18,medium,2,8,Small two-storey neighbourhood shops with cleaner and juice bar beneath several flats.,some
+13138,0,20,74,0,6,0,0,0,78,medium,0,4,Five-storey glass-fronted office building with restaurants below and visible leasing signs above.,useful
+101,100,0,0,0,0,1,96,3,0,high,1,2,Detached two-storey brick house with single front door among similar Avenue Road homes.,useful
+13158,22,53,23,0,2,3,88,5,17,medium,1,6,Two-storey corner shops with convenience store and clinics plus probable flats upstairs.,some
+751,100,0,0,0,0,2,95,4,0,medium,1,4,Long two-storey brick house which could contain a second flat behind or below.,useful
+3127,100,0,0,0,0,1,96,3,0,high,1,1,Tall narrow detached family house with front steps and driveway on Glengrove.,some

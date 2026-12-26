@@ -1,0 +1,41 @@
+id,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,occupied_pct,residents,jobs,confidence,homes_low,homes_high,why,photo
+6690,0,1,2,90,7,0,0,0,22,high,0,0,Public ice arena with low blank walls and parking and only a small staff.,some
+743,100,0,0,0,0,4,94,7,0,medium,2,6,Pair of two storey flat roofed brick buildings that look like small flats.,useful
+34,96,0,0,0,4,7,94,12,0,medium,5,11,Three storey walk-up block with balconies and rooftop terraces and large suites.,useful
+8244,40,57,0,0,3,4,92,7,16,medium,2,7,Two storey corner row with restaurants and pet grooming below and flats above.,some
+712,100,0,0,0,0,4,94,8,0,medium,2,6,Two storey brick duplex style pair on a street of similar small flats.,useful
+1374,100,0,0,0,0,1,95,3,0,medium,1,2,Large detached house on a corner lot hidden behind trees in the photo.,useless
+2246,100,0,0,0,0,2,94,5,0,medium,1,3,Big older house with a second lettered address suggesting it is split in two.,some
+7080,100,0,0,0,0,1,96,3,0,high,1,1,Detached family house on a leafy street with one address and one front door.,useful
+6585,34,48,13,3,2,21,92,33,105,medium,11,34,Long Yonge Street row of shops and clinics with flats on upper floors.,useful
+37,96,0,0,0,4,7,94,12,0,medium,5,11,Three storey block with stacked curved balconies and a top terrace level.,useful
+9559,0,0,4,94,2,0,0,0,12,high,0,1,Stone church with hall space and community uses run by a small staff.,useful
+10470,0,0,34,60,6,0,0,0,65,low,0,4,Modern two storey block with coloured shades looks like a school or service agency.,some
+13743,60,0,0,0,40,130,95,200,8,low,60,180,Mid-rise brick apartment tower joined to a multi-level public parking garage.,useful
+6686,40,13,34,0,13,930,94,1480,3400,medium,600,1200,Large complex with a shopping mall and two office towers and rental apartment towers.,useful
+13115,94,0,0,0,6,130,95,205,4,medium,95,170,Fifteen storey residential slab on a side street lined with apartment buildings.,some
+10408,0,16,76,1,7,0,0,0,380,high,0,4,Eight storey office building with a pharmacy and food shops and clinic at street level.,useful
+9781,32,58,4,0,6,10,92,16,38,medium,5,15,Two storey main street row with an old cinema and small shops below flats.,useful
+13504,0,48,45,0,7,0,0,0,45,low,0,4,Midblock commercial building with a Dollarama at street level and likely offices above.,some
+3571,100,0,0,0,0,1,95,3,0,high,1,2,Detached two storey house behind a tall hedge on a quiet residential street.,some
+1972,38,56,4,0,2,16,92,26,85,medium,8,24,Two storey Yonge Street row with many restaurants below and flats above.,useless
+10462,0,8,80,2,10,0,0,0,22,low,0,4,Small two storey building on a commercial street and most likely used as offices.,useless
+10447,0,5,87,0,8,0,0,0,17,low,0,3,Low two storey block among small office buildings on the side of Merton.,some
+10405,26,62,2,7,3,4,90,6,20,medium,2,7,Short two storey Yonge Street row with fast food below and rooms above.,useful
+10252,34,58,5,0,3,6,92,10,34,medium,3,10,Two storey shop row with a vet and sandwich shop and flats upstairs.,useless
+13124,24,68,4,2,2,4,90,6,34,medium,1,8,Two storey retail row beside the new transit station with restaurants and services.,some
+110,100,0,0,0,0,1,95,3,0,medium,1,2,Two storey older brick house among similar family homes on Avenue Road.,some
+13,96,0,0,0,4,26,94,40,1,medium,17,36,Older dark brick walk-up apartment block about four or five storeys tall.,useful
+9581,0,0,5,92,3,0,0,0,12,high,0,1,Newly built Salvation Army church with a large cross and it appears finished.,useful
+9521,92,0,1,2,5,155,96,180,8,medium,110,195,Named manor of about seven to ten storeys likely offering seniors apartments.,useful
+10411,95,0,0,0,5,340,95,570,9,medium,260,420,Tall slab rental tower of over twenty storeys with balconies along Davisville.,useful
+8242,96,0,0,0,4,20,94,29,1,medium,13,27,Yellow brick three storey walk-up apartment block next to the restaurant row.,useful
+13143,0,50,26,14,10,0,0,0,105,medium,0,2,Five storey black glass building with McDonald's and a college and many beauty studios.,useful
+10186,40,49,8,0,3,18,92,29,75,medium,10,28,Yonge Street row with restaurants and services below and two flat levels at the corner.,useful
+6685,0,6,84,0,10,0,0,0,225,high,0,2,Two joined glass and concrete office blocks with partly empty ground floor space.,useful
+4485,96,0,0,0,4,10,94,16,0,medium,6,15,Pale brick low-rise apartment block with corner balconies beside a busy road.,useful
+4101,100,0,0,0,0,2,95,5,0,medium,1,3,Pair of tall narrow houses with rear parking and two separate addresses.,some
+1295,95,0,0,0,5,17,92,29,2,medium,9,28,Slim nine storey brick apartment building with wide bays and likely large suites.,useful
+9518,0,4,82,0,14,0,0,0,320,medium,0,12,Large mid-rise office building with ribbon windows and parking and a small bakery.,useful
+2990,100,0,0,0,0,1,45,1,0,medium,1,1,Older detached house still standing but a new permit suggests it is being vacated.,useful
+19,96,0,0,0,4,13,94,20,0,medium,8,19,Three storey brown brick walk-up apartments next to a small law office building.,useful

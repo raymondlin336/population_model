@@ -1,0 +1,219 @@
+id,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,residents,jobs,confidence,homes_low,homes_high,why
+13632,0,5,90,0,5,0,0,28,medium,0,1,Small Merton Street building of about three storeys occupied by a real estate brokerage.
+7056,100,0,0,0,0,2,5,0,high,2,3,Two addresses across two lots indicate a pair of ordinary semi-detached houses.
+11764,94,0,0,0,6,125,205,3,medium,80,170,Mid-size slab averaging about fourteen storeys with three entrances on a residential street.
+2665,100,0,0,0,0,2,6,0,high,2,3,Pair of two-storey semi-detached houses spanning two lots on Sherwood.
+1468,100,0,0,0,0,2,5,0,medium,2,4,Semi-detached pair on Eglinton East where a basement flat is possible.
+9797,94,1,0,0,5,310,480,9,medium,230,400,Tall slender tower approaching forty storeys with only a small tuck shop inside.
+3858,100,0,0,0,0,1,3,0,high,1,1,Large two-storey detached house standing alone on one Forest Hill lot.
+5030,95,0,0,0,5,34,58,1,medium,20,46,Two broad three-storey walk-up apartment blocks with two addresses on Oriole Parkway.
+7045,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots suggest a normal semi-detached pair.
+3227,100,0,0,0,0,2,4,0,low,1,3,Freestanding house on Avenue Road that is large enough to be a duplex.
+9808,100,0,0,0,0,2,5,0,high,2,3,Semi-detached pair on Orchard View with one address on each lot.
+11535,30,0,70,0,0,1,1,6,medium,0,2,Small two-storey Eglinton house used by a dentist with possibly a flat above.
+6947,100,0,0,0,0,2,6,0,high,2,3,Semi-detached pair on St Clements with roomy footprints and two storeys.
+5568,100,0,0,0,0,1,3,0,high,1,2,Freestanding two-storey house on its own lot in a residential street.
+6083,100,0,0,0,0,1,3,0,high,1,1,Detached family house on Lytton with about two and a half storeys.
+9868,100,0,0,0,0,3,7,0,low,2,5,Two addresses share one lot on Avenue Road suggesting a duplex-style building.
+9769,90,10,0,0,0,1,2,1,medium,1,1,Small house on Montgomery with an art gallery business probably run from home.
+5091,100,0,0,0,0,1,3,0,high,1,2,Narrow three-storey house on one lot beside a close neighbour.
+13636,0,20,50,0,30,0,0,18,low,0,1,Two low single-storey commercial wings on Merton likely used for offices and workshops.
+6104,100,0,0,0,0,1,3,0,high,1,1,Tall detached family house alone on a Lytton Park lot.
+2015,95,0,0,0,5,50,82,1,medium,28,68,Two large three-storey wings on one lot look like walk-up apartment blocks.
+9959,100,0,0,0,0,1,4,0,high,1,1,Large detached house on Cortleigh with ample space for one family.
+7035,100,0,0,0,0,2,6,0,high,2,3,Two lots and two addresses match a semi-detached pair on St Clements.
+13195,100,0,0,0,0,1,3,0,high,1,2,Ordinary detached house with a little street library box outside.
+2536,100,0,0,0,0,2,5,0,medium,2,4,Two-storey semi-detached pair on Eglinton East with possible basement units.
+3822,100,0,0,0,0,2,6,0,high,2,3,Generous semi-detached pair on Braemar with one house per lot.
+10547,100,0,0,0,0,2,5,0,high,2,3,Low two-storey pair of semi-detached houses on Manor Road East.
+5140,100,0,0,0,0,1,3,0,high,1,2,Single detached house of two storeys on a quiet residential lot.
+4018,100,0,0,0,0,1,3,0,high,1,1,Detached Forest Hill house of roughly three storeys for one household.
+1094,100,0,0,0,0,1,3,0,high,1,1,Compact three-storey detached house on a single lot near Blythwood.
+12990,100,0,0,0,0,1,3,0,medium,1,2,One address on one lot with a large house touching a neighbour.
+9794,94,0,0,0,6,58,122,1,low,22,90,Huge three-storey footprint with lettered address suggests a stacked townhouse complex.
+2591,100,0,0,0,0,1,3,0,high,1,1,Low two-storey detached house with a wide footprint on Stibbard.
+1561,100,0,0,0,0,1,4,0,high,1,1,Tall narrow detached house of three storeys for one family.
+6022,100,0,0,0,0,1,3,0,high,1,1,Detached house on Glengrove with a typical footprint and nearly three storeys.
+5186,100,0,0,0,0,1,3,0,high,1,1,Single house with one address and about three storeys on Colin Avenue.
+9754,93,1,0,0,6,315,475,6,medium,240,390,Tower of about thirty storeys above a small podium indicates a condominium.
+7673,100,0,0,0,0,2,6,0,high,2,3,Two neighbouring Burnaby addresses form a regular semi-detached house pair.
+2611,100,0,0,0,0,2,6,0,high,2,2,Three-storey pair on two Blythwood lots with one household in each.
+5273,100,0,0,0,0,1,3,0,high,1,2,Small tall detached house on one lot with a single address.
+12847,100,0,0,0,0,1,3,0,high,1,2,Tall narrow house on Soudan with room for a single household.
+9988,100,0,0,0,0,1,3,0,high,1,1,Two-storey detached house on its own Strathallan Boulevard lot.
+9817,0,12,70,12,6,0,0,300,medium,0,2,Seven or eight storey office building with street shops and a private college.
+3118,12,3,80,0,5,2,3,65,low,0,24,Four or five storey block near Yonge probably holding offices rather than apartments.
+12709,100,0,0,0,0,7,15,0,high,7,7,Seven Merton addresses on seven lots clearly make a townhouse row.
+4993,48,24,22,0,6,8,14,20,low,0,14,Four-storey Eglinton building with a tutoring shop below and flats or offices above.
+5319,100,0,0,0,0,2,5,0,medium,2,3,Two narrow three-storey houses attached to each other on Avenue Road.
+1332,100,0,0,0,0,2,6,0,high,2,3,Pair of attached two-storey houses sharing one mapped lot on Erskine.
+3972,100,0,0,0,0,2,5,0,low,1,4,Avenue Road house large enough to be split into two flats.
+11937,100,0,0,0,0,1,3,0,high,1,2,Compact three-storey detached house on Belsize for a single family.
+5630,100,0,0,0,0,1,3,0,high,1,1,Large detached Forest Hill house on one lot with one address.
+11816,100,0,0,0,0,2,5,0,high,2,3,Two Millwood addresses in one building suggest a semi-detached pair.
+6615,100,0,0,0,0,1,4,0,high,1,1,Spacious three-storey detached house on Glencairn suited to one family.
+1331,100,0,0,0,0,2,5,0,low,1,2,Large house with addresses on two streets may be a duplex.
+13274,100,0,0,0,0,1,3,0,high,1,2,Tall compact detached house on a quiet crescent with one address.
+9710,46,42,8,0,4,30,50,85,medium,14,46,Three-storey Yonge shopping strip with many addresses and apartments over the stores.
+11858,100,0,0,0,0,2,5,0,high,2,4,Semi-detached pair near Yonge with one Manor Road address each.
+12784,94,0,0,0,6,250,385,5,medium,185,320,Slim residential tower with sections of about twenty-three and nineteen storeys.
+5157,100,0,0,0,0,1,3,0,high,1,2,Ordinary detached house on Eastbourne with two and a half storeys.
+7741,100,0,0,0,0,2,4,0,medium,1,3,Corner house with addresses on both streets probably works as a duplex.
+11880,62,38,0,0,0,2,4,4,medium,1,4,Three-storey Mount Pleasant storefront with a cannabis shop and flats above.
+2544,94,0,0,0,6,155,255,4,medium,105,205,Eleven-storey block on Eglinton East without businesses is most likely apartments.
+10188,100,0,0,0,0,1,4,0,high,1,1,Very large three-storey detached house on a single Glencairn lot.
+11785,100,0,0,0,0,2,5,0,high,2,3,Two-storey semi-detached pair with separate lots on Manor Road.
+1425,100,0,0,0,0,1,3,0,high,1,1,Three-storey house on Erskine with one lot and one address.
+4007,100,0,0,0,0,1,3,0,high,1,1,Two-storey detached house on Dunvegan for one well-off household.
+3263,100,0,0,0,0,2,4,0,medium,1,2,Two addresses in a modest building suggest a semi or duplex.
+2629,100,0,0,0,0,1,3,0,high,1,1,Small footprint but tall detached house on Sheldrake with one address.
+2287,100,0,0,0,0,1,3,0,high,1,1,Very narrow tall house on Sherwood with one modest household.
+905,100,0,0,0,0,1,3,0,high,1,1,Wide low detached house on Blythwood standing on one lot.
+3107,0,17,69,4,10,0,0,900,medium,0,2,Very large six-storey Davisville office complex with a full row of shops.
+9691,0,0,0,97,3,0,0,40,medium,0,1,Large Anglican church and attached hall complex beside St Clements Avenue.
+3190,100,0,0,0,0,2,5,0,high,2,3,Semi-detached pair on Oxton with two lots and two addresses.
+5739,100,0,0,0,0,1,3,0,high,1,1,Broad two-storey detached house on one large Hillholm Road lot.
+10549,100,0,0,0,0,1,3,0,high,1,2,Two-storey detached house on Petman with one address and lot.
+11760,94,0,0,0,6,155,250,4,medium,105,210,Thirteen-storey block near Yonge and Eglinton with a typical apartment slab footprint.
+2739,0,9,84,0,7,0,0,510,high,0,2,Ten or eleven storey office tower with clinics and small ground-floor shops.
+6058,100,0,0,0,0,1,3,0,high,1,1,Two-storey detached house on Glencairn occupied by a single family.
+11885,100,0,0,0,0,1,3,0,medium,1,3,Three-storey house near Yonge that might include a secondary flat.
+2769,100,0,0,0,0,1,3,0,high,1,1,Regular two-storey detached house on Stibbard with one address only.
+12706,95,0,0,0,5,12,19,0,low,3,18,Wide low building on Balliol resembles a small walk-up apartment house.
+3274,100,0,0,0,0,1,3,0,medium,1,3,Detached Avenue Road house that could contain a second apartment.
+1457,100,0,0,0,0,2,6,0,high,2,2,Two Rawlinson addresses on two lots make a semi-detached pair.
+2061,100,0,0,0,0,2,6,0,high,2,2,Semi-detached pair on Blythwood with one family home on each lot.
+5182,100,0,0,0,0,1,3,0,high,1,1,Ordinary two-storey detached house with a single address on Colin.
+3123,75,0,25,0,0,7,11,6,low,0,11,Three-storey Eglinton West building likely a small walk-up with some office use.
+9823,0,0,0,96,4,0,0,50,high,0,0,Large low community centre in Eglinton Park with pool and gym spaces.
+7651,100,0,0,0,0,3,6,0,low,2,4,Two addresses on Avenue Road with room for a duplexed unit.
+3864,100,0,0,0,0,1,3,0,high,1,1,Low wide detached house on Elmsthorpe with one family household.
+11779,100,0,0,0,0,3,6,0,medium,2,4,Three addresses across two lots suggest a semi with an extra unit.
+4947,100,0,0,0,0,4,9,0,medium,2,6,Two large attached buildings on Highbourne are probably paired duplexes.
+13293,100,0,0,0,0,1,3,0,high,1,2,Compact three-storey detached house on a small Cuthbert Crescent lot.
+6918,95,0,0,0,5,20,32,0,medium,10,28,Six hundred square metre low block on Duplex looks like walk-up apartments.
+10333,100,0,0,0,0,1,3,0,high,1,2,Detached house near Yonge with a typical Glencairn family layout.
+7740,100,0,0,0,0,2,6,0,high,2,3,Pair of attached houses on Castlefield with one lot each.
+5565,100,0,0,0,0,1,4,0,high,1,1,Very large detached Forest Hill home of nearly three storeys.
+9670,100,0,0,0,0,1,3,0,high,1,1,Two-storey detached house on St Clements with a single address.
+2434,100,0,0,0,0,1,3,0,high,1,2,Single two-storey house on Walder beside one closely touching neighbour.
+4020,100,0,0,0,0,1,3,0,high,1,1,Two-storey Forest Hill house with one lot and one household.
+5217,15,33,42,8,2,5,8,85,medium,0,14,Yonge Street commercial block with restaurant salon dentist law office and studio space.
+5315,100,0,0,0,0,1,3,0,high,1,1,Detached Hillholm house of about two and a half storeys.
+9756,100,0,0,0,0,3,7,0,high,3,4,Three addresses on three lots form a short row of houses.
+10236,100,0,0,0,0,1,4,0,high,1,1,Large detached Lytton Boulevard house with space for one bigger family.
+3234,55,0,0,45,0,1,2,4,low,0,2,House on Chaplin that also hosts a small private osteopathy college.
+5306,100,0,0,0,0,1,4,0,medium,1,2,Large three-storey Forest Hill house with one address over two lots.
+11862,100,0,0,0,0,1,3,0,high,1,2,Modest two-storey detached house on Belsize with one address.
+5634,100,0,0,0,0,1,4,0,medium,1,2,Large three-storey house on Chaplin that appears newly rebuilt.
+7646,100,0,0,0,0,2,5,0,medium,2,4,Attached pair on Avenue Road with possible extra basement flats.
+7744,100,0,0,0,0,1,4,0,high,1,1,Tall three-storey detached house on Lytton for a single family.
+1379,100,0,0,0,0,1,4,0,high,1,1,Roomy three-storey detached house alone on one Sheldrake lot.
+12788,60,0,20,0,20,4,8,4,low,0,9,Low irregular Redpath building over three lots whose use is unclear.
+12829,100,0,0,0,0,2,5,0,high,2,3,Two-storey semi-detached pair on Forman with a small book-sharing box.
+10255,100,0,0,0,0,1,4,0,high,1,1,Detached three-storey family house on a single Alexandra Boulevard lot.
+11409,100,0,0,0,0,2,5,0,high,2,3,Two neighbouring Millwood addresses on two lots form a semi pair.
+5381,100,0,0,0,0,2,5,0,medium,2,3,Two addresses on one Oriole Crescent lot suggest a duplex or semi.
+2703,0,10,80,0,10,0,0,270,high,0,1,Eight-storey Yonge office building with telecom use and a street restaurant.
+7022,100,0,0,0,0,2,6,0,high,2,3,Two-storey semi-detached pair on St Clements with separate lots.
+13388,100,0,0,0,0,1,3,0,high,1,2,Detached house of about three storeys close to Yonge on Millwood.
+5994,100,0,0,0,0,1,4,0,high,1,1,Large detached house on Alexandra Boulevard with nearly three storeys.
+5173,100,0,0,0,0,1,3,0,high,1,1,Single detached house on Colin with one address and three levels.
+10534,85,3,7,0,5,42,68,8,low,0,62,Six-storey Eglinton East block without listed businesses is probably apartments.
+3296,100,0,0,0,0,1,3,0,medium,1,3,Attached house on Avenue Road that may include a second unit.
+6962,100,0,0,0,0,2,5,0,high,2,4,Three-storey attached pair with two Orchard View addresses and lots.
+1303,91,2,2,0,5,54,88,4,low,20,75,Five-storey block on Eglinton East with no shops mapped looks residential.
+4001,100,0,0,0,0,1,3,0,high,1,1,Detached Dunvegan house of two storeys with one household expected.
+5013,20,40,40,0,0,2,3,28,medium,0,5,Two-storey Eglinton storefront row with a fertility clinic and perhaps upstairs flats.
+3846,100,0,0,0,0,1,3,0,high,1,1,Wide two-storey detached Forest Hill house on its own lot.
+3780,97,0,0,0,3,7,13,0,low,1,18,Footprint is oversized for a house so a small walk-up seems plausible.
+10801,100,0,0,0,0,1,3,0,high,1,2,Tall narrow detached house on Belsize with one mapped address.
+2189,100,0,0,0,0,1,3,0,high,1,2,Tall compact house on Keewatin with one lot and one address.
+9581,100,0,0,0,0,1,4,0,high,1,1,Large detached Hillhurst house with about three storeys for a family.
+13383,100,0,0,0,0,3,6,0,medium,2,3,Three Millwood addresses in one building suggest three small attached homes.
+5361,100,0,0,0,0,2,5,0,medium,2,3,Main and lettered address on Oriole Parkway point to a duplex.
+3247,100,0,0,0,0,2,5,0,medium,2,3,Two addresses on one small crescent lot indicate paired homes.
+7650,100,0,0,0,0,1,3,0,medium,1,3,Two-storey attached house on Avenue Road with possible second flat.
+2676,100,0,0,0,0,2,6,0,high,2,2,Lettered A and B addresses indicate a rebuilt pair of semis.
+3130,100,0,0,0,0,3,6,0,low,2,5,Broad two-address building on one lot could hold several flats.
+3138,100,0,0,0,0,1,3,0,medium,1,3,Broad two-storey house on Oriole Parkway with one single address.
+10882,100,0,0,0,0,1,3,0,high,1,2,Narrow three-storey house on Manor Road with one attached neighbour.
+6198,100,0,0,0,0,1,3,0,high,1,1,Tall detached house on Alexandra Boulevard for one family household.
+2086,100,0,0,0,0,1,3,0,high,1,2,Ordinary two-storey detached house on Keewatin with one address.
+2706,92,1,0,0,7,680,1080,12,medium,480,850,Two Broadway addresses with tall towers over a very wide low podium.
+2014,95,0,0,0,5,22,38,0,low,8,34,Wide three-storey block off Sherwood Lane resembles a walk-up apartment building.
+9845,100,0,0,0,0,2,5,0,high,2,3,Attached pair of two-storey houses on two Roselawn Avenue lots.
+6023,100,0,0,0,0,1,3,0,high,1,2,Two-storey Glencairn house on one lot touching a neighbouring structure.
+2100,100,0,0,0,0,1,3,0,high,1,1,Regular detached two-storey house on Sheldrake with one household.
+3251,100,0,0,0,0,1,3,0,high,1,2,Detached Lascelles house of nearly three storeys on one lot.
+11762,100,0,0,0,0,12,27,0,high,12,12,Twelve addresses on twelve lots plainly describe a Brownlow townhouse row.
+3143,30,70,0,0,0,2,3,16,medium,0,4,Low Eglinton West building with two fast-food outlets and little space above.
+5178,100,0,0,0,0,1,3,0,high,1,1,Two-storey detached house on Colin Avenue with a normal footprint.
+1119,100,0,0,0,0,1,3,0,high,1,2,Narrow three-storey house on Blythwood beside one attached neighbour.
+7237,100,0,0,0,0,1,3,0,high,1,1,Compact tall detached house on St Clements with a single address.
+12698,0,95,0,0,5,0,0,85,medium,0,2,Low podium-like building near Yonge holding a supermarket and a boxing gym.
+12727,97,0,0,0,3,30,66,0,medium,25,48,Long row of Balliol addresses at townhouse height covers a large site.
+1305,93,1,1,0,5,90,145,4,medium,55,120,Slim Eglinton East block of about twelve storeys with no businesses listed.
+6972,100,0,0,0,0,2,5,0,high,2,3,Two Birdsall addresses on two lots form a semi-detached pair.
+5311,100,0,0,0,0,1,4,0,medium,1,2,Mansion-sized detached house on Forest Hill Road with one address.
+3990,100,0,0,0,0,1,3,0,high,1,1,Detached Dunvegan house with roomy floors and one family household.
+6066,100,0,0,0,0,1,3,0,high,1,1,Two-storey family house on Glencairn with one lot and address.
+2783,74,16,3,0,7,160,265,105,medium,105,215,Long six-storey Yonge block with ground shops and likely condominiums upstairs.
+12743,0,10,80,0,10,0,0,620,high,0,1,Nine-storey corner office building with bank pharmacy gym and consulate tenants.
+1008,100,0,0,0,0,1,3,0,high,1,1,Detached three-storey Blythwood house with one address on one lot.
+12794,100,0,0,0,0,1,3,0,high,1,2,Three-storey detached house on Soudan suitable for a single household.
+7763,100,0,0,0,0,1,3,0,high,1,1,Regular detached house on Burnaby with two and a half storeys.
+2662,95,0,0,0,5,24,40,0,medium,10,34,Wide three-storey Sherwood building with a low wing suggests walk-up apartments.
+6982,100,0,0,0,0,2,5,0,high,2,3,Semi-detached pair on Castlefield with an address on each lot.
+7608,100,0,0,0,0,2,5,0,medium,2,4,Low broad pair on Avenue Road that might contain added flats.
+11817,100,0,0,0,0,2,5,0,high,2,4,Attached pair of Hillsdale houses on two lots near Yonge.
+12751,17,3,75,0,5,4,6,110,low,0,38,Unlabelled six-storey building near the Yonge corner is probably offices.
+5591,100,0,0,0,0,1,3,0,high,1,1,Detached Forest Hill house of three storeys for one household.
+8055,100,0,0,0,0,1,3,0,high,1,1,Narrow three-storey house on Burnaby next to an attached neighbour.
+13676,94,0,0,0,6,145,225,4,medium,105,185,Stepped Merton building rising about fifteen storeys looks like a condominium.
+11387,100,0,0,0,0,3,8,0,high,3,3,Three Taunton addresses on three lots form a short townhouse row.
+1365,100,0,0,0,0,3,7,0,high,3,3,Three addresses on three Corinth lots indicate small modern row houses.
+3189,100,0,0,0,0,1,3,0,high,1,2,Two-storey detached house on Highbourne with one normal family.
+10557,100,0,0,0,0,2,5,0,high,2,3,Two Marmot Street addresses on two lots make an attached pair.
+2762,100,0,0,0,0,2,6,0,high,2,3,Low two-storey pair of attached houses on Sherwood near neighbours.
+953,100,0,0,0,0,6,11,0,medium,4,6,Six Strathgowan addresses squeezed into one small three-storey building.
+1100,100,0,0,0,0,1,3,0,high,1,1,Compact three-storey detached house on Blythwood with one address.
+2041,100,0,0,0,0,4,9,0,medium,4,4,Four Sheldrake addresses across a modest footprint suggest small attached homes.
+5004,100,0,0,0,0,1,3,0,high,1,1,Detached Duncannon house with nearly three storeys and one household.
+9909,100,0,0,0,0,9,21,0,high,9,9,Nine addresses on nine lots at Avenue Road form modern townhouses.
+8764,0,0,0,100,0,0,0,2,low,0,1,Tiny building labelled as an Anglican church is probably a church annex.
+5165,100,0,0,0,0,1,3,0,high,1,2,Broad two-storey detached house on Lascelles with one single address.
+2024,94,0,0,0,6,82,130,3,medium,50,112,Eleven to thirteen storey block on Roehampton with a compact residential footprint.
+10248,100,0,0,0,0,1,4,0,high,1,1,Large detached Alexandra Boulevard house suited to a single family.
+1016,100,0,0,0,0,2,5,0,high,2,2,Two addresses on a small Strathgowan building point to paired homes.
+5011,32,64,4,0,0,8,13,48,medium,0,12,Eleven-address two-storey retail strip with bank cafe vet and some upstairs flats.
+12773,95,0,0,0,5,22,35,0,medium,10,30,Lillian Street block of three or four storeys fits walk-up apartments.
+3866,100,0,0,0,0,1,3,0,high,1,1,Wide two-storey detached house on Forest Hill Road for one family.
+10031,100,0,0,0,0,2,5,0,medium,2,4,Pair of attached houses facing Avenue Road with one lot each.
+2802,0,92,4,0,4,0,0,130,high,0,0,Large two-storey Yonge Street store occupied entirely by a sports retailer.
+11777,100,0,0,0,0,2,5,0,medium,2,4,Two Hillsdale addresses in a low building suggest a semi pair.
+1407,100,0,0,0,0,1,3,0,high,1,1,Three-storey house on Blythwood with one address and one lot.
+7648,100,0,0,0,0,1,3,0,medium,1,2,Low wide detached house on Avenue Road with one address.
+3224,100,0,0,0,0,2,4,0,low,1,3,Two-storey Avenue Road house large enough for upper and lower flats.
+6930,100,0,0,0,0,1,4,0,low,1,5,Oversized three-storey Castlefield building may be one house or several flats.
+13071,46,52,2,0,0,17,28,90,medium,8,24,Two-storey Mount Pleasant shop row where lettered addresses signal apartments above.
+5326,100,0,0,0,0,1,3,0,high,1,1,Two-storey detached house on Colin with one ordinary family inside.
+3175,100,0,0,0,0,3,7,0,medium,2,4,Three Hillsdale addresses over three lots form a short attached row.
+3122,96,0,4,0,0,6,10,1,low,2,10,Three-storey corner building on Eglinton West resembles a small walk-up.
+5957,68,20,4,3,5,32,51,25,medium,16,46,Five-storey Yonge corner building with shops postal counter and homes above.
+12472,100,0,0,0,0,3,7,0,high,3,3,Three narrow Merton townhouses on three lots with three storeys each.
+6937,100,0,0,0,0,2,6,0,high,2,3,Low semi-detached pair on Albertus with one address per lot.
+2503,0,0,0,100,0,0,0,4,high,0,1,Lutheran church on Mount Pleasant with a modest hall and few staff.
+3867,100,0,0,0,0,1,3,0,medium,1,2,Low wide house on Duncannon with one address across two lots.
+5531,100,0,0,0,0,1,4,0,high,1,1,Large three-storey detached Forest Hill home on a single lot.
+11396,100,0,0,0,0,2,5,0,high,2,3,Three-storey attached pair on Falcon with one address per lot.
+12768,75,18,0,0,7,48,75,24,low,0,85,Mid-rise section of a Dunfield complex with a gym and restaurant below.
+4499,100,0,0,0,0,2,5,0,high,2,3,Two Duggan Avenue addresses on two lots form a semi pair.
+6138,100,0,0,0,0,1,3,0,medium,1,3,Detached Glengrove house near Yonge that could include a second flat.
+7101,100,0,0,0,0,2,5,0,medium,2,3,Attached pair of two-storey houses on Roselawn close to Yonge.
+9816,0,4,88,0,8,0,0,310,medium,0,3,Seven or eight storey Eglinton West building with law and company offices.
+10200,100,0,0,0,0,1,4,0,high,1,1,Detached Lytton Boulevard house with generous floors for one family.
+9761,100,0,0,0,0,2,5,0,high,2,4,Two Helendale addresses on two lots describe an attached house pair.
+4070,100,0,0,0,0,1,3,0,high,1,1,Detached Dunvegan house of two and a half storeys and one household.
+7061,100,0,0,0,0,2,5,0,high,2,3,Semi-detached two-storey pair on Orchard View with separate lots.
+12812,0,26,64,0,10,0,0,560,medium,0,2,Large four or five storey office complex over a supermarket pub and clinics.

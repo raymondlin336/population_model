@@ -1,0 +1,38 @@
+# Secret: Mapillary token. Never commit.
+access_token.txt
+.env
+*.token
+
+# Python
+.venv/
+__pycache__/
+
+# Downloads, about 1.2 GB. How to get them again is in README.md.
+# Kept: cleaned building shapes, census areas and plan areas, so the grading runs from a clone.
+/data/*
+/areas/*/data/*
+!/data/buildings.json
+!/data/pieces.json
+!/areas/*/data/buildings.json
+!/areas/*/data/pieces.json
+!/data/raw/
+!/areas/*/data/raw/
+/data/raw/*
+/areas/*/data/raw/*
+!/data/raw/da.json
+!/areas/*/data/raw/da.json
+!/data/raw/area/
+!/areas/*/data/raw/area/
+/data/raw/area/*
+/areas/*/data/raw/area/*
+!/data/raw/area/plan.json
+!/areas/*/data/raw/area/plan.json
+/archive/2021/data/
+
+# Street photos from Mapillary: not ours to share
+/trials/photos/img/
+
+# Personal settings
+.obsidian/workspace*.json
+.claude/settings.local.json
+Welcome.md

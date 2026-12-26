@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>What is inside every building?</title>
+<meta name="claude:search" content="Interactive 3D map of the 1.5 km around Yonge and Eglinton, Toronto. Public records for each building beside an AI estimate of its use, homes, people and jobs, with confidence, and a combined view where the AI fills the gaps.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17191c);--ink:light-dark(#17191c,#f1f1ee);--mut:light-dark(#5b6066,#a9adb2);--line:light-dark(#d9dbdd,#34383d);--soft:light-dark(#f1f2f2,#23262a);--act:light-dark(#17191c,#f1f1ee);--actink:light-dark(#fff,#17191c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Hanken Grotesk",system-ui,"Segoe UI",sans-serif;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr) 400px;overflow:hidden}
+#map{position:relative;overflow:hidden;background:#cfe0ea}canvas{display:block;width:100%;height:100%;outline-offset:-3px}
+aside{grid-row:1;grid-column:2;overflow-y:auto;padding:20px;border-left:1px solid var(--line)}
+h1{font-size:26px;line-height:1.1;margin:0 0 6px;font-weight:750}h2{font-size:19px;line-height:1.2;margin:0 0 4px}h3{font-size:15px;margin:22px 0 6px}
+p{margin:0 0 10px}.mut{color:var(--mut)}.sm{font-size:13px}
+button{font:inherit;color:inherit;background:var(--soft);border:1px solid var(--line);border-radius:8px;min-height:40px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{background:var(--act);color:var(--actink);border-color:var(--act)}button:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #257de0;outline-offset:2px}
+.seg{display:flex}.seg button{border-radius:0;margin-left:-1px}.seg button:first-child{border-radius:8px 0 0 8px}.seg button:last-child{border-radius:0 8px 8px 0}
+#bar{position:absolute;top:12px;left:12px;right:12px;display:flex;flex-wrap:wrap;gap:8px;pointer-events:none}#bar>*{pointer-events:auto}
+.cap{position:absolute;top:66px;background:var(--bg);padding:4px 10px;border-radius:6px;font-size:13px;font-weight:650;pointer-events:none}
+#split{position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1px;background:var(--bg);pointer-events:none}
+.lg{position:absolute;left:12px;bottom:12px;background:var(--bg);border-radius:8px;padding:8px 10px;font-size:13px;display:grid;gap:1px;max-width:230px;z-index:3}
+.lg button{all:unset;display:flex;gap:8px;align-items:center;cursor:pointer;padding:3px 4px;border-radius:4px}.lg button:focus-visible{outline:2px solid #257de0}.lg button[aria-pressed=false]{opacity:.35}
+.lg i{width:12px;height:12px;border-radius:3px;flex:none}
+#lab span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-size:13px;font-weight:650;pointer-events:none;background:#fffffff0;color:#17191c;padding:2px 7px;border-radius:5px;left:0;top:0}
+#lab .st{background:#f8c300}#lab .ar{font-weight:500;text-align:center;line-height:1.2}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;font-weight:400}td:first-child,th:first-child{text-align:left}thead th{color:var(--mut);font-size:13px}tr.best td{font-weight:700}
+.big{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.big div{background:var(--soft);border-radius:8px;padding:8px 10px}.big b{display:block;font-size:24px;line-height:1.15}.big span{font-size:13px;color:var(--mut)}
+.tag{display:inline-flex;gap:6px;align-items:center;font-size:13px;border:1px solid var(--line);border-radius:20px;padding:2px 10px;margin:4px 4px 6px 0}.tag i{width:10px;height:10px;border-radius:3px}
+.real{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0}
+.row{display:grid;grid-template-columns:58px 1fr 48px;gap:8px;align-items:center;font-size:13px;margin:3px 0}.row div{height:9px;border-radius:0 4px 4px 0}.row b{text-align:right;font-weight:500;font-variant-numeric:tabular-nums}
+#err{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:20px;color:#17191c}
+@media(max-width:820px){body{grid-template:minmax(0,1fr) minmax(0,48%)/minmax(0,1fr)}aside{grid-row:2;grid-column:1;border-left:0;border-top:1px solid var(--line);padding:14px 16px}.lg{font-size:13px;grid-template-columns:auto auto;max-width:none;right:12px;bottom:8px;padding:4px 8px}.cap{top:112px}button{padding:6px 10px}}
+.lg[hidden],.cap[hidden]{display:none}.lg div{display:flex;gap:8px;align-items:center;padding:3px 4px}@media(max-width:820px){#legR{display:none}}@media(max-width:820px){#lab .nm{display:none!important}}.vs{table-layout:fixed;margin:12px 0}.vs th:first-child,.vs td:first-child{width:66px;color:var(--mut)}.vs td,.vs th{text-align:left;vertical-align:top;overflow-wrap:break-word}.vs td+td+td,.vs th+th+th{background:var(--soft);padding-left:8px}.vs .n{font-size:22px;font-weight:750;line-height:1.15;display:block}.pie{width:112px;height:112px;border-radius:50%;margin:10px 0 8px;border:1px solid #0002}.sh{display:grid;grid-template-columns:12px 1fr auto;gap:6px;align-items:center;font-size:13px;margin:2px 0}.sh i{width:11px;height:11px;border-radius:3px}#lab .pm{all:unset;position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 1px 5px #0007;cursor:pointer;box-sizing:border-box}#lab .pm:focus-visible{outline:3px solid #17191c}#lab .nm,#lab .st{z-index:2}.nc{padding-left:18px;margin:6px 0}.nc li{margin:5px 0}</style></head><body>
+<div id="map"><canvas id="cv" tabindex="0" aria-label="3D map around Yonge and Eglinton. Drag to move, scroll to zoom, right-drag to rotate, click a building for details."></canvas><div id="lab"></div><div id="split" hidden></div>
+<div class="cap" id="capL" style="left:12px">Public records</div><div class="cap" id="capR" style="left:calc(50% + 12px)" hidden>AI estimate</div>
+<div id="bar"><div class="seg" id="view" role="group" aria-label="View"><button id="v-both" data-v="both">Side by side</button><button id="v-real" data-v="real">Records</button><button id="v-ai" data-v="ai">AI</button><button id="v-mix" data-v="mix">Combined</button></div>
+<div class="seg" id="paint" role="group" aria-label="Colour the AI side by"><button id="c-use" data-c="use">Use</button><button id="c-homes" data-c="homes">Homes</button><button id="c-conf" data-c="conf">Confidence</button></div></div>
+<div id="legend" class="lg"></div><div id="legR" class="lg" style="left:calc(50% + 12px)" hidden></div><div id="err">Loading the neighbourhood…</div></div>
+<aside id="side" aria-live="polite"></aside>
+<script src="three.min.js"></script><script src="OrbitControls.js"></script><script src="data.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id),D=window.LN,esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),fmt=n=>Math.round(n).toLocaleString('en-CA');
+const USE={house:['House','#f2a600'],apartment:['Apartments','#257de0'],mixed:['Mixed use','#f47230'],shop:['Shops and food','#ee7fac'],office:['Offices','#6a4ce2'],institution:['School, church, transit, care','#00b894'],other:['Garage or other','#8f9499']};
+const REAL={house:['House','#f2a600'],apartment:['Apartments','#257de0'],mixed:['Mixed use','#f47230'],business:['Shops or offices','#b05fc8'],institution:['School, church, transit, care','#00b894'],none:['No record','#f4f4f1']};
+const COMB={...REAL};delete COMB.none;COMB.other=USE.other;const ab=u=>u==='shop'||u==='office'?'business':u,grp=u=>u==='mixed'||ab(u)==='business'?'business':u,cu=b=>b.ku||ab(b.u);
+const MIX=[['Homes','#257de0'],['Shops and food','#ee7fac'],['Offices','#6a4ce2'],['School, church, transit, care','#00b894'],['Garage or storage','#8f9499']],pie=a=>{let t=0;return'conic-gradient('+a.map((v,i)=>v?`${MIX[i][1]} ${t}% ${t+=v}%`:'').filter(Boolean).join(',')+')'};
+const CONF={h:['High','#17539f'],m:['Medium','#6aa5e6'],l:['Low','#d3e4f8']},HB=[[0,'No','#e4e6e7'],[1,'1','#cfe2f9'],[4,'2 to 4','#8fbdf0'],[25,'5 to 25','#4a8fe0'],[100,'26 to 100','#1f62b5'],[1e9,'Over 100','#0c3569']];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let view='both',paint='use',off=new Set(),sel=null;
+const kReal=b=>b.ku||'none',hb=n=>HB.findIndex(x=>n<=x[0]);
+const kAI=b=>view==='mix'?cu(b):paint==='use'?b.u:paint==='conf'?b.c:hb(b.n);
+const pale=c=>'#'+new THREE.Color(c).lerp(new THREE.Color('#ffffff'),.55).getHexString(),PALE=Object.fromEntries(Object.entries(COMB).map(([k,v])=>[k,pale(v[1])]));
+const colAI=b=>view==='mix'?(b.ku?COMB[cu(b)][1]:PALE[cu(b)]):paint==='use'?USE[b.u][1]:paint==='conf'?CONF[b.c][1]:HB[hb(b.n)][2];
+let ren;try{ren=new THREE.WebGLRenderer({canvas:$('cv'),antialias:true})}catch(e){$('err').textContent='This demo needs 3D graphics (WebGL), which this browser has turned off.'}
+if(ren&&D){
+$('err').remove();
+ren.setPixelRatio(Math.min(devicePixelRatio,2));ren.shadowMap.enabled=true;ren.shadowMap.type=THREE.PCFSoftShadowMap;ren.setScissorTest(true);
+const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,1,8,14000),ctl=new THREE.OrbitControls(cam,$('cv'));
+cam.position.set(-700,1150,1750);ctl.target.set(0,0,60);ctl.maxPolarAngle=1.42;ctl.minDistance=80;ctl.maxDistance=4800;ctl.enableDamping=!reduce;ctl.screenSpacePanning=false;ctl.mouseButtons={LEFT:THREE.MOUSE.PAN,MIDDLE:THREE.MOUSE.DOLLY,RIGHT:THREE.MOUSE.ROTATE};ctl.touches={ONE:THREE.TOUCH.PAN,TWO:THREE.TOUCH.DOLLY_ROTATE};
+const hemi=new THREE.HemisphereLight(0xffffff,0xb9b4a6,.7),sun=new THREE.DirectionalLight(0xffffff,.8);sun.castShadow=true;sun.shadow.mapSize.set(4096,4096);Object.assign(sun.shadow.camera,{left:-1650,right:1650,top:1650,bottom:-1650,near:10,far:6000});sun.shadow.bias=-.0006;sun.shadow.normalBias=1.2;sc.add(hemi,sun,sun.target);
+// map x east, y north -> scene x, -z
+const pts=(f,s=0)=>{const o=[];for(let i=s;i<f.length;i+=2)o.push(new THREE.Vector2(f[i],f[i+1]));return o};
+const flat=(polys,y,color,shadow=true)=>{const v=[];polys.forEach(p=>{let q=pts(p);if(THREE.ShapeUtils.isClockWise(q))q.reverse();THREE.ShapeUtils.triangulateShape(q,[]).forEach(t=>t.forEach(i=>v.push(q[i].x,y,-q[i].y)))});const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));g.computeVertexNormals();const m=new THREE.Mesh(g,new THREE.MeshLambertMaterial({color}));m.receiveShadow=shadow;sc.add(m);return m};
+const ground=new THREE.Mesh(new THREE.PlaneGeometry(16000,16000),new THREE.MeshLambertMaterial({color:0xe2e4df}));ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;sc.add(ground);
+flat(D.green,.12,0xa9cf95);
+const strip=(l,w,s=0)=>{const q=pts(l,s),v=[];for(let i=0;i<q.length-1;i++){const a=q[i],b=q[i+1],dx=b.x-a.x,dy=b.y-a.y,L=Math.hypot(dx,dy)||1,nx=-dy/L*w/2,ny=dx/L*w/2,ex=dx/L*w*.3,ey=dy/L*w*.3;v.push([a.x+nx-ex,a.y+ny-ey,a.x-nx-ex,a.y-ny-ey,b.x-nx+ex,b.y-ny+ey,b.x+nx+ex,b.y+ny+ey])}return v};
+flat(D.roads.filter(r=>r[0]<8).flatMap(r=>strip(r,r[0],2)),.2,0xd3d6d3);flat(D.roads.filter(r=>r[0]>=8).flatMap(r=>strip(r,r[0],2)),.3,0xffffff);
+flat(D.rail.filter(r=>!r[0]).flatMap(r=>strip(r,1.6,1)),.35,0xb9bcb8);flat(D.rail.filter(r=>r[0]).flatMap(r=>strip(r,6,1)),.45,0xf8c300);
+// buildings
+const solid=(list,get)=>{const v=[],id=[];list.forEach((b,k)=>{const{p,q=[],h}=get(b);let o=pts(p);if(THREE.ShapeUtils.isClockWise(o))o.reverse();const hs=q.map(x=>{const r=pts(x);if(!THREE.ShapeUtils.isClockWise(r))r.reverse();return r});const all=[o,...hs].flat(),n0=v.length;
+THREE.ShapeUtils.triangulateShape(o,hs).forEach(t=>t.forEach(i=>v.push(all[i].x,h,-all[i].y)));[o,...hs].forEach(r=>r.forEach((a,i)=>{const c=r[(i+1)%r.length];v.push(a.x,0,-a.y,c.x,0,-c.y,c.x,h,-c.y,a.x,0,-a.y,c.x,h,-c.y,a.x,h,-a.y)}));
+for(let i=n0;i<v.length;i+=3)id.push(k)});const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));g.computeVertexNormals();return[g,id]};
+const uN={value:0},mat=o=>{const m=new THREE.MeshLambertMaterial({vertexColors:true,...o});m.onBeforeCompile=s=>{s.uniforms.uN=uN;s.vertexShader='varying vec3 vW;varying vec3 vNn;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvW=position;vNn=normal;');s.fragmentShader='uniform float uN;varying vec3 vW;varying vec3 vNn;\n'+s.fragmentShader.replace('#include <dithering_fragment>',`#include <dithering_fragment>
+if(abs(vNn.y)<.5){float a=dot(vW.xz,normalize(vec2(-vNn.z,vNn.x)));vec2 c=vec2(a/3.2,vW.y/3.);vec2 f=fract(c);float w=step(.28,f.x)*step(f.x,.72)*step(.32,f.y)*step(f.y,.78);float r=fract(sin(dot(floor(c),vec2(12.9,78.2)))*43758.5);gl_FragColor.rgb=mix(gl_FragColor.rgb,gl_FragColor.rgb*.82,w*(1.-uN));gl_FragColor.rgb=mix(gl_FragColor.rgb,vec3(1.,.84,.52),w*step(.55,r)*uN*.9);}`)};return m};
+const [cg]=solid(D.ctx,c=>({p:c.slice(1),h:c[0]})),cm=new THREE.Mesh(cg,new THREE.MeshLambertMaterial({color:0xd9dbd7}));cm.castShadow=cm.receiveShadow=true;sc.add(cm);
+const [bg,vid]=solid(D.b,b=>b),mk=()=>{const g=bg.clone();g.setAttribute('color',new THREE.Float32BufferAttribute(new Float32Array(vid.length*3),3));const m=new THREE.Mesh(g,mat());m.castShadow=m.receiveShadow=true;sc.add(m);return m},mA=mk(),mR=mk();
+const edge=(()=>{const v=[];D.b.forEach(b=>[b.p,...(b.q||[])].forEach(r=>{const o=pts(r);o.forEach((a,i)=>{const c=o[(i+1)%o.length];v.push(a.x,b.h+.1,-a.y,c.x,b.h+.1,-c.y)})}));const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));const l=new THREE.LineSegments(g,new THREE.LineBasicMaterial({color:0x17191c,transparent:true,opacity:.28}));sc.add(l);return l})();
+const C=new THREE.Color(),dim=new THREE.Color('#dfe1de');
+const tint=(m,key,col,on)=>{const a=m.geometry.attributes.color,cs=D.b.map(p=>{const b=D.g[p.g];C.set(col(b));if(on&&off.has(String(key(b))))C.copy(dim);if(b===sel)C.set('#e0123c');return[C.r,C.g,C.b]});for(let i=0;i<vid.length;i++){const c=cs[vid[i]];a.setXYZ(i,c[0],c[1],c[2])}a.needsUpdate=true};
+const recolor=()=>{tint(mA,kAI,colAI,view==='ai'||view==='mix');tint(mR,kReal,b=>REAL[kReal(b)][1],view!=='ai'&&view!=='mix')};
+{const v=[];for(let i=0;i<180;i++){const a=i*Math.PI/90,b=(i+1)*Math.PI/90;strip([1500*Math.cos(a),1500*Math.sin(a),1500*Math.cos(b),1500*Math.sin(b)],5).forEach(s=>v.push(s))}flat(v,.7,0x17191c,false)}
+// census areas, drawn on the ground of the real side
+const areaL=(()=>{const v=[];D.areas.forEach(a=>{const o=pts(a.p);o.forEach((p,i)=>{const q=o[(i+1)%o.length];strip([p.x,p.y,q.x,q.y],3).forEach(s=>v.push(s))})});return flat(v,.6,0x17191c,false)})();
+// steady daylight
+{const A=new THREE.Color('#cfe3ef');sc.background=A;sc.fog=new THREE.Fog(A,4200,9000);hemi.intensity=.56;sun.intensity=.5;sun.position.set(1240,2000,1300)}
+// labels
+const labs=[];const lab=(t,x,y,h,cls,real)=>{const e=document.createElement('span');e.className=cls;e.innerHTML=t;$('lab').append(e);labs.push({e,v:new THREE.Vector3(x,h,-y),real})};
+lab('Eglinton station',0,0,60,'st');lab('Davisville station',138,-982,45,'st');['Yonge Street','Eglinton Avenue East','Eglinton Avenue West','Mount Pleasant Road','Davisville Avenue','Avenue Road','Oriole Parkway'].forEach(n=>{let best=null;D.roads.filter(r=>r[1]===n).forEach(r=>{for(let i=2;i<r.length;i+=2){const d=Math.abs(Math.hypot(r[i],r[i+1])-900);if(!best||d<best[0])best=[d,r[i],r[i+1]]}});if(best)lab(esc(n),best[1],best[2],6,'nm')});
+D.areas.forEach(a=>lab(`${fmt(a.homes)} homes<br>${fmt(a.pop)} people`,a.cx,a.cy,14,'ar',true));
+const top=new Map(),ctr=new Map();D.b.forEach(b=>{if(!top.has(b.g)||b.h>top.get(b.g)){top.set(b.g,b.h);const o=pts(b.p);ctr.set(b.g,[o.reduce((s,p)=>s+p.x,0)/o.length,o.reduce((s,p)=>s+p.y,0)/o.length])}});
+D.g.forEach((b,i)=>{if(b.u!=='mixed')return;const e=document.createElement('button');e.className='pm';e.style.background=pie(b.s);e.title=b.s.map((v,k)=>v?MIX[k][0]+' '+v+'%':'').filter(Boolean).join(', ');e.setAttribute('aria-label',(b.a||'Building').split('; ')[0]+': '+e.title);e.onclick=()=>choose(b);$('lab').append(e);const c=ctr.get(i);labs.push({e,v:new THREE.Vector3(c[0],top.get(i)+9,-c[1]),real:false,pie:true})});
+const V=new THREE.Vector3();
+const size=()=>{const r=$('map').getBoundingClientRect();ren.setSize(r.width,r.height,false);return r};let R=size();const ro=new ResizeObserver(()=>{R=size();dirty=true});ro.observe($('map'));let dirty=true;
+const pass=(x,w,real)=>{ren.setViewport(x,0,w,R.height);ren.setScissor(x,0,w,R.height);cam.aspect=w/R.height;cam.updateProjectionMatrix();mA.visible=!real;mR.visible=real;areaL.visible=real;ren.render(sc,cam);labs.forEach(l=>{if(l.real!==undefined&&l.real!==real)return;if(l.real===undefined&&!real&&view==='both')return;V.copy(l.v).project(cam);const sx=x+(V.x+1)/2*w,sy=(1-V.y)/2*R.height,far=cam.position.distanceTo(ctl.target),ok=(!l.pie||paint==='use'&&view!=='mix'&&!off.has('mixed')&&far<750)&&(l.real!==true||far<1000)&&V.z<1&&sx>x+65&&sx<x+w-65&&sy>90&&sy<R.height-10;l.e.style.display=ok?'':'none';l.e.style.transform=`translate(${sx}px,${sy}px) translate(-50%,-50%)`})};
+const draw=()=>{labs.forEach(l=>{if(l.real&&view!=='both'&&view!=='real'||l.real===false&&view!=='both'&&view!=='ai')l.e.style.display='none'});if(view==='both'){pass(0,R.width/2,true);pass(R.width/2,R.width/2,false)}else pass(0,R.width,view==='real')};
+const loop=()=>{ctl.update();if(dirty){draw();dirty=false}requestAnimationFrame(loop)};
+ctl.addEventListener('change',()=>dirty=true);
+// picking
+const ray=new THREE.Raycaster();let dn=null;$('cv').addEventListener('pointerdown',e=>dn=[e.clientX,e.clientY]);$('cv').addEventListener('pointerup',e=>{if(!dn||Math.hypot(e.clientX-dn[0],e.clientY-dn[1])>5||e.button)return;const r=$('map').getBoundingClientRect();let x=e.clientX-r.left,w=r.width;if(view==='both'){w/=2;if(x>=w)x-=w}cam.aspect=w/r.height;cam.updateProjectionMatrix();ray.setFromCamera({x:x/w*2-1,y:1-(e.clientY-r.top)/r.height*2},cam);mA.updateMatrixWorld();const h=ray.intersectObject(mA)[0];choose(h?D.g[D.b[vid[h.face.a]].g]:null)});
+const choose=b=>{sel=b;recolor();panel();dirty=true;if(b&&innerWidth<821)$('side').scrollTop=0};
+$('cv').addEventListener('keydown',e=>{if(e.key==='Escape')choose(null)});
+// side panel
+const S=D.R,N=D.g.length,pct=x=>Math.round(x*100)+'%',off1=x=>`${pct(Math.abs(x))} too ${x<0?'low':'high'}`,sum=f=>D.g.reduce((s,b)=>s+f(b),0),cap=s=>s[0].toUpperCase()+s.slice(1),yr=y=>y?(String(y).startsWith('current')?', current list':', '+y):'';
+const H=S['counted homes'],Ah=S.areas.homes,Ap=S.areas.people,kn=D.g.filter(b=>b.ku).length,kh=D.g.filter(b=>b.kh).length;
+const overview=()=>{const c=S.confidence,cf=k=>c[k][1]?pct(c[k][0]/c[k][1]):'n/a',row=(n,a,b,d,x)=>`<tr${x?' class="best"':''}><td>${n}</td><td>${a}</td><td>${b}</td><td>${d}</td></tr>`;
+return`<h1>What is inside every building?</h1><p>${fmt(N)} buildings within 1.5 km of Yonge and Eglinton, about 2021. Public records cover some of them. An AI estimated all of them from size, height, address and business listings, without seeing the records.</p><p class="mut">Click a building to compare the two. Combined shows the record where there is one and the AI estimate everywhere else.</p>
+<table class="vs"><thead><tr><th></th><th>Public records</th><th>AI estimate</th></tr></thead><tbody>
+<tr><td>Main use</td><td><b>${fmt(kn)}</b> buildings (${pct(kn/N)})</td><td><b>${fmt(N)}</b>, with shares of floor space</td></tr>
+<tr><td>Homes</td><td>Known in <b>${fmt(kh)}</b> buildings</td><td><b>${fmt(sum(b=>b.n))}</b> in total, for every building</td></tr>
+<tr><td>People</td><td>None by building</td><td><b>${fmt(sum(b=>b.r))}</b></td></tr>
+<tr><td>Jobs</td><td>None by building</td><td><b>${fmt(sum(b=>b.j))}</b></td></tr></tbody></table>
+<h3>How close was the AI?</h3><table><thead><tr><th>Average miss</th><th>Homes per area</th><th>People per area</th><th>Homes per building</th></tr></thead><tbody>${row('AI',pct(Ah.AI['miss share']),pct(Ap.AI['miss share']),pct(H.AI['median miss']),1)}${row('Census totals spread by size',pct(Ah['census spread']['miss share']),pct(Ap['census spread']['miss share']),pct(H['census spread']['median miss']))}${row('Floor area ÷ 90 m²',pct(Ah['floor area / 90']['miss share']),'n/a',pct(H['floor area / 90']['median miss']))}</tbody></table>
+<p class="sm mut" style="margin-top:8px">Areas: ${S.areas.n} small census areas that lie inside the circle. Buildings: the typical miss in ${H.AI.n} buildings with a counted number of homes. The census method starts from the right totals; the AI never saw them.</p>
+<p>Added up over those areas, the AI is <b>${off1(Ah.AI['total off'])}</b> on homes and <b>${off1(Ap.AI['total off'])}</b> on people.</p>
+<h3>Main use</h3><p>It matched the record in <b>${pct(S.use.right)}</b> of ${fmt(S.use.n)} buildings. Most of those are houses, so here is each kind:</p><table><tbody>${Object.entries(S.use.each).map(([k,v])=>`<tr><td>${cap(k)}</td><td>${fmt(v[0])} of ${fmt(v[1])}</td><td>${pct(v[0]/v[1])}</td></tr>`).join('')}</tbody></table>
+<h3>Did it know when it was unsure?</h3><p>Main use was right for ${cf('high')} of its high-confidence answers (${fmt(c.high[1])} checked), ${cf('medium')} of medium (${fmt(c.medium[1])}) and ${cf('low')} of low (${fmt(c.low[1])}).</p>
+<h3>Jobs</h3><p>There is one area to check: Mount Pleasant West. The AI gives <b>${fmt(S.jobs.est)}</b> jobs; the City counted <b>${fmt(S.jobs.city)}</b> in 2011. That is ${off1(S.jobs.est/S.jobs.city-1)}, against a count ten years older.</p>
+<h3>Where it goes wrong</h3><p>It guessed too few homes in ${H.AI['too low']} of the ${H.AI.n} counted buildings. Its likely range held the true number in ${S['range holds'][0]}.</p><p>It has too many people, mainly because it treats every home as lived in. In the 2021 census, 12% of homes here had no usual resident. It also fills towers that were still going up, such as 117 Broadway Avenue: 930 homes in the AI estimate, but its permit closed in 2026.</p><p>Records can be wrong too: permits get filed under the wrong type, and City lists disagree with each other in some buildings.</p>
+<h3>What this does not count yet</h3><ul class="sm nc"><li>Empty homes, empty offices and working from home. Everything is treated as in use.</li><li>Whether the people who live here have jobs, or where.</li><li>Towers finished after 2021. Shapes are from the City's 2021 model.</li></ul>
+<h3>Sources</h3><p class="sm">Records: City of Toronto rental registry, condo registry, community housing, building permits from 2006 to 2022, and lists of schools, places of worship and City buildings. Census: Statistics Canada, 2021. Window patterns are decoration.</p><p class="sm mut">Contains information licensed under the Open Government Licence – Toronto and the Open Government Licence – Canada. Streets and business listings © OpenStreetMap contributors.</p>`};
+const panel=()=>{const b=sel;if(!b){$('side').innerHTML=overview();return}const a=D.areas[b.d],no=t=>`<span class="mut">${t}</span>`,g=b.ku&&grp(b.ku)===grp(b.u),d=b.kh?b.n-b.kh:0;
+$('side').innerHTML=`<button id="back">Back to overview</button><h2 style="margin-top:14px">${esc((b.a||'').split('; ').slice(0,3).join(', ')||(b.near?'Near '+b.near:'No address on file'))}</h2>
+<table class="vs"><thead><tr><th></th><th>Public records</th><th>AI estimate</th></tr></thead><tbody>
+<tr><td>Main use</td><td>${b.ku?`<b>${REAL[b.ku][0]}</b><br><span class="sm">From ${esc(b.us)}${yr(b.uy)}</span>`:no('No record')}${b.pt?`<br><span class="sm mut">${esc(b.pt)}</span>`:''}</td><td><b>${USE[b.u][0]}</b><div class="pie" role="img" aria-label="Estimated share of floor space" style="background:${pie(b.s)}"></div>${b.s.map((v,i)=>v?`<div class="sh"><i style="background:${MIX[i][1]}"></i>${MIX[i][0]}<b>${Math.round(v)}%</b></div>`:'').join('')}</td></tr>
+<tr><td>Homes</td><td>${b.kh?`<span class="n">${fmt(b.kh)}</span><span class="sm">From ${esc(b.hs)}${yr(b.hy)}</span>`:no('No record')}</td><td><span class="n">${fmt(b.n)}</span>${b.hi?`likely ${fmt(b.lo)} to ${fmt(b.hi)}`:''}</td></tr>
+<tr><td>People</td><td>${no('No record')}</td><td><span class="n">${fmt(b.r)}</span></td></tr>
+<tr><td>Jobs</td><td>${no('No record')}</td><td><span class="n">${fmt(b.j)}</span></td></tr>
+<tr><td>How sure</td><td>${b.ku||b.kh?'On file, may contain errors':no('Nothing on file')}</td><td>${CONF[b.c][0]}</td></tr></tbody></table>
+${b.old?`<p><b>Not a fair comparison.</b> The City's 3D model still shows an older, smaller building here, so the AI judged the wrong shape.</p>`:''}${b.kh&&!b.old?`<p>Homes: the AI is ${d?`${fmt(Math.abs(d))} too ${d<0?'low':'high'} (${pct(Math.abs(d)/b.kh)})`:'exactly right'}.</p>`:''}${b.ku?`<p>Main use: the AI ${g?'agrees with':'disagrees with'} the record.</p>`:'<p>No main use is on record, so the AI estimate is all there is.</p>'}
+<h3>Why the AI thinks so</h3><p>“${esc(b.w)}”</p><p class="sm mut">Clues: about ${fmt(b.m)} m² of floor, ${b.h} m high.${b.biz?' Mapped here: '+esc(b.biz)+'.':' No businesses mapped here.'}${b.lic?' Licences: '+esc(b.lic.toLowerCase())+'.':''}</p>
+${a?`<h3>The census area around it</h3><table class="vs"><thead><tr><th></th><th>2021 census</th><th>AI estimate</th></tr></thead><tbody><tr><td>Homes</td><td><b>${fmt(a.homes)}</b></td><td><b>${fmt(a.ai)}</b></td></tr><tr><td>People</td><td><b>${fmt(a.pop)}</b></td><td><b>${fmt(a.aip)}</b></td></tr></tbody></table>${a.f?'':'<p class="sm mut">Part of this area lies outside the circle, so the AI total misses some buildings.</p>'}`:''}`;$('back').onclick=()=>choose(null)};
+const legend=()=>{const real=view==='real'||view==='both',s=real?REAL:view==='mix'?COMB:paint==='use'?USE:paint==='conf'?CONF:Object.fromEntries(HB.map((h,i)=>[i,[h[1]+(i?i===1?' home':' homes':' homes'),h[2]]]));$('legend').innerHTML=Object.entries(s).map(([k,v])=>`<button data-k="${k}" aria-pressed="${!off.has(k)}"><i style="background:${v[1]};border:1px solid #0003"></i>${v[0]}</button>`).join('')+(view==='mix'?'<div class="mut">Strong colour: on record<br>Pale colour: AI estimate</div>':'')};
+$('legend').onclick=e=>{const k=e.target.closest('button')?.dataset.k;if(k===undefined)return;off.has(k)?off.delete(k):off.add(k);legend();recolor();dirty=true};
+const legendR=()=>{const s=paint==='use'?USE:paint==='conf'?CONF:Object.fromEntries(HB.map((h,i)=>[i,[h[1]+(i===1?' home':' homes'),h[2]]]));$('legR').innerHTML=Object.values(s).map(v=>`<div><i style="background:${v[1]};border:1px solid #0003"></i>${v[0]}</div>`).join('')};
+const sync=()=>{$('legR').hidden=$('capL').hidden=view!=='both';document.querySelectorAll('#view button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===view));document.querySelectorAll('#paint button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===paint));$('paint').hidden=view==='real'||view==='mix';$('paint').style.display=$('paint').hidden?'none':'';$('split').hidden=$('capR').hidden=view!=='both';legendR();legend();recolor();dirty=true};
+$('view').onclick=e=>{if(e.target.dataset.v){view=e.target.dataset.v;off.clear();sync()}};$('paint').onclick=e=>{if(e.target.dataset.c){paint=e.target.dataset.c;off.clear();sync()}};
+window.demo={choose:i=>choose(D.g.find(b=>b.i===i)),D,cam,ctl,redraw:()=>dirty=true};
+panel();sync();requestAnimationFrame(loop);
+}else if(!D)$('err').textContent='The map data (data.js) did not load.';
+}
+</script></body></html>

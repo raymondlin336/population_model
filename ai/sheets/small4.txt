@@ -1,0 +1,824 @@
+id|footprint_m2 x average_height_m, per piece|lots|touching|address (~ = none of its own, this is the nearest)
+2124|146x6.8|1|0|18 Eastbourne Ave
+315|132x6.3|1|0|19 Eastbourne Ave
+491|107x6.2|1|0|21 Eastbourne Ave
+277|138x6.1|1|0|22 Eastbourne Ave
+469|109x6.8|1|0|23 Eastbourne Ave
+148|176x6.3|2|0|24 Eastbourne Ave
+525|102x6.6|1|0|25 Eastbourne Ave
+208|156x6.2|1|1|26 Eastbourne Ave
+540|99x7.1|1|0|27 Eastbourne Ave
+138|179x6.7|1|1|28 Eastbourne Ave
+503|105x6.8|1|0|29 Eastbourne Ave
+373|122x6.6|1|0|30 Eastbourne Ave
+272|139x6.8|1|0|32 Eastbourne Ave
+2121|162x5.9|1|0|34 Eastbourne Ave
+2052|186x6.8|1|0|47 Eastbourne Ave
+86|210x6.3|1|0|48 Eastbourne Ave
+261|142x5.6|1|0|49 Eastbourne Ave
+2035|128x7.8|1|0|50 Eastbourne Ave
+508|104x7.3|1|0|51 Eastbourne Ave
+526|101x8.0|1|0|52 Eastbourne Ave
+307|133x5.8|1|0|53 Eastbourne Ave
+2038|170x7.1|1|0|54 Eastbourne Ave
+231|150x6.3|1|0|55 Eastbourne Ave
+2039|123x5.4|1|0|56 Eastbourne Ave
+254|143x6.7|1|0|57 Eastbourne Ave
+388|120x6.8|1|0|58 Eastbourne Ave
+377|121x6.7|1|0|59 Eastbourne Ave
+590|90x6.9|1|0|60 Eastbourne Ave
+325|130x8.0|1|0|61 Eastbourne Ave
+479|108x7.1|1|0|63 Eastbourne Ave
+2041|142x8.3|1|0|64 Eastbourne Ave
+2049|145x6.6|2|0|65 Eastbourne Ave
+561|95x6.5|1|0|67 Eastbourne Ave
+349|125x5.9|1|0|68 Eastbourne Ave
+2048|128x6.7|1|0|69 Eastbourne Ave
+387|121x7.2|1|1|73 Eastbourne Ave
+427|115x6.8|1|0|74 Eastbourne Ave
+287|137x6.9|1|0|76 Eastbourne Ave
+2567|122x4.3|1|1|80 Eastbourne Ave
+2014|89x8.0|1|0|100 Eastbourne Ave
+361|124x5.8|1|0|102 Eastbourne Ave
+551|98x7.3|1|1|104 Eastbourne Ave
+2008|89x7.7|1|0|105 Eastbourne Ave
+453|111x6.5|1|1|106 Eastbourne Ave
+338|127x6.1|1|0|107 Eastbourne Ave
+2021|127x6.8|1|0|108 Eastbourne Ave
+639|80x7.5|1|0|109 Eastbourne Ave
+496|106x7.2|1|0|111 Eastbourne Ave
+495|106x7.1|1|0|112 Eastbourne Ave
+434|114x6.0|1|0|113 Eastbourne Ave
+537|99x7.4|1|1|114 Eastbourne Ave
+599|89x6.4|1|0|115 Eastbourne Ave
+2818|125x3.9|1|1|116 Eastbourne Ave
+2011|133x9.3|1|0|117 Eastbourne Ave
+2557|134x5.7|1|0|118 Eastbourne Ave
+2569|121x6.6|1|1|121 Eastbourne Ave
+500|105x7.4|1|1|127 Eastbourne Ave
+2561|126x3.4|1|0|129 Eastbourne Ave
+473|109x6.0|1|0|130 Eastbourne Ave
+1938|152x6.8|1|0|133 Eastbourne Ave
+607|87x7.8|1|1|134 Eastbourne Ave
+1939|138x7.2|1|0|135 Eastbourne Ave
+353|125x5.6|2|1|136 Eastbourne Ave
+327|130x7.0|1|0|137 Eastbourne Ave
+543|99x7.7|1|1|138 Eastbourne Ave
+1933|129x7.3|1|1|139 Eastbourne Ave
+1931|129x6.9|1|1|140 Eastbourne Ave
+1935|137x9.9|1|1|141 Eastbourne Ave
+1921|126x7.3|1|0|142 Eastbourne Ave
+534|100x9.1|1|0|143 Eastbourne Ave
+390|120x6.7|1|0|144 Eastbourne Ave
+459|110x6.0|1|0|145 Eastbourne Ave
+359|124x6.2|1|0|146 Eastbourne Ave
+463|110x6.1|1|0|147 Eastbourne Ave
+13617|105x4.1|3|0|~147 Eastbourne Ave
+326|130x6.6|1|1|148 Eastbourne Ave
+433|114x6.5|1|1|149 Eastbourne Ave
+343|127x6.4|1|1|150 Eastbourne Ave
+611|87x7.4|1|1|151 Eastbourne Ave
+1927|120x8.0|1|0|152 Eastbourne Ave
+1932|107x7.4|1|1|153 Eastbourne Ave
+13616|174x3.1|4|0|~153 Eastbourne Ave
+410|117x6.2|1|0|154 Eastbourne Ave
+1936|91x6.9|1|1|155 Eastbourne Ave
+1925|81x7.9|1|0|156 Eastbourne Ave
+598|89x4.6|1|0|157 Eastbourne Ave
+517|103x8.9|1|0|158 Eastbourne Ave
+604|88x6.1|1|1|159 Eastbourne Ave
+2589|101x3.2|1|0|160 Eastbourne Ave
+4445|76x5.6|1|0|19 Edith Dr
+4034|140x7.0|2|0|21 Edith Dr; 23 Edith Dr
+4123|123x6.5|2|0|27 Edith Dr; 25 Edith Dr
+3914|169x6.1|2|0|29 Edith Dr; 31 Edith Dr
+6681|75x7.1|1|1|33 Edith Dr
+6682|99x5.5|1|1|35 Edith Dr
+3877|187x6.5|2|0|37 Edith Dr; 39 Edith Dr
+4050|136x7.4|2|0|41 Edith Dr; 43 Edith Dr
+4110|125x6.5|2|0|45 Edith Dr; 47 Edith Dr
+4052|135x6.6|2|0|49 Edith Dr; 51 Edith Dr
+4027|141x6.7|2|0|58 Edith Dr; 60 Edith Dr
+3935|163x6.8|2|0|65 Edith Dr; 67 Edith Dr
+3960|157x6.9|2|0|66 Edith Dr; 68 Edith Dr
+13609|50x3.8|2|0|~66 Edith Dr
+4033|140x8.8|2|1|71 Edith Dr; 69 Edith Dr
+4122|123x7.9|2|2|73 Edith Dr; 75 Edith Dr
+3973|155x7.0|2|2|80 Edith Dr; 78 Edith Dr
+7224|175x6.8|3|2|82 Edith Dr; 84 Edith Dr
+6662|103x6.3|1|0|89 Edith Dr
+6637|145x5.8|2|0|93 Edith Dr; 91 Edith Dr
+3849|202x6.8|2|0|94 Edith Dr; 96 Edith Dr
+6693|169x7.0|2|0|98 Edith Dr; 100 Edith Dr
+6650|137x6.7|2|0|99 Edith Dr; 97 Edith Dr
+6664|121x6.0|1|0|101 Edith Dr
+3876|188x6.0|2|0|102 Edith Dr; 104 Edith Dr
+4252|104x6.9|1|0|106 Edith Dr
+4376|88x5.9|1|0|108 Edith Dr
+4433|79x6.8|1|0|110 Edith Dr
+6654|153x6.0|2|0|111 Edith Dr; 109 Edith Dr
+3881|184x6.5|2|0|112 Edith Dr; 114 Edith Dr
+4038|139x6.7|2|0|115 Edith Dr; 113 Edith Dr
+3922|166x7.0|2|0|116 Edith Dr; 118 Edith Dr
+6659|163x6.1|2|0|117 Edith Dr; 119 Edith Dr
+3930|164x6.4|2|0|122 Edith Dr; 120 Edith Dr
+3944|159x6.1|2|0|123 Edith Dr; 121 Edith Dr
+6636|171x5.7|2|0|125 Edith Dr; 127 Edith Dr
+4001|147x7.4|2|1|126 Edith Dr; 128 Edith Dr
+4155|117x8.3|1|0|129 Edith Dr
+4297|99x11.7|1|2|134 Edith Dr
+8538|82x11.3|2|1|271 Eglinton Ave E; 269 Eglinton Ave E
+8492|94x11.0|2|2|275 Eglinton Ave E; 273 Eglinton Ave E
+8504|91x11.4|2|1|279 Eglinton Ave E; 277 Eglinton Ave E
+12186|102x6.1|1|0|280 Eglinton Ave E
+8592|69x6.7|1|2|285 Eglinton Ave E
+8402|119x6.9|1|1|287 Eglinton Ave E
+8439|110x6.5|1|1|291 Eglinton Ave E
+13662|175x3.5|3|0|~322 Eglinton Ave E
+8559|77x6.2|1|0|329 Eglinton Ave E
+8580|71x6.4|1|0|331 Eglinton Ave E
+8396|120x6.0|1|0|333 Eglinton Ave E
+11951|137x6.6|2|0|336 Eglinton Ave E; 334 Eglinton Ave E
+8599|65x6.4|1|1|337 Eglinton Ave E
+8607|60x5.4|1|1|339 Eglinton Ave E
+11925|144x6.7|2|0|340 Eglinton Ave E; 338 Eglinton Ave E
+9650|65x5.0|1|1|341 Eglinton Ave E
+11929|143x6.8|2|0|342 Eglinton Ave E; 344 Eglinton Ave E
+12202|101x7.8|1|1|500 Eglinton Ave E
+12916|71x7.1|1|1|516 Eglinton Ave E
+11878|160x7.4|2|0|522 Eglinton Ave E; 524 Eglinton Ave E
+12299|86x8.1|1|0|530 Eglinton Ave E
+12129|109x8.5|1|0|532 Eglinton Ave E
+12169|104x7.0|1|0|542 Eglinton Ave E
+7392|77x4.0|2|1|~392 Eglinton Ave W
+1880|216x3.2|3|3|~453A Eglinton Ave W
+1883|83x5.9|2|2|~453A Eglinton Ave W
+1876|57x6.1|1|1|~519 Eglinton Ave W
+1239|83x5.6|1|0|1 Elmsthorpe Ave
+1125|114x8.0|1|0|5 Elmsthorpe Ave
+1109|117x5.4|1|0|7 Elmsthorpe Ave
+1155|105x5.7|1|0|8 Elmsthorpe Ave
+1189|97x5.0|1|0|9 Elmsthorpe Ave
+1090|124x7.2|1|0|10 Elmsthorpe Ave
+1179|100x7.0|1|0|12 Elmsthorpe Ave
+1013|153x6.3|1|0|14 Elmsthorpe Ave
+1120|114x5.4|1|0|15 Elmsthorpe Ave
+1208|93x6.0|1|0|17 Elmsthorpe Ave
+2706|100x3.5|1|1|18 Elmsthorpe Ave
+1200|94x6.0|1|0|19 Elmsthorpe Ave
+2147|137x7.1|1|1|20 Elmsthorpe Ave
+1204|93x6.3|1|0|21 Elmsthorpe Ave
+1069|131x8.2|1|0|22 Elmsthorpe Ave
+1052|138x8.3|1|0|23 Elmsthorpe Ave
+1080|126x5.5|1|0|24 Elmsthorpe Ave
+1218|91x5.8|1|0|25 Elmsthorpe Ave
+2146|128x6.0|1|0|26 Elmsthorpe Ave
+2137|114x6.4|1|0|27 Elmsthorpe Ave
+2151|123x5.9|1|0|28 Elmsthorpe Ave
+2144|116x5.7|1|0|29 Elmsthorpe Ave
+1177|100x5.8|1|0|30 Elmsthorpe Ave
+1226|87x7.0|1|0|31 Elmsthorpe Ave
+2680|139x5.7|1|0|32 Elmsthorpe Ave
+1191|97x5.7|1|0|33 Elmsthorpe Ave
+2688|129x5.7|1|0|34 Elmsthorpe Ave
+1203|94x7.3|1|0|35 Elmsthorpe Ave
+798|223x6.5|1|0|44 Elmsthorpe Ave
+1118|114x7.0|1|0|46 Elmsthorpe Ave
+1043|141x6.5|1|0|48 Elmsthorpe Ave
+1119|114x5.9|1|0|50 Elmsthorpe Ave
+998|157x5.6|1|1|52 Elmsthorpe Ave
+1187|97x6.2|1|1|54 Elmsthorpe Ave
+1891|112x5.3|1|0|56 Elmsthorpe Ave
+1217|91x7.1|1|1|58 Elmsthorpe Ave
+1888|112x6.7|1|1|60 Elmsthorpe Ave
+1093|122x6.3|1|0|77 Elmsthorpe Ave
+1153|106x6.4|1|0|79 Elmsthorpe Ave
+1045|141x4.6|1|0|81 Elmsthorpe Ave
+1136|110x5.4|1|0|83 Elmsthorpe Ave
+1047|141x6.7|1|0|85 Elmsthorpe Ave
+1895|147x9.2|1|0|87 Elmsthorpe Ave
+1893|145x8.3|1|0|89 Elmsthorpe Ave
+1894|129x5.4|1|0|91 Elmsthorpe Ave
+1892|150x5.5|1|0|93 Elmsthorpe Ave
+1038|144x7.6|1|1|97 Elmsthorpe Ave
+2708|91x3.7|1|1|99 Elmsthorpe Ave
+1225|88x6.4|1|0|101 Elmsthorpe Ave
+1215|91x5.4|1|0|103 Elmsthorpe Ave
+12378|71x5.3|1|0|9 Elvina Gdns
+12391|63x5.7|1|0|11 Elvina Gdns
+11931|142x7.9|2|0|14 Elvina Gdns; 16 Elvina Gdns; 187E Erskine Ave
+12003|126x6.3|2|0|17 Elvina Gdns; 15 Elvina Gdns
+12381|70x5.8|1|0|19 Elvina Gdns
+11933|142x5.6|2|0|20 Elvina Gdns; 18 Elvina Gdns
+11932|142x6.1|2|0|23 Elvina Gdns; 21 Elvina Gdns
+11935|140x6.6|2|0|24 Elvina Gdns; 22 Elvina Gdns
+11916|148x7.5|2|0|26 Elvina Gdns; 28 Elvina Gdns
+11960|135x5.8|2|0|27 Elvina Gdns; 25 Elvina Gdns
+11952|137x5.8|2|0|29 Elvina Gdns; 31 Elvina Gdns
+11915|148x5.9|2|0|32 Elvina Gdns; 30 Elvina Gdns
+11876|160x4.9|2|0|34 Elvina Gdns; 36 Elvina Gdns
+11937|140x5.9|2|0|35 Elvina Gdns; 33 Elvina Gdns
+11988|130x6.2|2|0|38 Elvina Gdns; 40 Elvina Gdns
+12800|141x5.7|2|0|39 Elvina Gdns; 37 Elvina Gdns
+12801|138x5.7|2|0|43 Elvina Gdns; 41 Elvina Gdns
+12797|129x6.2|2|0|45 Elvina Gdns; 47 Elvina Gdns
+12356|76x9.9|1|1|46 Elvina Gdns
+12798|101x10.8|1|1|48 Elvina Gdns
+12300|86x3.9|1|0|49 Elvina Gdns
+12808|105x7.0|1|0|50 Elvina Gdns
+12324|82x4.0|1|0|51 Elvina Gdns
+12803|103x8.7|1|0|52 Elvina Gdns
+12161|105x5.1|1|0|53 Elvina Gdns
+12025|123x10.4|2|0|67 Elvina Gdns; 65 Elvina Gdns
+12034|121x8.9|2|0|69 Elvina Gdns; 71 Elvina Gdns
+4661|148x8.4|1|0|15 Elwood Blvd
+4650|150x8.6|1|0|17 Elwood Blvd
+5165|100x8.4|1|0|19 Elwood Blvd
+5655|61x5.7|1|0|21 Elwood Blvd
+4989|111x6.8|1|0|23 Elwood Blvd
+4885|119x4.2|1|0|25 Elwood Blvd
+5251|95x4.5|1|1|33 Elwood Blvd
+5130|102x5.5|1|1|35 Elwood Blvd
+4888|119x4.8|1|0|37 Elwood Blvd
+4849|122x6.4|1|0|39 Elwood Blvd
+4899|118x6.1|1|0|41 Elwood Blvd
+4948|114x4.3|1|0|43 Elwood Blvd
+6739|141x6.8|1|0|45 Elwood Blvd
+4957|113x5.3|1|0|47 Elwood Blvd
+5150|101x7.5|1|0|64 Elwood Blvd
+5290|93x7.9|1|0|65 Elwood Blvd
+4756|132x5.8|1|0|66 Elwood Blvd
+5279|93x6.2|1|0|67 Elwood Blvd
+4930|116x6.2|1|0|68 Elwood Blvd
+4853|121x6.5|1|0|69 Elwood Blvd
+5100|104x7.1|1|0|70 Elwood Blvd
+5108|104x6.0|1|0|71 Elwood Blvd
+4834|124x7.3|1|0|72 Elwood Blvd
+4855|121x6.6|1|0|73 Elwood Blvd
+5226|96x6.4|1|0|74 Elwood Blvd
+4938|115x7.8|1|0|76 Elwood Blvd
+5384|88x6.3|1|0|77 Elwood Blvd
+5447|85x6.7|1|0|78 Elwood Blvd
+4839|123x7.2|1|0|79 Elwood Blvd
+5338|90x8.0|1|0|80 Elwood Blvd
+5281|93x7.4|1|1|81 Elwood Blvd
+5459|84x6.2|1|0|82 Elwood Blvd
+5450|85x6.5|1|1|83 Elwood Blvd
+5461|84x6.1|1|0|84 Elwood Blvd
+6786|123x6.7|1|0|85 Elwood Blvd
+5212|97x6.2|1|0|86 Elwood Blvd
+5359|89x6.4|1|0|87 Elwood Blvd
+4800|128x7.5|1|0|88 Elwood Blvd
+5040|108x7.1|1|0|89 Elwood Blvd
+13089|131x2.2|1|0|~140 Erskine Ave
+13657|115x3.6|1|0|~160 Erskine Ave
+12786|113x8.2|1|1|188 Erskine Ave
+12020|124x6.4|2|0|189 Erskine Ave; 191 Erskine Ave; 187 Erskine Ave
+12787|109x8.7|1|1|192 Erskine Ave
+12796|147x6.3|2|1|193 Erskine Ave; 187A Erskine Ave; 195 Erskine Ave
+12788|120x8.6|1|1|194 Erskine Ave
+12792|76x5.6|1|2|197 Erskine Ave
+12802|102x6.7|1|1|199 Erskine Ave
+12793|88x6.0|1|0|201 Erskine Ave
+12791|99x7.7|1|0|203 Erskine Ave
+12779|71x4.5|1|1|204 Erskine Ave
+12319|84x6.8|1|0|205 Erskine Ave
+12772|135x8.6|1|1|206 Erskine Ave
+12328|81x6.4|1|0|207 Erskine Ave
+11997|127x7.9|1|1|208 Erskine Ave
+12190|102x6.7|1|1|210 Erskine Ave
+12354|77x8.7|1|1|212 Erskine Ave
+12307|85x5.8|1|1|213 Erskine Ave
+11882|159x7.1|2|0|215 Erskine Ave; 217 Erskine Ave
+12064|116x7.5|1|1|218 Erskine Ave
+12768|109x6.5|1|1|222 Erskine Ave
+11901|152x6.0|2|0|223 Erskine Ave; 221 Erskine Ave
+12113|110x6.2|1|1|226 Erskine Ave
+12804|136x6.2|2|1|227 Erskine Ave; 225 Erskine Ave
+11993|128x6.5|1|2|228 Erskine Ave
+12364|74x6.3|1|1|229 Erskine Ave
+12774|132x7.2|1|2|230 Erskine Ave
+12777|126x8.8|1|1|234 Erskine Ave
+12063|116x8.0|1|0|236 Erskine Ave
+12298|86x4.3|1|1|237 Erskine Ave
+12108|111x6.8|1|1|238 Erskine Ave
+12182|102x5.0|1|1|239 Erskine Ave
+12358|76x6.7|1|1|241 Erskine Ave
+12773|92x10.2|1|1|242 Erskine Ave
+12232|97x8.1|1|1|243 Erskine Ave
+12767|132x7.8|1|0|244 Erskine Ave
+12111|110x8.0|1|0|245 Erskine Ave
+12166|105x7.5|1|0|246 Erskine Ave
+12012|125x8.4|1|1|247 Erskine Ave
+11961|135x8.1|1|1|249 Erskine Ave
+12178|103x6.4|1|0|251 Erskine Ave
+12292|87x4.8|1|0|254 Erskine Ave
+12087|113x4.2|1|0|255 Erskine Ave
+12281|89x6.3|1|0|256 Erskine Ave
+12216|99x6.7|1|1|257 Erskine Ave
+12123|109x6.3|1|0|258 Erskine Ave
+12094|112x7.7|1|2|259 Erskine Ave
+12068|115x8.3|1|1|260 Erskine Ave
+12048|119x8.0|1|1|261 Erskine Ave
+12133|108x5.9|1|1|262 Erskine Ave
+12060|117x8.1|1|0|263 Erskine Ave
+12344|79x8.5|1|1|264 Erskine Ave
+12156|105x9.9|1|0|265 Erskine Ave
+12227|97x8.7|1|1|266 Erskine Ave
+12310|85x8.6|1|0|267 Erskine Ave
+12302|86x6.8|1|0|268 Erskine Ave
+12284|88x5.1|1|0|269 Erskine Ave
+11895|153x6.7|2|0|270 Erskine Ave; 272 Erskine Ave
+12099|111x8.0|1|0|271 Erskine Ave
+12263|92x6.0|1|0|273 Erskine Ave
+12160|105x6.7|1|0|274 Erskine Ave
+12026|123x8.2|1|1|275 Erskine Ave
+12096|112x7.9|1|0|276 Erskine Ave
+11999|127x9.7|1|1|277 Erskine Ave
+12226|97x5.5|1|0|278 Erskine Ave
+12031|122x9.0|1|0|279 Erskine Ave
+12406|57x5.8|1|1|280 Erskine Ave
+11990|129x8.5|1|0|281 Erskine Ave
+12756|119x8.0|1|0|283 Erskine Ave
+12757|146x7.5|1|0|285 Erskine Ave
+12104|111x7.1|1|0|286 Erskine Ave
+12092|112x7.2|1|0|287 Erskine Ave
+12267|90x9.5|1|0|288 Erskine Ave
+12125|109x7.0|1|0|289 Erskine Ave
+12404|57x6.4|1|1|290 Erskine Ave
+12102|111x7.1|1|0|291 Erskine Ave
+11822|194x7.5|2|0|293 Erskine Ave; 295 Erskine Ave
+12074|115x6.7|1|1|294 Erskine Ave
+12205|100x6.1|1|0|296 Erskine Ave
+11819|196x6.9|2|0|297 Erskine Ave; 299 Erskine Ave
+12005|126x7.9|1|0|298 Erskine Ave
+12028|122x8.3|1|0|300 Erskine Ave
+12036|121x8.5|1|1|302 Erskine Ave
+12035|121x8.1|1|1|304 Erskine Ave
+12385|68x6.2|1|0|1 Fairfield Rd
+12872|198x6.0|2|0|2 Fairfield Rd; 2A Fairfield Rd
+12892|193x7.5|2|0|2B Fairfield Rd; 2C Fairfield Rd
+12261|92x7.5|1|0|3 Fairfield Rd
+12878|148x8.6|1|0|4 Fairfield Rd
+12207|100x6.3|1|1|5 Fairfield Rd
+12255|93x5.3|1|0|6 Fairfield Rd
+12170|104x7.7|1|1|7 Fairfield Rd
+12230|97x5.6|2|0|8 Fairfield Rd; 10 Fairfield Rd
+12139|107x5.7|2|0|12 Fairfield Rd; 14 Fairfield Rd
+12377|71x6.0|1|0|15 Fairfield Rd
+12373|72x6.8|1|1|17 Fairfield Rd
+12884|95x6.9|2|0|18 Fairfield Rd; 16 Fairfield Rd
+12399|59x5.5|1|1|19 Fairfield Rd
+12891|76x5.0|1|0|20 Fairfield Rd
+12887|103x7.2|1|0|21 Fairfield Rd
+12885|73x5.7|1|1|23 Fairfield Rd
+12888|106x4.8|1|1|25 Fairfield Rd
+12250|95x5.1|1|0|26 Fairfield Rd
+12314|84x4.8|1|0|27 Fairfield Rd
+12259|92x5.5|1|0|28 Fairfield Rd
+12880|76x4.9|1|0|29 Fairfield Rd
+12349|78x7.0|1|0|30 Fairfield Rd
+12308|85x5.5|1|0|31 Fairfield Rd
+12881|56x6.7|1|0|32 Fairfield Rd
+12313|84x5.1|1|0|33 Fairfield Rd
+12396|60x6.6|1|0|34 Fairfield Rd
+12388|65x4.7|1|0|35 Fairfield Rd
+12353|78x7.5|1|0|36 Fairfield Rd
+12402|58x8.1|1|0|37 Fairfield Rd
+12311|85x6.2|1|0|38 Fairfield Rd
+12390|64x9.8|1|0|39 Fairfield Rd
+12295|87x5.2|1|0|40 Fairfield Rd
+12395|60x6.7|1|1|41 Fairfield Rd
+12874|107x6.3|1|1|42 Fairfield Rd
+12131|108x9.6|1|1|43 Fairfield Rd
+12403|58x6.0|1|1|44 Fairfield Rd
+12296|87x9.7|1|0|45 Fairfield Rd
+12233|97x5.5|1|0|46 Fairfield Rd
+12900|91x5.6|1|0|47 Fairfield Rd
+12165|105x6.8|1|0|48 Fairfield Rd
+12400|59x5.1|1|0|49 Fairfield Rd
+12882|145x9.2|1|0|50 Fairfield Rd
+12386|67x8.9|1|0|51 Fairfield Rd
+12198|101x7.0|1|0|52 Fairfield Rd
+12371|72x7.1|1|0|53 Fairfield Rd
+12183|102x9.1|1|0|54 Fairfield Rd
+12240|96x6.2|1|1|55 Fairfield Rd
+12346|79x5.2|1|1|57 Fairfield Rd
+12405|57x5.7|1|0|59 Fairfield Rd
+11926|144x8.9|1|0|60 Fairfield Rd
+12401|58x5.2|1|0|61 Fairfield Rd
+12272|89x10.6|1|0|62 Fairfield Rd
+12288|88x7.8|1|0|63 Fairfield Rd
+12301|86x6.5|1|0|64 Fairfield Rd
+12221|98x6.0|2|0|65 Fairfield Rd; 67 Fairfield Rd
+12117|110x5.4|2|0|69 Fairfield Rd; 71 Fairfield Rd
+12127|109x5.4|2|0|73 Fairfield Rd; 75 Fairfield Rd
+12148|107x5.5|1|0|77 Fairfield Rd
+8600|65x5.8|1|0|15 Falcon St
+8334|141x7.1|2|0|17 Falcon St; 19 Falcon St
+8333|141x10.1|2|0|18 Falcon St; 20 Falcon St
+8310|149x6.8|2|0|21 Falcon St; 23 Falcon St
+8268|186x6.2|2|0|27 Falcon St; 29 Falcon St
+8312|149x6.2|2|0|30 Falcon St; 28 Falcon St
+8297|156x6.5|2|0|33 Falcon St; 31 Falcon St
+8478|98x5.1|1|0|34 Falcon St
+8540|81x6.7|1|1|36 Falcon St
+9637|72x6.4|1|0|37 Falcon St
+8576|72x6.8|1|1|38 Falcon St
+9640|164x6.4|2|0|42 Falcon St; 40 Falcon St
+8263|189x5.7|2|0|47 Falcon St; 49 Falcon St
+9635|163x6.2|1|0|50 Falcon St; 52 Falcon St
+8288|163x6.3|2|0|55 Falcon St; 53 Falcon St
+8286|164x6.1|2|0|60 Falcon St; 58 Falcon St
+8314|149x6.2|2|0|61 Falcon St; 59 Falcon St
+8413|116x6.7|1|0|63 Falcon St
+8308|151x6.0|2|0|64 Falcon St; 66 Falcon St
+8306|153x6.6|2|0|67 Falcon St; 65 Falcon St
+8452|106x6.3|1|0|71 Falcon St
+8473|101x7.1|1|0|75 Falcon St
+8293|159x6.6|1|0|76 Falcon St
+9645|158x5.9|1|0|78 Falcon St
+9653|222x6.3|2|0|81 Falcon St; 79 Falcon St
+9638|96x9.0|1|1|84 Falcon St
+9654|176x6.6|2|0|85 Falcon St; 83 Falcon St
+8438|110x7.2|1|1|86 Falcon St
+9657|90x8.1|1|0|87 Falcon St
+8483|96x5.9|1|0|88 Falcon St
+2623|248x4.0|1|0|154 Forest Hill Rd
+2653|184x7.4|1|0|155 Forest Hill Rd
+988|160x7.0|1|0|156 Forest Hill Rd
+2453|164x6.3|1|0|157 Forest Hill Rd
+2414|152x7.0|1|0|158 Forest Hill Rd
+2639|202x3.5|1|0|164 Forest Hill Rd
+2625|243x2.9|1|0|168 Forest Hill Rd
+934|175x6.0|1|0|178 Forest Hill Rd
+13652|166x2.9|3|0|~178 Forest Hill Rd
+964|167x4.1|1|0|179 Forest Hill Rd
+1021|150x7.7|1|0|180 Forest Hill Rd
+925|179x5.6|1|0|182 Forest Hill Rd
+976|164x7.0|2|0|187 Forest Hill Rd; 189 Forest Hill Rd
+929|178x7.5|2|0|189 Forest Hill Rd
+2673|146x6.1|1|0|191 Forest Hill Rd
+2198|196x7.2|2|2|194 Forest Hill Rd
+1126|113x8.5|1|1|197 Forest Hill Rd
+2188|184x6.3|2|2|198 Forest Hill Rd
+975|164x6.3|2|1|200 Forest Hill Rd
+1059|135x8.5|1|0|201 Forest Hill Rd
+2193|134x7.1|1|0|202 Forest Hill Rd
+1046|141x6.2|2|0|204 Forest Hill Rd
+858|202x6.7|1|0|206 Forest Hill Rd
+2189|176x7.4|1|1|207 Forest Hill Rd
+1127|113x7.3|1|0|209 Forest Hill Rd
+1033|146x7.4|1|0|217 Forest Hill Rd
+2627|239x3.3|1|0|222 Forest Hill Rd
+919|181x6.5|1|0|223 Forest Hill Rd
+947|172x7.0|1|0|224 Forest Hill Rd
+818|212x1.2|1|0|225 Forest Hill Rd
+2476|183x5.8|1|0|226 Forest Hill Rd
+2659|177x6.2|1|0|228 Forest Hill Rd
+2637|202x3.0|1|0|230 Forest Hill Rd
+2660|175x3.3|1|0|232 Forest Hill Rd
+1091|123x8.2|1|0|233 Forest Hill Rd
+2678|140x4.3|1|0|236 Forest Hill Rd
+2827|232x4.0|1|0|238 Forest Hill Rd
+829|208x6.8|1|0|239 Forest Hill Rd
+2643|195x2.7|1|0|240 Forest Hill Rd
+2665|164x6.5|1|0|241 Forest Hill Rd
+1110|117x5.4|1|0|242 Forest Hill Rd
+984|161x5.8|1|0|244 Forest Hill Rd
+841|205x6.3|1|0|246 Forest Hill Rd
+2621|252x3.4|1|0|248 Forest Hill Rd
+2481|176x7.1|1|0|252 Forest Hill Rd
+948|171x6.7|1|0|254 Forest Hill Rd
+943|173x6.4|1|0|256 Forest Hill Rd
+937|174x6.4|1|1|257 Forest Hill Rd
+1037|145x7.2|1|0|258 Forest Hill Rd
+837|206x7.4|1|1|259 Forest Hill Rd
+2662|170x6.5|1|0|261 Forest Hill Rd
+1057|136x7.2|1|0|267 Forest Hill Rd
+2820|142x7.0|1|0|269 Forest Hill Rd
+10375|144x5.4|2|0|60 Forman Ave; 58 Forman Ave
+8326|143x5.7|2|0|64 Forman Ave; 62 Forman Ave
+8385|123x7.0|2|0|66 Forman Ave; 68 Forman Ave
+7685|127x5.6|2|0|71 Forman Ave; 73 Forman Ave
+8338|140x5.8|2|0|72 Forman Ave; 70 Forman Ave
+10367|144x6.0|2|0|76 Forman Ave; 74 Forman Ave
+10376|165x7.1|2|0|78 Forman Ave; 80 Forman Ave
+8325|143x9.4|2|0|84 Forman Ave; 82 Forman Ave
+8082|82x6.7|1|0|109 Forman Ave; 293 Belsize Dr
+10262|90x6.7|1|0|110 Forman Ave
+10263|91x9.2|1|1|114 Forman Ave
+10284|73x5.4|1|1|118 Forman Ave
+10289|147x7.6|2|0|122 Forman Ave; 126 Forman Ave
+10012|120x9.7|2|0|138 Forman Ave; 136 Forman Ave
+8311|149x6.7|2|0|142 Forman Ave; 140 Forman Ave
+7634|135x6.3|2|0|143 Forman Ave; 141 Forman Ave
+8467|103x5.2|1|0|144 Forman Ave
+7619|136x7.4|2|0|145 Forman Ave; 147 Forman Ave
+8446|108x6.9|1|0|146 Forman Ave
+7968|96x7.2|1|0|149 Forman Ave
+7451|173x7.0|2|0|151 Forman Ave; 153 Forman Ave
+9996|148x6.0|2|0|161 Forman Ave; 159 Forman Ave
+9998|173x5.8|2|0|163 Forman Ave; 165 Forman Ave
+8393|121x7.0|1|0|174 Forman Ave
+8358|132x6.0|2|0|178 Forman Ave; 176 Forman Ave
+8118|76x4.9|1|0|231 Forman Ave
+8008|92x5.3|1|0|245 Forman Ave
+8135|75x6.2|1|0|246 Forman Ave
+7977|95x7.8|1|0|247 Forman Ave
+8456|105x6.9|1|0|252 Forman Ave
+7961|97x5.9|1|0|285 Forman Ave
+8498|92x7.4|2|0|286 Forman Ave; 288 Forman Ave
+7540|149x9.1|2|0|287 Forman Ave; 289 Forman Ave
+8290|162x7.1|2|0|294 Forman Ave; 292 Forman Ave
+8289|163x7.1|2|0|296 Forman Ave; 298 Forman Ave
+9656|190x6.8|2|0|300 Forman Ave; 302 Forman Ave
+7822|112x6.3|2|0|303 Forman Ave; 305 Forman Ave
+8269|181x7.5|2|0|304 Forman Ave; 308 Forman Ave
+9660|137x6.4|2|1|309 Forman Ave; 311 Forman Ave
+8205|66x7.3|1|1|313 Forman Ave
+9655|202x7.2|2|0|314 Forman Ave; 316 Forman Ave
+7948|98x6.7|1|0|315 Forman Ave
+8272|175x7.4|2|0|318 Forman Ave; 320 Forman Ave
+7995|93x7.6|1|1|319 Forman Ave
+7834|110x6.9|1|1|321 Forman Ave
+8281|168x6.9|2|0|322 Forman Ave; 324 Forman Ave
+7472|164x7.1|2|0|323 Forman Ave; 325 Forman Ave
+8280|168x7.3|2|0|326 Forman Ave; 328 Forman Ave
+7966|96x7.1|1|1|327 Forman Ave
+8388|122x6.9|2|0|330 Forman Ave; 332 Forman Ave
+8181|69x6.6|1|1|331 Forman Ave
+7746|122x8.3|1|0|333 Forman Ave
+7736|123x6.0|1|0|335 Forman Ave
+8384|123x6.5|2|0|336 Forman Ave; 334 Forman Ave
+8340|140x6.0|2|0|338 Forman Ave; 340 Forman Ave
+7897|103x5.0|1|0|339 Forman Ave
+8558|77x7.3|1|0|342 Forman Ave
+8392|121x7.0|1|0|346 Forman Ave
+8339|140x6.3|2|0|10 Forsyth Cres; 8 Forsyth Cres
+8323|144x5.6|2|0|12 Forsyth Cres; 14 Forsyth Cres
+8337|141x6.1|2|0|16 Forsyth Cres; 18 Forsyth Cres
+8354|134x9.9|2|0|20 Forsyth Cres; 22 Forsyth Cres
+8352|135x6.0|2|0|26 Forsyth Cres; 24 Forsyth Cres
+10358|145x6.2|2|0|34 Forsyth Cres; 32 Forsyth Cres
+9350|131x6.2|2|0|6 Forsyth Rd; 8 Forsyth Rd
+9364|125x5.7|2|0|12 Forsyth Rd; 10 Forsyth Rd
+9352|130x5.5|2|0|14 Forsyth Rd; 16 Forsyth Rd
+9342|134x4.9|2|1|15 Forsyth Rd; 17 Forsyth Rd
+12637|101x6.4|1|0|3 Georgian Crt
+13186|101x4.1|1|0|4 Georgian Crt
+12636|102x4.7|1|0|5 Georgian Crt
+12645|98x3.7|1|0|6 Georgian Crt
+12688|72x8.0|1|0|7 Georgian Crt
+12683|75x4.6|1|0|8 Georgian Crt
+12664|91x5.9|1|0|9 Georgian Crt
+12682|79x6.3|1|0|10 Georgian Crt
+13190|149x10.1|1|0|11 Georgian Crt
+12674|84x5.9|1|0|12 Georgian Crt
+8880|92x8.1|2|1|5 Glebe Rd E
+10187|105x8.7|1|2|7 Glebe Rd E
+8982|73x7.0|1|0|10 Glebe Rd E
+10196|95x5.9|1|0|11 Glebe Rd E
+10189|179x6.1|2|0|17 Glebe Rd E; 15 Glebe Rd E
+10197|94x5.9|1|1|19 Glebe Rd E
+10200|109x6.6|1|1|21 Glebe Rd E
+8942|83x6.3|1|0|23 Glebe Rd E
+10190|110x7.3|1|1|25A Glebe Rd E
+10191|109x7.6|1|2|25B Glebe Rd E
+8866|94x6.8|1|1|27 Glebe Rd E
+8916|86x4.7|2|1|29 Glebe Rd E
+8674|188x7.0|1|1|33 Glebe Rd E; 31 Glebe Rd E
+173|167x7.4|1|0|40 Glebe Rd W; 89 Duplex Ave
+2961|173x6.9|1|0|3 Glencairn Ave
+3004|163x6.0|2|0|4 Glencairn Ave; 2 Glencairn Ave
+2945|179x6.6|2|0|8 Glencairn Ave; 6 Glencairn Ave
+3151|131x9.0|1|0|9 Glencairn Ave
+3365|103x5.7|1|0|11 Glencairn Ave
+2936|182x6.0|2|0|12 Glencairn Ave; 10 Glencairn Ave
+3072|149x8.2|1|0|14 Glencairn Ave
+3233|120x6.1|1|0|16 Glencairn Ave
+3071|150x6.5|1|0|19 Glencairn Ave
+7212|130x7.8|1|0|22 Glencairn Ave
+3136|133x8.3|1|0|24 Glencairn Ave
+3124|136x7.9|1|0|25 Glencairn Ave
+7211|128x7.2|1|1|28 Glencairn Ave
+2877|222x7.3|1|0|29 Glencairn Ave
+7197|108x7.2|1|1|30 Glencairn Ave
+3048|154x7.2|1|0|35 Glencairn Ave
+7208|144x9.0|1|0|40 Glencairn Ave
+2890|213x7.4|1|0|41 Glencairn Ave
+3339|106x6.8|1|1|49 Glencairn Ave
+3364|103x6.7|1|2|51 Glencairn Ave
+3437|85x7.3|1|1|58 Glencairn Ave
+7233|130x8.0|1|0|60 Glencairn Ave
+7229|190x6.4|1|0|64 Glencairn Ave
+3186|127x7.9|1|0|67 Glencairn Ave
+3279|113x5.9|1|0|68 Glencairn Ave
+7225|117x5.9|1|0|70 Glencairn Ave
+7127|132x6.2|1|0|71 Glencairn Ave
+3099|142x7.3|1|0|73 Glencairn Ave
+7227|103x7.5|1|1|77 Glencairn Ave
+2992|166x7.5|1|0|78 Glencairn Ave
+3150|131x6.8|1|0|79 Glencairn Ave
+7124|141x7.8|1|1|81 Glencairn Ave
+3203|124x6.8|1|1|83 Glencairn Ave
+2897|204x5.8|1|0|84 Glencairn Ave
+3290|112x8.1|1|1|86 Glencairn Ave
+3051|154x7.0|1|0|87 Glencairn Ave
+3141|132x9.5|1|0|91 Glencairn Ave
+3250|117x7.9|1|1|92 Glencairn Ave
+3112|139x7.0|1|0|93 Glencairn Ave
+3366|102x6.4|1|1|95 Glencairn Ave
+3248|117x7.3|1|1|98 Glencairn Ave
+3353|104x8.6|1|1|100 Glencairn Ave
+3413|91x6.4|1|0|106 Glencairn Ave
+3294|111x5.6|1|0|108 Glencairn Ave
+7089|140x8.0|1|1|110 Glencairn Ave
+3349|105x6.8|1|0|111 Glencairn Ave
+7099|137x8.0|1|1|112 Glencairn Ave
+3122|136x7.1|1|0|114 Glencairn Ave
+3143|132x6.8|1|0|116 Glencairn Ave
+7090|183x6.8|1|0|117 Glencairn Ave
+13596|94x4.9|1|0|~117 Glencairn Ave
+3003|164x7.0|1|0|120 Glencairn Ave
+2982|168x6.3|1|0|127 Glencairn Ave
+3107|140x8.3|1|1|128 Glencairn Ave
+2928|184x6.7|1|0|135 Glencairn Ave
+2939|181x6.8|1|0|148 Glencairn Ave
+3175|128x8.7|1|0|149 Glencairn Ave
+2919|189x7.2|1|0|153 Glencairn Ave
+7054|138x6.9|1|0|158 Glencairn Ave
+3559|170x7.3|1|0|175 Glencairn Ave
+7060|160x6.5|1|0|176 Glencairn Ave
+7057|201x7.4|1|0|177 Glencairn Ave
+7040|160x4.9|1|0|179 Glencairn Ave
+7050|144x7.0|1|0|187 Glencairn Ave
+3592|150x6.4|1|1|192 Glencairn Ave
+3603|145x6.9|1|0|195 Glencairn Ave
+3566|164x7.2|1|0|206 Glencairn Ave
+3565|165x6.3|1|0|207 Glencairn Ave
+3607|144x6.2|1|0|210 Glencairn Ave
+3548|179x5.8|1|0|211 Glencairn Ave
+3523|198x5.9|1|0|215 Glencairn Ave
+7061|182x5.5|1|0|216 Glencairn Ave
+3543|182x6.9|1|0|221 Glencairn Ave
+11511|131x5.9|1|0|11 Glengowan Rd
+11368|210x6.8|1|0|15 Glengowan Rd
+11510|131x5.2|1|0|25 Glengowan Rd
+11418|182x6.5|1|0|18 Glengrove Ave E
+11493|143x8.4|1|0|19 Glengrove Ave E
+11503|134x7.8|1|0|20 Glengrove Ave E
+11465|158x7.1|1|0|41 Glengrove Ave E
+13672|115x3.9|2|0|~41 Glengrove Ave E
+2974|171x7.0|1|1|7 Glengrove Ave W
+3332|106x6.7|1|1|9 Glengrove Ave W
+7213|208x6.8|1|1|10 Glengrove Ave W
+3030|157x5.9|1|0|11 Glengrove Ave W
+7198|142x7.6|1|0|21 Glengrove Ave W
+3343|106x6.4|1|0|~23 Glengrove Ave W
+3206|124x6.5|1|0|27 Glengrove Ave W
+3273|114x6.9|1|0|29 Glengrove Ave W
+3182|127x6.9|1|0|31 Glengrove Ave W
+3285|112x6.1|1|1|32 Glengrove Ave W
+7238|128x9.4|1|0|34 Glengrove Ave W
+2930|183x7.4|1|0|35 Glengrove Ave W
+3163|129x6.7|1|0|36 Glengrove Ave W
+3157|130x7.8|1|1|40 Glengrove Ave W
+3238|119x7.8|1|0|43 Glengrove Ave W
+3210|123x7.8|1|0|47 Glengrove Ave W
+3078|147x7.1|1|0|50 Glengrove Ave W
+3352|104x7.4|1|0|52 Glengrove Ave W
+3376|100x11.4|1|0|53 Glengrove Ave W
+3185|127x7.3|1|0|54 Glengrove Ave W
+3388|97x8.5|1|0|55 Glengrove Ave W
+3257|116x6.6|1|0|56 Glengrove Ave W
+3293|111x6.8|1|1|57 Glengrove Ave W
+2972|171x7.0|1|0|62 Glengrove Ave W
+2955|175x7.1|1|0|65 Glengrove Ave W
+3134|134x6.5|1|1|68 Glengrove Ave W
+3211|123x6.0|1|0|69 Glengrove Ave W
+13591|57x3.8|1|0|~73 Glengrove Ave W
+3101|141x7.1|1|1|74 Glengrove Ave W
+3165|129x6.2|1|1|76 Glengrove Ave W
+13592|110x4.3|1|0|~85 Glengrove Ave W
+3272|114x9.8|1|1|88 Glengrove Ave W
+3159|130x7.4|1|1|89 Glengrove Ave W
+3389|97x6.7|1|1|92 Glengrove Ave W
+3152|131x7.7|1|1|94 Glengrove Ave W
+3138|133x8.1|1|0|100 Glengrove Ave W
+7241|152x6.5|1|0|102 Glengrove Ave W
+3422|89x6.6|1|0|103 Glengrove Ave W
+3204|124x6.3|1|0|104 Glengrove Ave W
+3321|107x11.7|1|1|105 Glengrove Ave W
+3155|130x10.1|1|1|107 Glengrove Ave W
+3058|152x7.3|1|1|111 Glengrove Ave W
+3188|126x7.4|2|0|119 Glengrove Ave W; 121 Glengrove Ave W
+3031|157x7.3|2|1|125 Glengrove Ave W; 123 Glengrove Ave W
+3410|92x7.8|1|1|127 Glengrove Ave W
+3414|91x8.4|1|1|129 Glengrove Ave W
+7106|141x7.6|1|1|133 Glengrove Ave W
+3117|137x6.8|1|0|135 Glengrove Ave W
+3102|141x7.6|1|0|137 Glengrove Ave W
+7112|143x9.2|1|0|143 Glengrove Ave W
+3326|107x8.3|1|0|145 Glengrove Ave W
+7084|138x6.2|1|1|147 Glengrove Ave W
+3300|110x6.5|1|1|149 Glengrove Ave W
+3256|116x9.0|1|1|151 Glengrove Ave W
+3282|113x8.9|1|1|153 Glengrove Ave W
+6969|106x9.1|1|0|171 Glengrove Ave W
+3613|141x7.3|1|0|173 Glengrove Ave W
+6987|172x6.6|1|0|177 Glengrove Ave W
+7006|146x7.7|1|0|179 Glengrove Ave W
+1397|166x6.2|2|0|2 Gormley Ave; 4 Gormley Ave
+1509|121x9.3|1|0|15 Gormley Ave
+2276|101x6.5|1|0|16 Gormley Ave
+1581|100x7.8|1|0|17 Gormley Ave
+1627|86x5.5|1|0|18 Gormley Ave
+1639|78x8.2|1|0|19 Gormley Ave
+1530|114x5.4|2|0|20B Gormley Ave; 20A Gormley Ave
+13640|158x3.0|5|0|~20B Gormley Ave
+2767|117x5.9|1|0|22 Gormley Ave
+1566|104x7.4|1|0|25 Gormley Ave
+2759|129x4.2|2|0|26 Gormley Ave; 24 Gormley Ave
+1554|108x7.7|1|0|27 Gormley Ave
+1391|167x5.9|2|1|30 Gormley Ave; 28 Gormley Ave
+1411|157x5.9|2|2|32 Gormley Ave; 34 Gormley Ave
+1594|96x8.2|1|0|33 Gormley Ave
+1568|103x9.4|1|0|35 Gormley Ave
+1597|96x5.3|1|1|36 Gormley Ave
+1550|109x7.9|1|1|38 Gormley Ave
+1624|87x9.0|1|1|40 Gormley Ave
+2275|126x9.5|1|1|41 Gormley Ave; 39 Gormley Ave
+1537|112x6.3|1|0|42 Gormley Ave
+1359|190x7.4|2|0|43 Gormley Ave
+2760|128x2.3|1|0|46 Gormley Ave
+1631|84x8.2|1|0|47 Gormley Ave
+1629|85x9.4|1|1|48 Gormley Ave
+1607|93x7.1|1|2|50 Gormley Ave
+1385|170x6.4|2|0|51 Gormley Ave; 49 Gormley Ave
+1548|110x8.4|1|1|52 Gormley Ave
+2788|76x6.6|1|0|53 Gormley Ave
+2778|97x4.0|1|0|54 Gormley Ave
+1598|95x7.8|1|1|55 Gormley Ave
+1571|102x8.9|1|0|56 Gormley Ave
+1648|70x8.9|1|1|57 Gormley Ave
+1569|103x7.5|1|0|58 Gormley Ave
+1642|76x11.2|1|1|60 Gormley Ave
+1558|107x10.9|1|1|62 Gormley Ave
+1614|90x5.9|1|1|64 Gormley Ave
+2776|106x4.8|1|1|66 Gormley Ave
+1620|89x9.7|1|0|67 Gormley Ave
+1619|89x7.0|1|0|69 Gormley Ave
+1350|203x6.6|2|0|70 Gormley Ave; 68 Gormley Ave
+1579|101x7.0|1|0|72 Gormley Ave
+1339|213x7.1|2|0|73 Gormley Ave; 71 Gormley Ave
+1345|207x7.3|2|0|75 Gormley Ave; 73A Gormley Ave
+1436|146x8.3|2|0|76 Gormley Ave; 74 Gormley Ave
+1637|80x6.1|1|0|77 Gormley Ave
+1589|96x6.2|1|0|79 Gormley Ave
+1563|105x6.3|1|0|80 Gormley Ave
+1612|91x6.3|1|0|81 Gormley Ave
+1535|112x6.6|1|0|83 Gormley Ave
+1543|110x7.3|1|0|84 Gormley Ave
+1604|94x5.9|1|0|85 Gormley Ave
+1651|64x6.3|1|0|87 Gormley Ave
+10027|126x7.2|1|0|19 Hadley Rd
+8356|133x8.9|2|1|21 Hadley Rd
+13696|106x4.6|1|0|22 Hadley Rd
+8320|145x8.2|1|1|23 Hadley Rd
+10049|110x5.5|1|0|24 Hadley Rd
+10033|138x8.9|1|1|25 Hadley Rd
+10047|125x6.7|1|0|26 Hadley Rd
+10028|122x7.5|1|1|27 Hadley Rd
+10046|186x6.9|2|0|28 Hadley Rd; 30 Hadley Rd
+10038|119x6.9|1|1|29 Hadley Rd
+10040|130x4.3|1|1|31 Hadley Rd
+10045|155x6.8|2|0|32 Hadley Rd; 34 Hadley Rd
+10034|149x4.5|1|1|33 Hadley Rd
+10032|127x5.2|1|1|35 Hadley Rd
+8548|79x7.1|1|1|36 Hadley Rd
+8502|91x7.3|1|0|37 Hadley Rd
+10050|121x6.4|1|1|38 Hadley Rd
+8389|122x4.7|1|0|39 Hadley Rd
+8282|167x6.8|2|0|40 Hadley Rd; 42 Hadley Rd
+8344|137x7.2|2|0|43 Hadley Rd; 41 Hadley Rd
+10044|149x8.9|2|0|44 Hadley Rd; 46 Hadley Rd
+8342|138x7.1|2|0|45 Hadley Rd; 47 Hadley Rd
+8404|118x9.1|3|0|49 Hadley Rd
+8371|127x7.6|1|0|16 Harwood Rd
+10025|98x8.4|1|0|26 Harwood Rd
+10039|91x8.7|1|1|28 Harwood Rd
+10024|96x6.5|1|1|30 Harwood Rd
+8304|153x7.1|2|0|36 Harwood Rd; 38 Harwood Rd
+8537|82x7.2|1|1|40 Harwood Rd
+8588|70x6.5|1|1|42 Harwood Rd
+8305|153x6.4|2|0|46 Harwood Rd; 44 Harwood Rd
+10036|80x6.5|1|0|48 Harwood Rd
+10026|165x7.3|2|0|50 Harwood Rd; 52 Harwood Rd
+8336|141x7.5|2|0|54 Harwood Rd; 56 Harwood Rd
+7115|164x5.0|1|0|2 Heather St
+3160|130x6.4|1|0|3 Heather St
+3359|103x7.5|1|0|4 Heather St
+3320|107x8.4|1|0|6 Heather St
+3348|105x6.4|1|1|7 Heather St
+3324|107x10.4|1|0|8 Heather St

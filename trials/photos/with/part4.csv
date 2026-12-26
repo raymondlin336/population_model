@@ -1,0 +1,42 @@
+id,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,occupied_pct,residents,jobs,confidence,homes_low,homes_high,why,photo
+703,100,0,0,0,0,3,95,7,0,medium,2,5,Large brick house form with two addresses likely split into a few flats,some
+13136,30,65,0,0,5,2,85,3,16,medium,0,4,Two storey corner tavern and barber with probably a couple of upstairs flats,useless
+48,97,0,0,0,3,8,94,13,0,medium,6,12,Three storey brick walk-up with balconies and a for rent sign outside,useful
+4481,96,0,0,0,4,17,94,27,0,medium,11,23,Yellow brick walk-up of three to four storeys with rooftop antennas,useful
+57,97,0,0,0,3,8,94,13,0,medium,6,12,Matching small brick walk-up with curved balconies and a rental sign,useful
+731,100,0,0,0,0,5,94,10,0,medium,3,8,Two storey yellow brick pair that looks like small multiplex flats,some
+10446,95,0,0,0,5,7,95,14,1,medium,6,8,Paired A and B addresses suggest seven townhouses in a brick row,some
+12907,0,0,0,97,3,0,0,0,4,high,0,0,Steep roofed brick Lutheran church with only a few regular staff,useful
+10461,93,0,1,2,4,135,97,155,5,medium,105,165,Named manor of about ten storeys likely holding small seniors rental apartments,useless
+7393,14,78,3,3,2,5,85,9,48,medium,1,10,Two storey shopping strip with an event theatre and some rooms upstairs,useful
+13148,88,6,3,0,3,610,91,940,120,medium,500,740,Very tall condo tower over a bank branch and food shops at transit,useful
+3801,0,0,85,0,15,0,0,0,0,medium,0,0,Old brick office block stands fenced beside demolition so nobody works there,useful
+7104,100,0,0,0,0,1,96,3,0,high,1,1,Large detached house whose 2011 rebuilding permit is long since finished,some
+1914,100,0,0,0,0,1,95,3,0,medium,1,2,Detached brick house on a residential parkway with perhaps a basement flat,some
+2205,100,0,0,0,0,2,95,5,0,high,2,3,Two narrow three storey attached houses sharing one split street number,useless
+10404,38,58,0,0,4,3,85,5,11,medium,1,5,Old two storey storefronts with Pizza Pizza below and flats probably above,useful
+9522,93,1,0,0,6,120,94,195,4,medium,95,150,Eight to ten storey balconied condominium block with fairly roomy units,useful
+7092,100,0,0,0,0,1,96,3,0,high,1,1,Single detached family house on a wealthy street of large homes,useful
+2872,100,0,0,0,0,1,96,4,0,high,1,1,Big stone fronted detached house with built-in garage and one entrance,useful
+10407,0,93,0,0,7,0,0,0,9,high,0,1,Single storey round the clock convenience store with a takeaway counter inside,useful
+2171,100,0,0,0,0,2,94,6,0,medium,1,3,Large pale brick house pair with two addresses near the Beltline Trail,some
+6798,40,55,2,1,2,14,88,23,46,medium,7,20,Two storey main street row of food shops with flats above them,useful
+9580,91,7,0,0,2,150,93,225,38,medium,115,185,Mid-rise balconied apartment tower with restaurants and salons at its base,some
+17,96,0,0,0,4,15,94,22,0,medium,10,21,Old three storey brick walk-up with basement windows and one shared entrance,useful
+12939,80,0,20,0,0,2,90,4,1,low,1,4,Attached two storey houses with a possible small practice at street level,some
+3805,0,93,4,0,3,0,0,0,34,high,0,1,Single storey brick retail strip with clothing cafe and Thai restaurant,useful
+1922,100,0,0,0,0,3,94,7,0,medium,2,5,House sized building with three addresses likely split into separate homes,useless
+13126,0,6,78,3,13,0,0,0,165,high,0,0,Eight storey older office building with clinics law firm and covered parking,useful
+10416,93,0,0,0,7,95,94,155,3,medium,72,120,Eight storey red brick condominium with balconies over a stone base,useful
+709,100,0,0,0,0,3,95,7,0,medium,2,5,Large brick and timbered house pair possibly divided into upper and lower flats,useful
+13054,0,92,3,0,5,0,0,0,38,high,0,1,Two storey neighbourhood grocery with deli bakery and prepared food staff,useful
+9529,96,0,0,0,4,45,94,70,1,medium,32,60,Low apartment block of about four storeys on a street of rentals,useless
+9903,85,9,3,0,3,100,94,165,42,medium,78,130,Seven storey condominium along the block with clinics spa and fitness below,useful
+11317,96,0,0,0,4,62,94,88,2,medium,45,80,Old six storey brick apartment house with window air conditioners throughout,useful
+13082,42,55,0,0,3,3,87,5,14,medium,1,5,Two storey shops with beauty clinic and yogurt bar under upstairs flats,some
+2150,100,0,0,0,0,1,95,3,0,high,1,2,Two storey brick family house with its own drive and front steps,useful
+2210,95,0,0,0,5,58,94,88,2,medium,44,74,Slab apartment building of roughly ten storeys raised on pillars with balconies,useful
+1900,0,0,0,98,2,0,0,0,48,high,0,0,Brick elementary school with its name above the door and childcare likely,useful
+13106,0,9,86,0,5,0,0,0,215,high,0,0,Eight storey office block at Orchard View with Chipotle and Bell below,some
+1898,0,52,45,0,3,0,0,0,30,high,0,0,Two storey CIBC bank branch beside a fertility clinic with no homes,useful
+13183,87,9,2,0,2,165,93,280,60,medium,125,210,Six to seven storey condominium spanning the block over many small shops,useful

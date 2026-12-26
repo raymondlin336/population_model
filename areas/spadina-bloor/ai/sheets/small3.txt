@@ -1,0 +1,714 @@
+id|footprint_m2 x average_height_m, per piece|lots|touching|address (~ = none of its own, this is the nearest)
+6358|127x8.2|1|0|72 Henry St
+10850|59x3.8|1|0|105B Herrick St; 105A Herrick St
+10854|176x2.8|4|0|~105B Herrick St
+8544|94x8.0|1|1|3 Hillsboro Ave
+8541|97x6.7|1|1|7 Hillsboro Ave
+8539|100x5.9|2|1|11 Hillsboro Ave; 9 Hillsboro Ave
+8590|51x7.7|1|2|13 Hillsboro Ave
+8570|78x9.2|1|0|17A Hillsboro Ave; 17 Hillsboro Ave
+8588|60x8.1|1|0|19 Hillsboro Ave
+8459|139x6.2|2|1|21 Hillsboro Ave; 23 Hillsboro Ave
+8543|96x7.5|2|1|25A Hillsboro Ave; 25 Hillsboro Ave
+8535|103x6.4|1|1|27 Hillsboro Ave
+8450|143x10.2|2|2|35 Hillsboro Ave; 33 Hillsboro Ave
+8427|154x7.5|2|1|37 Hillsboro Ave; 39 Hillsboro Ave
+10744|95x11.4|1|2|5R Howland Ave
+10723|215x6.5|2|0|12 Howland Ave; 14 Howland Ave
+9568|126x6.9|1|0|15 Howland Ave
+9624|111x9.0|1|0|32 Howland Ave
+9502|147x10.2|1|0|34 Howland Ave
+9491|150x8.6|1|0|39 Howland Ave
+9563|127x8.7|1|0|43 Howland Ave
+11088|58x4.1|1|0|~43 Howland Ave
+9307|221x7.1|2|0|59 Howland Ave; 57 Howland Ave
+10725|159x7.1|1|0|77 Howland Ave
+9615|113x7.6|1|1|79 Howland Ave
+9590|122x9.0|1|0|134 Howland Ave
+10694|135x8.8|1|0|134R Howland Ave; 130 Howland Ave
+11080|152x2.4|3|0|~135 Howland Ave
+10703|128x10.5|1|1|152 Howland Ave
+9646|107x7.7|1|0|160 Howland Ave
+9693|94x9.2|1|0|161 Howland Ave
+10681|92x9.3|1|1|162 Howland Ave
+9683|96x8.6|1|2|164 Howland Ave
+9545|133x8.9|2|1|165 Howland Ave; 163 Howland Ave
+10687|131x7.0|1|1|166 Howland Ave
+9553|131x8.9|2|1|167 Howland Ave; 169 Howland Ave
+9494|149x10.3|2|1|171 Howland Ave; 173 Howland Ave
+9521|139x8.5|2|0|172 Howland Ave; 174 Howland Ave
+9528|138x7.0|1|1|175 Howland Ave
+9672|100x7.5|1|0|176 Howland Ave
+9638|109x7.2|1|1|178 Howland Ave
+9611|115x6.2|1|0|179 Howland Ave
+9609|115x8.6|2|0|181 Howland Ave; 183 Howland Ave
+11071|51x3.9|1|0|~181 Howland Ave
+9669|100x8.6|1|0|185 Howland Ave
+9532|136x8.0|3|0|187 Howland Ave; 189 Howland Ave
+9475|155x7.4|1|0|190 Howland Ave
+9706|86x10.1|1|1|191 Howland Ave
+10667|99x8.5|1|2|193 Howland Ave
+9668|100x7.5|1|1|194 Howland Ave
+9711|84x9.0|1|2|196 Howland Ave
+9682|97x7.3|1|1|205 Howland Ave
+9652|106x5.5|1|0|207 Howland Ave
+9698|90x6.9|1|0|209 Howland Ave
+9681|97x7.7|1|1|210 Howland Ave
+10674|130x6.7|1|1|212 Howland Ave
+9589|122x7.2|1|0|214 Howland Ave
+10666|182x6.2|2|2|215 Howland Ave; 213 Howland Ave
+9608|116x7.3|2|0|216 Howland Ave
+10656|83x6.4|1|1|217 Howland Ave
+9622|112x8.8|1|1|219 Howland Ave
+9663|103x9.7|1|0|220 Howland Ave
+9716|81x8.9|1|1|221 Howland Ave
+9518|140x9.0|2|1|223 Howland Ave; 225 Howland Ave
+9671|100x8.4|1|1|224 Howland Ave
+9543|134x6.3|1|1|226 Howland Ave
+11065|207x4.8|4|0|~226 Howland Ave
+9430|167x7.2|2|1|227 Howland Ave; 229 Howland Ave
+9699|90x5.2|1|0|244 Howland Ave
+9700|89x4.5|1|0|248 Howland Ave
+10668|138x7.9|2|1|251B Howland Ave; 251A Howland Ave
+9631|110x8.8|1|1|254 Howland Ave
+9496|149x7.1|2|1|255 Howland Ave; 253 Howland Ave
+9508|145x6.2|2|1|257 Howland Ave; 259 Howland Ave
+10673|132x9.8|2|1|258 Howland Ave; 256 Howland Ave
+9623|111x6.7|2|0|262 Howland Ave; 264 Howland Ave
+9509|144x6.5|2|1|263 Howland Ave; 261 Howland Ave; 371 Dupont St
+9398|176x5.2|3|1|265 Howland Ave; 267 Howland Ave
+8191|61x7.7|1|1|325 Howland Ave
+10065|127x7.0|2|1|326 Howland Ave; 326A Howland Ave; 328 Howland Ave
+8165|80x4.8|1|1|327 Howland Ave
+8151|87x8.0|1|1|329 Howland Ave
+10064|95x7.2|1|1|330 Howland Ave
+10044|79x8.9|1|1|331 Howland Ave
+8129|96x8.1|1|0|332 Howland Ave
+8005|151x7.4|2|0|333 Howland Ave; 335 Howland Ave
+10063|206x7.4|2|0|336 Howland Ave; 334 Howland Ave
+8034|141x7.1|2|1|337 Howland Ave; 339 Howland Ave
+8045|138x6.7|2|2|341 Howland Ave; 343 Howland Ave
+8158|83x5.5|1|0|344 Howland Ave
+8133|94x6.6|1|1|345 Howland Ave
+8180|71x6.6|1|0|346 Howland Ave
+8099|110x6.6|1|0|348 Howland Ave
+10058|208x7.2|2|0|349 Howland Ave; 347 Howland Ave
+8178|72x6.1|1|1|350 Howland Ave
+10055|112x6.9|1|1|351 Howland Ave
+8127|97x7.0|1|1|352 Howland Ave
+8135|93x6.9|1|1|353 Howland Ave
+8155|84x7.2|1|0|355 Howland Ave
+8109|106x6.9|1|0|356 Howland Ave
+8154|85x6.4|1|1|357 Howland Ave
+10067|92x8.5|1|0|358 Howland Ave
+10048|85x7.5|1|2|359 Howland Ave
+8183|70x6.8|1|0|360 Howland Ave
+8152|87x8.5|1|2|361 Howland Ave
+10062|87x9.4|1|0|362 Howland Ave
+8162|81x7.9|1|1|363 Howland Ave
+11047|191x3.5|5|0|~363 Howland Ave
+8186|67x7.4|1|1|365 Howland Ave
+8189|64x6.0|1|1|367 Howland Ave; 369 Howland Ave
+8156|83x6.6|1|0|371 Howland Ave; 373 Howland Ave
+6257|174x5.4|1|1|106 Huron St
+6232|205x5.2|3|0|111 Huron St; 107 Huron St; 109 Huron St
+6270|161x5.2|1|0|125 Huron St
+6320|83x7.0|1|1|138 Huron St
+6316|95x5.9|1|0|154 Huron St
+6285|145x7.9|1|0|156 Huron St
+6287|142x7.9|1|0|168 Huron St
+6307|120x6.0|1|0|173 Huron St
+6306|121x3.8|1|0|175 Huron St
+6242|191x5.7|2|0|176 Huron St; 172 Huron St; 170 Huron St
+6268|162x7.4|1|0|~179 Huron St
+6345|96x9.3|2|1|~179 Huron St
+6346|55x10.3|2|1|179 Huron St
+4847|123x7.0|1|1|354 Huron St
+4842|142x4.7|2|1|356 Huron St; 358 Huron St; 360 Huron St
+11234|90x7.0|2|1|366 Huron St
+11236|113x7.0|1|0|368B Huron St; 368A Huron St
+5433|85x10.2|1|0|~388 Huron St
+4850|99x10.4|2|1|400 Huron St
+4824|217x7.3|3|0|406 Huron St; 404 Huron St; 402 Huron St
+9003|149x7.8|2|0|492 Huron St
+9027|143x7.4|1|0|494 Huron St
+9054|134x9.7|1|0|~500 Huron St
+9142|72x6.7|1|0|503 Huron St
+9129|90x9.0|1|0|505 Huron St
+10557|104x8.1|1|0|526 Huron St
+10535|115x9.7|1|1|550 Huron St
+9043|135x7.8|1|1|552 Huron St
+10546|132x8.0|1|0|554 Huron St
+8885|190x7.4|1|0|569 Huron St
+9118|102x9.4|2|1|575 Huron St
+9115|104x8.6|1|0|577 Huron St
+9042|136x8.3|1|0|589 Huron St
+10536|122x8.2|2|1|590 Huron St
+10538|130x9.9|1|1|592 Huron St
+8852|205x7.3|2|0|593 Huron St; 595 Huron St; 597 Huron St
+10539|136x9.3|1|1|602 Huron St
+9016|145x8.3|1|0|603 Huron St
+9048|135x8.0|1|1|608 Huron St
+9001|150x10.0|1|0|612 Huron St
+11061|58x4.1|1|0|~620 Huron St
+9088|119x9.6|1|2|625 Huron St
+9103|111x10.2|1|2|627 Huron St
+9095|115x10.4|1|1|633 Huron St
+9120|98x9.2|1|1|639 Huron St
+9107|109x7.9|1|0|641 Huron St
+11052|122x4.6|3|0|~641 Huron St
+10511|81x9.4|1|1|650 Huron St
+9079|123x8.9|1|0|652 Huron St
+9035|139x8.9|1|0|654 Huron St
+9049|134x9.4|1|0|657 Huron St
+9090|119x9.3|1|0|659 Huron St
+9032|140x6.0|1|0|674 Huron St
+8976|157x6.9|2|1|675 Huron St; 677 Huron St
+11090|89x10.6|1|2|728 Huron St
+11091|90x10.6|1|2|730 Huron St
+10018|130x6.0|1|1|734 Huron St
+7641|179x6.5|2|0|738 Huron St; 736 Huron St
+7680|163x5.5|2|0|740 Huron St; 742 Huron St
+5717|385x3.5|6|2|~3 Irwin Ave
+11241|73x4.5|2|0|43 James Hales Lane; 51 James Hales Lane
+684|72x7.6|1|0|1A Jersey Ave
+660|89x6.8|2|0|2 Jersey Ave; 4 Jersey Ave
+1839|106x6.2|2|0|3 Jersey Ave; 1 Jersey Ave
+685|72x6.5|1|0|6 Jersey Ave
+401|168x4.8|2|0|9 Jersey Ave; 7 Jersey Ave
+1835|220x6.7|3|1|12 Jersey Ave; 10 Jersey Ave; 8 Jersey Ave
+345|183x3.3|2|0|13 Jersey Ave; 11 Jersey Ave
+25|408x4.2|1|0|15R Jersey Ave
+329|188x4.6|2|0|15 Jersey Ave; 17 Jersey Ave
+572|122x5.4|1|0|~15R Jersey Ave
+661|89x3.1|1|0|~15R Jersey Ave
+1840|205x5.1|2|1|16 Jersey Ave; 14 Jersey Ave
+662|89x5.9|1|0|18 Jersey Ave
+571|123x6.1|2|0|23 Jersey Ave; 25 Jersey Ave
+464|153x6.4|2|0|29 Jersey Ave; 27 Jersey Ave
+518|142x5.4|2|0|31 Jersey Ave; 33 Jersey Ave
+390|172x7.5|2|1|45 Jersey Ave; 43 Jersey Ave
+692|62x3.7|1|1|47 Jersey Ave
+683|72x5.4|1|0|49 Jersey Ave
+1838|118x6.6|1|1|53 Jersey Ave
+633|103x4.9|1|2|55 Jersey Ave
+1837|126x5.2|2|1|57 Jersey Ave; 59 Jersey Ave
+637|102x7.0|1|1|59R Jersey Ave; 307 Harbord St
+10902|152x2.7|4|0|66 Jersey Ave
+1741|113x4.6|2|0|107 Jersey Ave; 109 Jersey Ave
+544|135x5.7|2|0|111 Jersey Ave; 113 Jersey Ave
+691|63x6.8|1|1|115 Jersey Ave
+669|86x5.1|1|2|117 Jersey Ave
+695|53x4.7|1|1|119 Jersey Ave
+687|70x4.0|1|1|123 Jersey Ave
+541|136x3.3|2|1|131 Jersey Ave; 129 Jersey Ave
+690|63x7.9|1|0|135 Jersey Ave; 133 Jersey Ave
+538|137x8.3|2|0|143 Jersey Ave; 141B Jersey Ave; 141A Jersey Ave
+9714|82x9.5|1|0|1A Kendal Ave
+9613|115x9.9|1|1|2 Kendal Ave
+9707|86x7.0|1|1|4 Kendal Ave
+9676|98x6.5|1|1|6 Kendal Ave
+10591|144x4.5|1|1|6A Kendal Ave
+9640|109x8.3|1|0|8 Kendal Ave
+9560|129x8.2|1|0|9 Kendal Ave
+9627|111x6.4|1|0|10B Kendal Ave
+9648|107x6.6|2|0|10A Kendal Ave
+11084|123x5.0|1|0|10 Kendal Ave; 397R Brunswick Ave
+10624|155x6.3|1|1|18 Kendal Ave
+9709|85x8.7|1|1|24 Kendal Ave
+9616|113x8.3|1|1|53 Kendal Ave
+10635|88x10.7|1|1|55 Kendal Ave
+10653|216x7.4|1|0|58 Kendal Ave; 140 Bernard Ave
+9549|132x9.5|1|0|60 Kendal Ave
+11067|195x2.4|1|0|~63 Kendal Ave
+9645|107x8.8|1|0|71 Kendal Ave
+9586|122x8.7|1|0|74 Kendal Ave
+9637|109x8.7|1|2|81 Kendal Ave
+9684|96x9.1|1|2|83 Kendal Ave
+9662|103x8.4|1|2|85 Kendal Ave
+9497|149x9.3|1|1|88 Kendal Ave
+9667|101x8.8|1|2|89 Kendal Ave
+9504|146x7.6|1|0|90 Kendal Ave
+9470|155x7.3|1|0|95 Kendal Ave
+9489|151x7.3|1|1|99 Kendal Ave
+10640|100x9.7|1|0|119 Kendal Ave
+9651|106x9.2|1|0|122 Kendal Ave
+9469|155x6.4|1|0|124 Kendal Ave
+11055|83x3.8|2|0|~124 Kendal Ave
+9633|110x6.2|1|0|125 Kendal Ave
+4846|124x6.9|1|0|~6 King's College Rd
+5340|84x4.5|1|0|2 Lennox St
+5381|104x8.0|1|0|4 Lennox St
+5338|86x6.2|1|0|6 Lennox St
+5128|160x5.5|1|1|16 Lennox St; 18 Lennox St
+5375|89x6.8|1|0|20 Lennox St
+533|138x5.9|1|1|28 Lennox St; 32 Lennox St
+1795|201x4.2|3|2|~28 Lennox St
+629|104x8.9|1|0|34 Lennox St; 585 Markham St
+1770|191x6.1|2|0|127 Lennox St; 125 Lennox St
+10840|153x3.0|4|0|~128 Lennox St
+11256|141x4.6|4|0|21 Lewis Family Lane
+6032|97x6.1|1|1|1 Lippincott St
+11288|109x10.4|1|0|2 Lippincott St; 4 Lippincott St
+6028|140x5.1|2|3|3 Lippincott St; 5 Lippincott St
+5901|193x6.7|3|1|6 Lippincott St; 8A Lippincott St; 8 Lippincott St
+5959|118x5.8|1|1|7 Lippincott St
+5881|216x7.4|2|1|62 Lippincott St; 64 Lippincott St
+5986|104x6.7|1|2|66 Lippincott St
+11289|107x10.4|1|2|68 Lippincott St
+11290|127x10.4|1|1|70 Lippincott St
+5295|96x7.2|1|2|87 Lippincott St
+5216|129x6.6|1|0|105 Lippincott St
+5227|123x6.7|1|0|107 Lippincott St
+5242|118x5.0|1|0|109 Lippincott St
+4984|223x5.5|2|1|111 Lippincott St; 113 Lippincott St
+5157|151x7.2|1|2|115 Lippincott St
+5232|121x7.3|2|2|119 Lippincott St; 117 Lippincott St
+5597|144x8.0|2|2|121 Lippincott St; 121 1/2 Lippincott St
+5590|170x7.2|2|2|123 Lippincott St; 125 Lippincott St
+5350|74x6.5|1|1|129 Lippincott St
+5161|150x6.7|3|2|131 Lippincott St; 22 Vankoughnet St; 133 Lippincott St
+5022|207x6.5|3|2|141 Lippincott St; 145 Lippincott St; 143 Lippincott St
+5254|112x8.3|2|2|149 Lippincott St; 147 Lippincott St
+5180|142x6.7|2|2|151 Lippincott St
+5615|190x6.9|3|1|157 Lippincott St; 153 Lippincott St; 155 Lippincott St
+5279|104x7.6|3|1|178 Lippincott St
+11261|118x3.8|3|0|178R Lippincott St
+5302|95x5.3|2|1|181 Lippincott St
+5234|120x7.6|2|2|183 Lippincott St
+5215|129x9.1|3|1|187 Lippincott St; 185 Lippincott St; 189 Lippincott St
+5609|215x7.1|2|2|192 Lippincott St; 188 Lippincott St
+5605|134x7.3|2|2|194 Lippincott St; 196 Lippincott St
+5189|140x6.9|1|1|207 Lippincott St
+5623|129x5.8|1|1|209 Lippincott St
+5090|176x6.6|2|1|210 Lippincott St; 208 Lippincott St
+5066|186x6.6|3|2|212 Lippincott St; 214 Lippincott St
+5265|110x4.6|2|1|216 Lippincott St
+5164|149x8.2|1|1|217 Lippincott St
+5313|92x6.8|1|1|219 Lippincott St
+5084|178x6.9|2|0|221 Lippincott St; 223 Lippincott St
+5283|101x8.2|1|1|222 Lippincott St
+5153|152x7.3|2|2|224 Lippincott St; 226 Lippincott St
+5081|179x6.4|2|0|227 Lippincott St; 225 Lippincott St
+5245|116x5.3|2|1|228 Lippincott St
+5618|94x6.4|1|1|229 Lippincott St
+5353|68x8.2|1|1|232 Lippincott St
+5210|130x8.5|2|2|234 Lippincott St; 236 Lippincott St
+11250|59x5.3|1|0|~234 Lippincott St
+5092|175x6.9|3|2|235 Lippincott St; 231 Lippincott St; 233 Lippincott St
+5165|149x7.4|2|1|237 Lippincott St; 239 Lippincott St
+5058|188x6.3|3|2|240 Lippincott St; 238 Lippincott St
+5172|146x7.7|2|2|242 Lippincott St; 244 Lippincott St
+5299|96x7.9|1|2|246 Lippincott St
+5168|148x9.7|2|1|247 Lippincott St; 247A Lippincott St
+5200|135x7.1|2|2|252 Lippincott St; 254 Lippincott St
+5262|110x6.8|2|2|256 Lippincott St
+5201|135x7.4|2|2|262 Lippincott St; 260 Lippincott St; 258 Lippincott St
+5346|80x7.7|1|0|325 Lippincott St
+5341|84x9.3|1|1|327 Lippincott St
+5380|98x8.4|2|1|329 Lippincott St
+5335|87x8.0|1|0|331 Lippincott St
+5308|94x8.8|1|0|333 Lippincott St
+5328|88x7.0|2|1|335 Lippincott St
+5357|65x7.9|2|1|343 Lippincott St
+5269|108x5.4|2|1|345 Lippincott St; 347 Lippincott St
+5376|147x7.1|2|2|354 Lippincott St; 356 Lippincott St
+5378|160x6.8|2|2|360 Lippincott St; 358 Lippincott St
+5163|149x7.0|2|1|362 Lippincott St; 364 Lippincott St
+11235|76x5.1|2|0|~366 Lippincott St
+5374|138x9.1|2|1|372 Lippincott St; 370 Lippincott St
+5377|135x10.0|2|2|376 Lippincott St; 374 Lippincott St
+5278|104x7.1|1|2|378 Lippincott St
+5382|177x3.7|1|0|386 Lippincott St
+2969|111x9.4|2|1|5 London St; 3 London St
+2934|120x10.4|2|0|6 London St; 4 London St
+2977|109x10.9|2|0|9 London St; 7 London St
+2843|148x9.4|2|0|14 London St; 12 London St
+2875|138x6.3|2|1|19 London St; 17 London St
+2866|140x7.5|2|2|23 London St; 21 London St
+2867|140x8.8|2|1|27 London St; 25 London St
+4376|72x7.1|1|0|40 London St
+4379|64x7.5|1|0|66 London St
+2704|169x7.3|2|0|70 London St; 68 London St
+2567|221x6.9|2|0|75 London St; 77 London St
+11211|94x4.5|2|0|~75 London St
+2967|112x10.5|1|0|91 London St
+9098|113x8.5|1|0|9 Lowther Ave
+10351|148x9.1|1|0|16 Lowther Ave
+10379|143x10.1|1|1|21 Lowther Ave
+9137|81x7.2|1|0|~26 Lowther Ave
+10343|129x8.4|1|0|39 Lowther Ave
+9076|124x10.2|1|0|48 Lowther Ave
+10347|126x10.2|1|1|53 Lowther Ave
+9135|84x8.0|1|1|92 Lowther Ave
+9052|134x6.6|1|0|98 Lowther Ave
+9058|134x10.1|1|1|108 Lowther Ave
+9055|134x10.4|1|1|112 Lowther Ave; 110 Lowther Ave
+11086|84x5.7|1|0|149 Lowther Ave
+9500|148x9.6|1|0|167 Lowther Ave
+10614|111x11.3|1|0|173 Lowther Ave
+9561|129x8.6|1|0|175 Lowther Ave
+10730|211x7.4|1|0|192B Lowther Ave; 192A Lowther Ave; 192 Lowther Ave
+8098|110x6.5|1|0|60 Lyndhurst Ave
+8122|102x6.4|1|0|62 Lyndhurst Ave
+8056|132x7.1|1|1|64 Lyndhurst Ave
+9819|188x6.9|1|0|65 Lyndhurst Ave
+11033|65x4.3|1|0|~65 Lyndhurst Ave
+7946|191x3.9|1|0|1 Lyndhurst Crt
+9898|144x5.8|1|1|2 Lyndhurst Crt
+7968|173x4.7|1|1|3 Lyndhurst Crt
+8025|144x7.5|1|0|4 Lyndhurst Crt
+8013|148x8.4|1|1|5 Lyndhurst Crt
+8117|103x5.6|1|1|6 Lyndhurst Crt
+9899|105x6.1|1|0|7 Lyndhurst Crt
+8114|104x5.2|1|0|8 Lyndhurst Crt
+9853|143x6.0|1|0|9 Lyndhurst Crt; 1A Austin Cres
+7931|207x6.5|1|1|10 Lyndhurst Crt
+7975|169x4.7|1|0|11 Lyndhurst Crt
+7940|196x6.1|1|1|12 Lyndhurst Crt
+7992|159x6.6|1|1|13 Lyndhurst Crt
+8017|146x7.3|1|0|15 Lyndhurst Crt
+9854|157x7.0|2|0|18 Lyndhurst Crt
+9895|192x6.7|2|0|19 Lyndhurst Crt
+9897|135x5.5|1|0|~19 Lyndhurst Crt
+10176|102x10.3|1|2|95 Macpherson Ave
+11041|339x3.4|8|0|~95 Macpherson Ave
+10175|102x8.8|1|2|97 Macpherson Ave
+10178|84x8.2|1|1|113 Macpherson Ave
+8431|153x7.0|2|1|114 Macpherson Ave; 112 Macpherson Ave
+8492|123x8.3|1|1|115 Macpherson Ave
+10173|97x8.4|1|1|121 Macpherson Ave
+8476|132x7.4|2|0|123 Macpherson Ave; 125 Macpherson Ave
+8470|134x7.0|2|0|127 Macpherson Ave; 129 Macpherson Ave
+8563|80x11.6|1|1|131 Macpherson Ave
+8408|162x7.3|2|0|134 Macpherson Ave; 136 Macpherson Ave
+8452|142x9.6|2|2|135 Macpherson Ave; 133 Macpherson Ave
+8422|158x5.4|1|0|138 Macpherson Ave
+8479|130x10.1|2|1|141 Macpherson Ave; 143 Macpherson Ave
+8554|84x7.9|1|1|149 Macpherson Ave
+8549|87x8.1|1|1|151 Macpherson Ave
+8464|137x9.9|2|2|152 Macpherson Ave; 150 Macpherson Ave
+8478|131x9.0|2|2|154 Macpherson Ave; 156 Macpherson Ave
+8550|87x7.5|1|0|157 Macpherson Ave
+11044|208x3.2|6|0|~159 Macpherson Ave
+8481|129x7.0|2|1|160 Macpherson Ave; 158 Macpherson Ave
+10100|123x9.2|2|1|162 Macpherson Ave; 164 Macpherson Ave
+8445|146x8.9|2|2|168 Macpherson Ave; 166 Macpherson Ave
+8456|139x8.9|2|1|169 Macpherson Ave; 167 Macpherson Ave
+8447|144x6.5|2|1|170 Macpherson Ave; 172 Macpherson Ave
+10099|149x8.9|3|1|171 Macpherson Ave; 173 Macpherson Ave
+8524|110x8.3|2|2|182 Macpherson Ave; 184 Macpherson Ave
+8328|216x6.8|3|2|202 Macpherson Ave; 204 Macpherson Ave; 206 Macpherson Ave
+8454|141x7.6|2|2|208 Macpherson Ave; 210 Macpherson Ave
+8220|146x10.4|2|1|214 Macpherson Ave; 212 Macpherson Ave
+7745|140x7.7|1|0|228 Macpherson Ave
+10011|93x7.7|1|1|231 Macpherson Ave
+8213|81x7.8|1|1|233 Macpherson Ave
+7793|120x7.2|1|1|238 Macpherson Ave
+7744|141x7.2|2|1|240 Macpherson Ave; 242 Macpherson Ave
+7605|188x7.1|2|0|254 Macpherson Ave; 252 Macpherson Ave
+10010|138x8.5|2|1|276 Macpherson Ave; 278 Macpherson Ave
+8212|134x7.9|1|0|283 Macpherson Ave; 285 Macpherson Ave
+8215|62x3.7|1|0|365 Macpherson Ave
+10019|145x6.9|2|0|486 Macpherson Ave; 196 Spadina Rd; 198 Spadina Rd
+10577|93x6.1|1|0|33 Madison Ave
+9066|129x6.4|2|0|35 Madison Ave
+9083|121x3.4|2|0|~41 Madison Ave
+9114|104x4.7|1|0|41 Madison Ave
+9026|143x9.4|1|1|50 Madison Ave
+9021|144x9.6|1|1|62 Madison Ave
+11081|119x5.0|1|0|68 Madison Ave
+11077|76x4.6|1|0|~80 Madison Ave
+9080|122x10.2|1|2|92 Madison Ave
+11070|86x3.7|2|0|~106 Madison Ave
+9009|148x9.9|1|0|110 Madison Ave
+9119|101x6.0|1|1|143 Madison Ave
+8868|198x7.2|1|0|152 Madison Ave
+8841|209x7.3|1|0|162 Madison Ave
+9038|138x9.6|1|0|164 Madison Ave
+9105|109x10.9|1|0|165 Madison Ave
+9085|120x9.0|1|2|170 Madison Ave
+9086|120x8.6|1|1|172 Madison Ave
+9111|105x7.0|1|0|179 Madison Ave
+8880|193x7.1|2|0|181 Madison Ave; 183 Madison Ave
+8809|221x6.9|2|0|182 Madison Ave; 184 Madison Ave
+8997|150x7.0|1|0|189A Madison Ave; 189 Madison Ave
+8869|198x6.9|1|0|193 Madison Ave
+9113|105x9.3|1|0|195 Madison Ave
+11053|69x4.6|1|0|~195 Madison Ave
+9102|112x8.2|1|1|203 Madison Ave
+7847|87x7.0|1|0|~385 Madison Ave
+5560|186x7.5|2|1|7 Major St; 5 Major St
+5568|91x7.4|1|1|9 Major St
+5563|200x6.1|2|0|15 Major St; 17 Major St
+5572|116x7.9|1|0|~38 Major St
+5260|111x9.0|1|0|56 Major St
+5217|129x7.7|2|0|58 Major St
+5558|105x8.2|2|1|60 Major St
+5544|108x8.0|2|0|77 Major St
+5554|101x7.8|2|0|82 Major St
+5285|100x7.5|2|1|91 Major St
+5072|184x6.7|3|2|99 Major St; 101 Major St; 97 Major St
+5263|110x5.9|2|1|105 Major St; 103 Major St
+5152|152x6.8|1|0|108 Major St
+5314|92x7.0|2|2|111 Major St
+5325|90x7.1|1|1|112 Major St
+5342|83x7.4|2|2|113 Major St
+5296|96x6.7|2|1|115 Major St
+5294|97x6.7|2|1|117 Major St
+5275|106x6.9|1|2|125 Major St
+5166|148x6.1|2|0|133 Major St; 135 Major St
+5151|153x6.9|2|0|139 Major St; 137 Major St
+5088|176x6.5|2|0|143 Major St; 141 Major St
+5317|91x6.9|1|1|145 Major St
+5109|166x7.1|2|1|147 Major St; 149 Major St
+5259|111x8.1|2|0|150 Major St; 148 Major St
+5638|83x9.1|1|0|152 Major St
+5104|169x7.1|2|1|157 Major St; 155 Major St
+5537|90x7.3|1|1|159 Major St
+5532|87x10.3|2|2|171 Major St
+5298|96x5.4|1|0|177 Major St
+5160|150x6.7|2|0|181A Major St; 181 Major St
+5324|90x7.3|1|2|184 Major St
+5323|90x6.5|1|2|190 Major St
+5080|180x3.9|3|1|192 Major St; 194 Major St
+5181|142x5.3|1|1|196 Major St
+5221|127x8.0|2|1|198 Major St; 200 Major St
+5401|109x7.6|1|1|210 Major St
+5203|132x7.6|2|2|212 Major St
+5402|114x5.9|2|1|213 Major St
+5406|95x9.9|1|2|214 Major St
+5148|153x7.4|2|1|229 Major St; 227 Major St
+5417|161x7.3|2|1|243 Major St; 245 Major St
+5211|130x8.9|1|1|248 Major St
+5193|138x8.2|2|1|269 Major St; 267 Major St
+5349|75x7.3|2|1|271 Major St
+5271|108x7.5|1|1|278 Major St
+5416|168x6.9|2|1|283 Major St; 285 Major St
+628|104x6.1|1|1|370 Manning Ave
+581|119x7.8|1|1|378 Manning Ave
+501|147x8.3|1|2|380 Manning Ave
+215|212x7.4|2|1|384 Manning Ave; 382 Manning Ave
+10955|187x2.8|3|0|388H Manning Ave; 388J Manning Ave
+646|97x8.5|1|2|389 Manning Ave
+1876|127x6.7|1|1|391 Manning Ave
+10954|212x3.3|4|0|~391 Manning Ave
+180|221x5.9|2|0|392 Manning Ave; 390 Manning Ave
+422|163x6.1|2|0|394 Manning Ave; 396 Manning Ave
+10945|204x3.2|4|0|~397 Manning Ave
+603|113x6.2|1|0|398 Manning Ave
+404|167x6.2|2|0|402 Manning Ave; 400 Manning Ave
+578|120x8.8|2|1|412 Manning Ave; 410 Manning Ave
+482|150x4.6|1|1|414 Manning Ave
+529|140x7.9|1|2|435 Manning Ave
+627|104x10.2|1|0|445 Manning Ave
+222|208x7.5|2|0|459 Manning Ave; 461 Manning Ave
+638|101x8.6|1|0|~481 Manning Ave
+584|118x7.3|1|1|490 Manning Ave
+305|192x6.2|2|0|491 Manning Ave; 489 Manning Ave
+618|108x6.7|1|1|496 Manning Ave
+1822|148x7.7|2|0|498 Manning Ave; 500 Manning Ave
+500|147x9.9|2|1|499 Manning Ave; 497 Manning Ave
+1829|100x8.9|1|0|502 Manning Ave
+10898|167x2.9|4|0|~502 Manning Ave
+554|132x7.3|2|2|505 Manning Ave
+1830|123x8.6|2|0|506 Manning Ave; 504 Manning Ave
+364|179x6.2|2|0|510 Manning Ave; 508 Manning Ave
+249|202x6.0|2|0|514 Manning Ave; 512 Manning Ave
+394|170x7.5|2|1|515 Manning Ave; 513 Manning Ave
+1824|215x5.7|2|1|522 Manning Ave; 520 Manning Ave
+281|197x6.1|2|0|524 Manning Ave; 526 Manning Ave
+10879|301x3.1|6|0|~530 Manning Ave
+393|170x6.4|2|0|531 Manning Ave; 529 Manning Ave
+1833|207x5.9|2|1|532 Manning Ave; 534 Manning Ave
+282|197x5.7|2|0|542 Manning Ave; 544 Manning Ave
+354|181x5.7|2|0|548 Manning Ave; 546 Manning Ave
+234|206x6.2|2|0|550 Manning Ave; 552 Manning Ave
+10868|209x3.3|5|0|~560 Manning Ave
+609|112x5.7|1|0|568 Manning Ave
+1742|72x6.8|1|1|572 Manning Ave
+693|60x5.5|1|1|574 Manning Ave
+681|74x7.8|1|1|576 Manning Ave
+667|87x6.8|1|1|578 Manning Ave
+658|90x6.6|1|1|580 Manning Ave
+290|195x7.3|2|1|582 Manning Ave; 584 Manning Ave
+197|216x6.2|2|0|588 Manning Ave; 586 Manning Ave
+1744|77x7.3|1|0|590 Manning Ave
+694|57x7.8|1|0|596 Manning Ave
+289|195x7.3|2|0|606 Manning Ave; 608 Manning Ave
+380|175x6.2|2|0|610 Manning Ave; 612 Manning Ave
+1774|149x7.3 + 58x2.6|1|0|611 Manning Ave; 615 Manning Ave
+549|134x6.3|2|0|619 Manning Ave; 617 Manning Ave
+1771|170x5.5|2|0|621 Manning Ave; 619A Manning Ave
+267|199x7.1|2|0|624 Manning Ave; 622 Manning Ave
+265|200x7.1|2|1|628 Manning Ave; 626 Manning Ave
+203|215x7.2|2|2|630 Manning Ave; 632 Manning Ave
+10839|378x2.8|10|0|~641 Manning Ave
+10841|264x3.0|5|0|~644 Manning Ave
+1775|194x7.2|2|0|657 Manning Ave; 659 Manning Ave
+4425|112x4.5|2|2|~666 Manning Ave
+2779|159x6.2|2|0|667 Manning Ave; 665 Manning Ave
+4417|87x7.0|1|1|670 Manning Ave
+4418|180x6.6|2|2|672A Manning Ave; 672 Manning Ave
+4419|70x6.5|1|1|674 Manning Ave
+3193|65x8.4|1|1|676 Manning Ave
+3010|102x7.9|1|2|678 Manning Ave
+2572|219x7.5|2|1|680 Manning Ave; 682 Manning Ave
+3181|68x7.7|1|2|686 Manning Ave
+4411|191x7.2|3|1|687 Manning Ave; 685 Manning Ave
+2736|164x6.7|3|1|694 Manning Ave; 692 Manning Ave
+2854|145x6.8|2|0|696 Manning Ave; 698 Manning Ave
+3041|96x8.3|1|2|705 Manning Ave
+2993|106x10.3|1|2|707 Manning Ave
+4414|216x7.4|2|0|710 Manning Ave; 712 Manning Ave
+2577|213x6.1|2|0|722 Manning Ave; 724 Manning Ave
+2912|125x8.5|2|1|723 Manning Ave; 725 Manning Ave
+2998|105x8.9|1|0|726 Manning Ave
+11209|168x3.5|3|0|~734 Manning Ave
+2917|124x6.6|1|0|735A Manning Ave
+2954|114x6.7|1|1|735 Manning Ave
+2900|132x7.6|1|1|738 Manning Ave
+2902|131x7.8|2|1|739 Manning Ave; 737 Manning Ave
+11202|264x3.2|5|0|~739 Manning Ave
+3104|85x7.4|1|1|740 Manning Ave
+3028|99x8.0|2|1|741 Manning Ave; 743 Manning Ave
+2574|216x7.1|2|1|744 Manning Ave; 746 Manning Ave
+2973|110x7.5|2|1|745 Manning Ave; 747 Manning Ave
+3144|79x7.0|1|2|748 Manning Ave
+3191|66x6.6|1|2|749 Manning Ave
+3055|94x7.8|1|1|750 Manning Ave
+3173|71x6.5|1|1|751 Manning Ave
+2942|118x9.1|2|0|755 Manning Ave; 753 Manning Ave
+4374|100x6.3|1|0|769 Manning Ave
+11182|59x4.6|1|0|~769 Manning Ave
+3105|85x4.9|2|0|770 Manning Ave; 772 Manning Ave
+4369|143x7.1|2|2|777 Manning Ave; 779 Manning Ave
+2922|123x7.2|1|0|778 Manning Ave
+2903|131x7.4|2|1|781 Manning Ave; 783 Manning Ave
+2616|190x6.4|2|0|784 Manning Ave; 782 Manning Ave
+3175|71x7.0|1|0|785 Manning Ave
+4437|175x6.3|2|0|786 Manning Ave; 788 Manning Ave
+3168|72x6.9|1|0|787 Manning Ave
+2983|108x6.6|1|0|790 Manning Ave
+2691|172x6.4|2|0|792 Manning Ave; 792A Manning Ave
+2775|159x6.5|2|1|793 Manning Ave; 793A Manning Ave
+2637|185x6.4|2|0|794 Manning Ave; 796 Manning Ave
+4373|124x8.1|2|0|795B Manning Ave; 795A Manning Ave
+4370|122x8.0|2|0|797 Manning Ave; 799 Manning Ave
+2987|107x6.0|1|0|798 Manning Ave; 800 Manning Ave
+2584|209x6.8|3|0|804 Manning Ave; 802 Manning Ave
+2766|160x6.6|2|0|816 Manning Ave; 818 Manning Ave
+2929|122x5.3|1|1|820 Manning Ave
+4458|108x7.8|1|2|822 Manning Ave
+2981|108x6.7|1|1|824 Manning Ave
+4464|119x8.4|2|0|826 Manning Ave
+2928|122x8.5|2|1|832 Manning Ave; 828 Manning Ave; 830 Manning Ave
+2661|177x7.0|2|1|833 Manning Ave; 831 Manning Ave
+3127|82x7.1|1|2|834 Manning Ave
+2908|126x6.6|2|1|836 Manning Ave
+2617|190x6.9|2|0|839 Manning Ave; 841 Manning Ave
+3194|65x8.9|1|0|842 Manning Ave
+4349|127x7.3|2|1|843 Manning Ave; 845 Manning Ave
+2708|169x7.4|2|1|844 Manning Ave; 846 Manning Ave
+2780|159x7.1|2|1|849 Manning Ave; 847 Manning Ave
+4468|179x6.8|2|0|852 Manning Ave; 854 Manning Ave
+4451|174x6.7|2|0|858 Manning Ave; 856 Manning Ave
+11155|446x3.3|11|0|~858 Manning Ave
+2838|149x6.5|2|0|860 Manning Ave; 862 Manning Ave
+2892|134x7.5|2|0|864 Manning Ave; 866 Manning Ave
+3113|84x7.1|1|0|868 Manning Ave
+4453|83x7.3|1|1|870 Manning Ave
+2829|151x6.7|2|0|871 Manning Ave; 873 Manning Ave; 49 Yarmouth Gdns
+4465|146x7.6|1|1|872 Manning Ave; 872A Manning Ave
+4449|208x6.1|2|2|886 Manning Ave; 884 Manning Ave
+3164|74x7.1|1|2|888 Manning Ave
+3187|67x7.0|1|1|890 Manning Ave
+2796|157x6.8|2|0|892 Manning Ave; 894 Manning Ave
+2666|177x7.0|2|0|896 Manning Ave; 898 Manning Ave
+11135|243x4.1|6|0|~896 Manning Ave
+2978|109x8.2|2|1|899 Manning Ave; 897 Manning Ave
+2992|106x7.4|1|0|900 Manning Ave
+3170|71x8.1|1|0|902 Manning Ave
+2925|122x9.5|2|2|903 Manning Ave; 901 Manning Ave
+3046|95x7.2|1|0|904 Manning Ave
+2990|107x7.4|2|1|905 Manning Ave; 907 Manning Ave
+3128|82x7.0|1|1|906 Manning Ave
+2774|160x6.2|2|1|910 Manning Ave; 908 Manning Ave
+2955|114x7.2|2|0|911 Manning Ave; 909 Manning Ave
+3070|92x6.5|1|1|912 Manning Ave
+2974|110x7.3|1|1|913 Manning Ave
+3050|95x6.2|1|1|914 Manning Ave
+2976|110x7.1|1|2|915 Manning Ave
+3004|103x6.5|1|1|916 Manning Ave
+11129|163x4.7|3|0|~916 Manning Ave
+3034|97x5.8|1|1|918 Manning Ave
+3132|81x6.3|1|0|920 Manning Ave
+3045|95x7.1|1|1|922 Manning Ave
+3161|74x7.1|1|1|924 Manning Ave
+11127|200x3.3|4|0|~924 Manning Ave
+2995|106x6.3|1|1|925 Manning Ave
+2996|106x6.9|1|1|926 Manning Ave
+3023|100x7.5|1|2|928 Manning Ave
+3073|91x8.2|1|1|929 Manning Ave
+1423|193x7.1|2|0|234 Markham St; 236 Markham St
+10982|359x3.0|9|0|~238 Markham St
+10980|156x2.3|5|0|~245 Markham St
+1475|169x7.0|2|0|246 Markham St; 248 Markham St
+1492|160x6.9|2|0|250 Markham St; 252 Markham St
+10977|199x2.8|5|0|~251 Markham St
+1413|196x5.6|2|0|256 Markham St; 254 Markham St
+1473|172x6.9|2|0|260 Markham St; 258 Markham St
+1571|111x6.9|1|1|261 Markham St
+1439|189x6.8|2|1|263 Markham St; 265 Markham St
+10975|284x2.9|7|0|~263 Markham St
+1457|180x6.9|2|0|264 Markham St; 262 Markham St
+1385|210x7.3|2|0|266 Markham St; 268 Markham St
+1448|185x7.4|2|0|267 Markham St; 269 Markham St
+1435|190x6.3|2|0|272 Markham St; 270 Markham St
+1421|194x6.6|2|0|273 Markham St; 271 Markham St
+1434|190x7.4|2|0|274 Markham St; 276 Markham St
+1459|178x6.4|2|0|275 Markham St; 277 Markham St
+1464|175x7.2|2|1|279 Markham St; 281 Markham St
+1915|169x6.7|2|2|283 Markham St; 283A Markham St
+1437|189x6.7|2|2|286 Markham St; 288 Markham St
+1500|155x6.5|1|2|287 Markham St; 285 Markham St
+1378|213x6.4|2|2|290 Markham St; 292 Markham St
+1458|179x7.5|2|1|291A Markham St; 291 Markham St
+1916|178x7.4|2|2|295 Markham St; 293 Markham St
+10968|146x4.0|4|0|~295 Markham St
+1392|207x7.3|2|2|296 Markham St; 294 Markham St
+1424|193x6.3|2|1|299 Markham St; 297 Markham St
+338|186x6.6|2|0|313 Markham St; 311 Markham St
+553|132x9.4|1|0|320 Markham St
+498|147x6.7|1|0|323A Markham St; 323 Markham St
+649|97x6.2|1|0|338 Markham St
+1906|128x7.9|1|1|342 Markham St
+671|85x7.5|1|1|344 Markham St
+531|139x7.2|1|0|346 Markham St
+673|84x8.7|1|1|348 Markham St
+617|108x8.5|1|2|350 Markham St
+328|189x7.0|2|1|352 Markham St; 354 Markham St
+586|118x9.3|1|1|369 Markham St
+10912|169x3.0|3|0|~369 Markham St
+10909|61x3.6|2|0|~371 Markham St
+537|137x9.4|1|0|372 Markham St
+513|143x7.5|1|0|401 Markham St
+10889|59x4.6|2|0|~414 Markham St
+10875|120x4.6|1|0|~419 Markham St
+173|224x6.4|2|0|422 Markham St; 424 Markham St
+492|148x8.8|1|1|442 Markham St
+634|103x7.4|1|1|460 Markham St
+639|101x6.2|1|1|462 Markham St
+1798|220x7.4|2|0|476 Markham St; 474 Markham St
+616|108x9.3|1|1|486 Markham St
+568|126x9.6|1|0|511 Markham St
+604|113x7.7|1|0|513 Markham St
+175|223x6.6|2|0|515 Markham St; 517 Markham St
+570|125x8.8|1|0|516 Markham St
+624|105x9.6|2|1|518 Markham St
+644|99x7.8|1|0|519 Markham St
+664|88x8.8|2|2|520 Markham St
+10846|167x4.3|4|0|~527 Markham St
+517|142x8.2|1|1|537 Markham St
+10842|170x2.8|4|0|~541 Markham St
+10836|158x3.0|4|0|~555 Markham St

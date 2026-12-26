@@ -1,0 +1,714 @@
+id|footprint_m2 x average_height_m, per piece|lots|touching|address (~ = none of its own, this is the nearest)
+532|138x8.2|1|0|591 Markham St
+2532|269x3.7|1|0|655 Markham St
+4711|49x4.9|1|0|~659 Markham St
+2889|135x7.9|2|1|713 Markham St; 711 Markham St
+4389|79x9.1|1|2|721 Markham St
+3177|70x6.5|2|2|723 Markham St
+3051|95x9.5|1|1|750 Markham St
+2911|126x8.6|1|1|752 Markham St
+2984|108x7.1|1|0|756 Markham St
+2910|126x6.6|1|1|758 Markham St
+4361|215x6.8|3|1|766 Markham St; 764 Markham St; 762 Markham St
+2876|138x9.4|2|2|782 Markham St; 784 Markham St
+2862|141x7.8|2|1|786 Markham St; 788 Markham St
+2613|192x6.2|2|0|790 Markham St; 792 Markham St
+10104|132x9.4|2|0|111 Marlborough Ave; 109 Marlborough Ave
+8500|120x8.7|2|0|115 Marlborough Ave; 113 Marlborough Ave
+10103|46x8.2|1|2|125 Marlborough Ave
+8498|121x6.1|2|2|129 Marlborough Ave; 127 Marlborough Ave
+8426|156x7.4|3|1|135 Marlborough Ave; 133 Marlborough Ave; 131 Marlborough Ave
+8221|124x8.2|2|1|139 Marlborough Pl; 137 Marlborough Pl
+7815|109x8.0|1|0|4 Mc Master Ave
+7844|88x8.1|2|0|6 Mc Master Ave
+11032|194x4.5|4|0|~6 Mc Master Ave
+7850|85x8.4|1|0|8 Mc Master Ave
+7776|125x8.5|1|0|10 Mc Master Ave
+7772|128x8.0|1|0|12 Mc Master Ave
+7855|79x8.4|1|0|14 Mc Master Ave
+7798|119x8.3|1|0|16 Mc Master Ave
+10003|147x8.1|1|0|18 Mc Master Ave
+7550|205x7.4|2|1|19 Mc Master Ave; 17 Mc Master Ave
+7760|134x10.0|1|0|20 Mc Master Ave
+7821|105x8.1|1|2|21 Mc Master Ave
+11040|248x3.2|4|0|~21 Mc Master Ave
+6281|151x3.1|1|0|190 McCaul St
+6296|134x7.7|1|1|204 McCaul St
+6228|213x6.7|2|0|210 McCaul St; 208 McCaul St
+6375|119x8.6|1|2|224 McCaul St
+6223|218x6.2|2|0|230 McCaul St; 232 McCaul St
+6230|209x5.8|2|0|236 McCaul St; 234 McCaul St
+1029|146x6.9|2|2|391 Montrose Ave; 391A Montrose Ave
+1165|98x6.9|1|1|393 Montrose Ave
+1717|115x5.8|1|0|395 Montrose Ave
+1004|155x6.7|2|0|409 Montrose Ave; 407 Montrose Ave
+1015|152x6.1|2|0|411 Montrose Ave; 413 Montrose Ave
+1168|98x6.9|1|0|415 Montrose Ave
+1182|95x7.2|1|0|417 Montrose Ave
+1036|144x9.4|2|2|431 Montrose Ave; 433 Montrose Ave
+924|170x6.5|2|1|441 Montrose Ave; 443 Montrose Ave
+1708|89x7.3|2|2|448 Montrose Ave
+1200|91x7.7|1|1|450A Montrose Ave
+1290|49x4.3|2|1|452 Montrose Ave
+1709|122x6.8|2|0|456 Montrose Ave; 454 Montrose Ave
+1269|70x11.3|1|1|458 Montrose Ave
+1255|75x8.4|1|0|464 Montrose Ave
+1039|143x8.4|2|0|468 Montrose Ave; 466 Montrose Ave
+1092|120x7.7|3|1|472 Montrose Ave; 470 Montrose Ave
+1278|67x6.2|1|1|474 Montrose Ave
+1280|65x6.4|1|0|476 Montrose Ave
+1274|68x7.3|1|0|478 Montrose Ave
+1080|124x9.0|3|0|480 Montrose Ave; 482 Montrose Ave
+1253|75x4.6|1|0|484 Montrose Ave
+1075|126x7.8|1|0|486 Montrose Ave
+10949|334x3.2|7|0|36 Morley Safer Lane; 38 Morley Safer Lane
+5948|133x3.7|1|0|6 Nassau St
+5880|216x7.3|2|2|22 Nassau St; 20 Nassau St
+5968|92x6.1|1|2|24 Nassau St
+5931|157x6.0|2|2|28 Nassau St; 26 Nassau St
+5906|189x6.6|2|1|32 Nassau St; 30 Nassau St
+11280|288x3.2|7|0|~32 Nassau St
+11386|101x7.5|1|1|35 Nassau St
+5907|187x6.6|2|1|38 Nassau St; 40 Nassau St
+5896|98x7.5 + 97x7.5|2|0|39 Nassau St; 37 Nassau St
+5967|96x7.0|1|1|43 Nassau St
+5911|183x6.0|2|1|44 Nassau St; 42 Nassau St
+5920|171x6.7|2|2|46 Nassau St; 48 Nassau St
+5933|154x6.4|2|2|49 Nassau St; 47 Nassau St
+5918|174x6.6|2|1|53 Nassau St; 51 Nassau St
+5887|210x6.7|2|0|57 Nassau St; 55 Nassau St
+11281|166x2.9|5|0|~58 Nassau St
+6013|129x5.9|2|0|60A Nassau St
+5945|135x5.7|2|0|74 Nassau St; 72 Nassau St
+5935|152x5.3|2|1|78 Nassau St; 80 Nassau St; 78R Nassau St
+5964|105x8.4|2|0|94 Nassau St; 92 Nassau St
+5873|222x6.8|2|0|102 Nassau St; 100 Nassau St
+5875|220x6.8|2|0|112 Nassau St; 114 Nassau St
+6030|189x7.1|2|0|116 Nassau St; 118 Nassau St
+5915|175x7.0|2|0|122 Nassau St; 120 Nassau St
+11282|55x3.9|1|0|122R Nassau St
+5922|169x4.4|3|0|138 Nassau St; 136 Nassau St
+5883|214x6.7|2|0|144 Nassau St; 142 Nassau St
+5897|197x6.6|2|0|148 Nassau St; 146 Nassau St
+5895|198x6.7|2|0|152 Nassau St; 150 Nassau St
+10222|110x11.8|1|0|3 New St
+8558|81x7.5|1|1|21 New St
+8576|73x6.0|1|1|25 New St; 23 New St
+2873|139x7.2|2|0|4 Olive Ave; 2 Olive Ave
+2975|110x7.5|2|0|5 Olive Ave; 7 Olive Ave
+2703|169x6.9|2|0|8 Olive Ave; 6 Olive Ave
+2834|150x8.6|2|0|11 Olive Ave; 9 Olive Ave
+4355|94x7.4|1|1|17 Olive Ave
+2959|114x10.0|2|0|18 Olive Ave; 16 Olive Ave
+2861|141x8.8|2|2|31 Olive Ave; 33 Olive Ave
+2980|108x8.7|2|0|49 Olive Ave; 47 Olive Ave
+2685|173x5.8|2|2|58 Olive Ave; 56 Olive Ave
+2570|221x6.8|3|0|59 Olive Ave; 55 Olive Ave; 57 Olive Ave
+2717|167x6.1|2|1|60 Olive Ave; 62 Olive Ave
+2850|146x6.4|2|0|63 Olive Ave; 61 Olive Ave
+2830|150x6.4|2|0|64 Olive Ave; 66 Olive Ave
+2853|146x6.2|2|0|65 Olive Ave; 67 Olive Ave
+2870|139x5.8|2|0|69 Olive Ave; 71 Olive Ave
+2748|163x6.0|2|0|70 Olive Ave; 68 Olive Ave
+2716|168x5.7|2|0|72 Olive Ave; 74 Olive Ave
+2749|163x6.9|2|0|73 Olive Ave; 75 Olive Ave
+2833|150x6.5|2|0|80 Olive Ave; 82 Olive Ave
+3095|86x6.8|1|0|81 Olive Ave
+2634|185x5.9|2|0|84 Olive Ave; 86 Olive Ave
+2805|155x6.3|2|1|90 Olive Ave; 88 Olive Ave
+2859|142x7.0|2|1|91 Olive Ave; 93 Olive Ave
+2767|160x6.0|2|2|94 Olive Ave; 92 Olive Ave
+2815|153x6.4|2|1|98 Olive Ave; 96 Olive Ave
+6007|114x9.8|1|1|22 Oxford St
+5942|136x8.9|2|1|28B Oxford St; 28A Oxford St
+11277|161x2.8|4|0|~31 Oxford St
+5960|118x7.4|1|1|43 Oxford St
+6003|103x8.0|2|0|68 Oxford St; 68A Oxford St
+6021|78x2.0|0|1|~69 Oxford St
+6022|81x10.0|1|1|89 Oxford St
+5965|105x8.1|1|1|93 Oxford St
+5949|133x6.9|2|0|97 Oxford St; 95 Oxford St
+5996|92x4.4|1|0|100 Oxford St
+5898|196x7.0|2|1|104 Oxford St; 102 Oxford St
+5927|164x6.7|2|0|112 Oxford St; 114 Oxford St
+5913|178x6.3|2|0|116 Oxford St; 118 Oxford St
+5966|97x6.1|1|1|117 Oxford St
+502|146x7.9|2|0|7 Page St; 5 Page St
+509|145x7.9|2|0|9 Page St; 11 Page St
+556|131x6.5|2|0|13 Page St; 15 Page St
+535|138x6.9|2|0|19 Page St; 17 Page St
+519|142x6.4|2|2|24 Page St; 26 Page St
+417|164x6.2|2|1|30 Page St; 28 Page St
+561|129x6.7|2|0|31 Page St; 33 Page St
+511|145x6.8|2|0|32 Page St; 34 Page St
+10981|426x3.4|10|0|~243 Palmerston Ave
+1461|176x7.3|2|2|247 Palmerston Ave; 249 Palmerston Ave
+1391|208x7.3|2|2|253 Palmerston Ave; 251 Palmerston Ave
+1387|208x7.0|2|2|259 Palmerston Ave; 261 Palmerston Ave
+1562|114x5.0|1|1|263 Palmerston Ave
+1545|124x6.4|1|2|264 Palmerston Ave
+1548|121x6.6|1|2|266 Palmerston Ave
+1589|102x6.8|1|1|268 Palmerston Ave
+1541|125x6.4|1|1|269 Palmerston Ave
+1605|98x8.2|1|1|270 Palmerston Ave
+1546|123x6.4|1|2|271 Palmerston Ave
+1561|115x7.4|1|2|272 Palmerston Ave
+1380|211x7.4|2|1|275 Palmerston Ave; 273 Palmerston Ave
+1389|208x7.5|2|0|288 Palmerston Ave; 290 Palmerston Ave
+2828|151x5.4|2|0|556 Palmerston Ave; 554 Palmerston Ave
+2743|164x7.1|1|0|561 Palmerston Ave; 557 Palmerston Ave
+2874|139x5.3|2|0|567 Palmerston Ave; 565 Palmerston Ave
+2982|108x7.2|1|1|570 Palmerston Ave
+4394|138x7.2|1|0|571 Palmerston Ave
+3002|104x7.2|1|1|572 Palmerston Ave
+2913|125x7.1|2|1|573A Palmerston Ave; 573 Palmerston Ave
+3110|85x7.3|1|2|574 Palmerston Ave
+3056|94x7.9|1|1|575 Palmerston Ave
+2958|114x7.8|1|1|586 Palmerston Ave; 586B Palmerston Ave
+2972|110x7.1|1|0|588 Palmerston Ave
+2938|120x8.9|1|1|590 Palmerston Ave
+3031|98x8.9|1|1|593 Palmerston Ave
+4377|104x12.0|1|0|594 Palmerston Ave
+2741|164x7.0|2|1|595 Palmerston Ave; 597 Palmerston Ave
+2664|177x6.5|2|0|596 Palmerston Ave; 598 Palmerston Ave
+2847|147x8.2|2|0|602 Palmerston Ave; 600 Palmerston Ave
+4382|123x7.3|2|1|712 Palmerston Ave; 714 Palmerston Ave
+2614|192x7.0|2|0|713 Palmerston Ave; 715 Palmerston Ave
+3196|64x8.5|1|1|716 Palmerston Ave
+2882|137x8.3|2|1|717 Palmerston Ave; 717A Palmerston Ave
+2956|114x8.1|1|1|718 Palmerston Ave
+3083|90x8.7|1|2|719 Palmerston Ave
+3153|77x5.1|1|1|720 Palmerston Ave
+2603|198x7.0|3|1|731 Palmerston Ave; 733 Palmerston Ave; 729 Palmerston Ave
+2689|172x7.1|2|1|747A Palmerston Ave; 745 Palmerston Ave; 747 Palmerston Ave
+2920|123x7.0|2|0|749 Palmerston Ave; 749A Palmerston Ave
+3044|95x7.1|1|0|751 Palmerston Ave
+11177|244x3.7|6|0|~751 Palmerston Ave
+4365|92x7.8|1|1|753 Palmerston Ave
+4364|87x7.9|1|2|755 Palmerston Ave
+2997|106x9.8|1|1|757 Palmerston Ave
+4344|188x6.7|2|0|772 Palmerston Ave; 770 Palmerston Ave
+3152|77x12.0|1|0|773 Palmerston Ave
+2845|148x8.9|2|0|786 Palmerston Ave; 788 Palmerston Ave
+3114|84x9.7|1|1|808 Palmerston Ave
+4345|166x5.5|1|0|822 Palmerston Ave
+3024|99x7.4|1|1|840 Palmerston Ave
+4343|154x6.5|2|0|850 Palmerston Ave; 852 Palmerston Ave
+2742|164x7.0|1|0|860 Palmerston Ave
+3063|93x7.7|1|1|868 Palmerston Ave
+3075|90x8.4|1|1|876 Palmerston Ave
+2979|109x8.7|1|0|878 Palmerston Ave
+2740|164x7.1|2|2|881 Palmerston Ave; 879 Palmerston Ave; 881A Palmerston Ave
+3025|99x7.2|1|1|883 Palmerston Ave
+2773|160x7.1|2|0|885 Palmerston Ave; 887 Palmerston Ave
+2851|146x9.1|2|0|888 Palmerston Ave; 886 Palmerston Ave
+4321|79x7.5|1|1|890 Palmerston Ave
+2674|175x5.5|2|0|891 Palmerston Ave; 889 Palmerston Ave
+2380|90x5.4|1|1|892 Palmerston Ave
+2373|91x6.9|1|0|903 Palmerston Ave
+2384|88x6.4|2|0|907 Palmerston Ave; 905 Palmerston Ave
+2343|102x8.3|2|0|911 Palmerston Ave; 909 Palmerston Ave
+2228|146x7.4|2|0|913 Palmerston Ave; 915 Palmerston Ave
+2400|83x7.9|1|1|917 Palmerston Ave
+4312|116x7.2|2|1|919 Palmerston Ave; 921 Palmerston Ave
+4310|61x6.1|2|2|~924 Palmerston Ave
+4311|151x6.2|3|2|924 Palmerston Ave; 922 Palmerston Ave; 920 Palmerston Ave
+2294|121x6.1|2|0|925 Palmerston Ave; 923 Palmerston Ave
+521|142x7.7|1|0|309 Palmerston Blvd; 311 Palmerston Blvd
+10958|175x3.7|2|0|316R Palmerston Blvd
+508|146x9.6|1|0|319 Palmerston Blvd
+205|215x6.4|1|0|321 Palmerston Blvd
+10951|121x3.7|2|0|~321 Palmerston Blvd
+506|146x8.4|1|0|323 Palmerston Blvd
+10947|132x4.1|2|0|~324 Palmerston Blvd
+1904|167x6.8|1|0|325 Palmerston Blvd
+10946|380x4.5|4|0|~325 Palmerston Blvd
+1886|133x10.2|1|1|326 Palmerston Blvd
+499|147x9.0|1|0|327 Palmerston Blvd
+453|156x7.4|1|0|328 Palmerston Blvd
+510|145x8.5|1|1|329 Palmerston Blvd
+505|146x8.3|1|0|330 Palmerston Blvd
+514|143x6.9|1|0|332 Palmerston Blvd
+10939|99x4.4|1|0|~334 Palmerston Blvd
+526|141x9.0|1|0|335 Palmerston Blvd
+10931|60x4.9|1|0|~337 Palmerston Blvd
+461|154x7.5|1|1|340A Palmerston Blvd; 340 Palmerston Blvd
+493|148x8.4|1|0|344A Palmerston Blvd; 344 Palmerston Blvd
+10930|125x6.1|2|0|~344A Palmerston Blvd
+487|149x9.0|1|0|349 Palmerston Blvd
+547|135x10.4|1|1|350 Palmerston Blvd
+539|136x5.4|1|0|~351 Palmerston Blvd
+504|146x10.4|1|1|352 Palmerston Blvd
+298|194x7.1|1|0|353 Palmerston Blvd
+481|150x7.6|1|0|355 Palmerston Blvd
+245|203x7.4|1|0|366 Palmerston Blvd
+1877|139x8.4|1|0|369 Palmerston Blvd
+1879|169x7.1|1|0|370 Palmerston Blvd
+545|135x8.6|1|0|390 Palmerston Blvd
+483|150x9.3|1|1|393 Palmerston Blvd
+10901|123x4.6|2|0|~393 Palmerston Blvd
+10893|47x4.5|1|0|~399 Palmerston Blvd
+485|149x8.6|1|0|405 Palmerston Blvd
+10885|210x4.7|3|0|~405 Palmerston Blvd
+10890|180x4.6|3|0|~408 Palmerston Blvd
+10881|49x4.4|1|0|~412 Palmerston Blvd
+10832|56x4.4|1|0|~413 Palmerston Blvd
+406|167x6.3|1|0|414 Palmerston Blvd
+565|127x7.1|1|1|417 Palmerston Blvd
+484|149x8.6|1|0|419 Palmerston Blvd
+491|148x8.0|1|0|421 Palmerston Blvd
+551|133x7.8|1|2|428 Palmerston Blvd
+475|151x7.3|1|0|459 Palmerston Blvd
+515|143x8.8|1|0|460 Palmerston Blvd
+10861|206x3.6|3|0|~464 Palmerston Blvd
+523|141x5.0|1|0|465 Palmerston Blvd
+524|141x7.6|1|0|506 Palmerston Blvd; 506A Palmerston Blvd
+582|119x7.7|1|0|512 Palmerston Blvd
+522|142x7.7|1|0|513 Palmerston Blvd
+528|140x8.4|1|0|514 Palmerston Blvd
+489|148x10.4|1|0|527 Palmerston Blvd
+488|148x9.2|1|1|529 Palmerston Blvd
+1788|141x8.9|1|1|531 Palmerston Blvd
+10837|219x4.8|3|0|~531 Palmerston Blvd
+558|130x9.0|1|1|533 Palmerston Blvd
+512|143x7.5|1|0|542 Palmerston Blvd
+10835|87x4.5|2|0|~544 Palmerston Blvd
+2937|120x8.9|1|0|14 Palmerston Gdns
+2660|178x7.2|2|0|22 Palmerston Gdns; 20 Palmerston Gdns
+4342|183x6.2|2|0|31 Palmerston Gdns; 29 Palmerston Gdns
+2849|147x10.1|2|0|36 Palmerston Gdns; 34 Palmerston Gdns
+2901|132x7.0|2|2|47 Palmerston Gdns; 45 Palmerston Gdns
+2936|120x8.4|2|1|51 Palmerston Gdns; 49 Palmerston Gdns
+3124|83x6.6|1|2|8 Palmerston Sq
+3078|90x6.3|1|2|10 Palmerston Sq
+3148|77x11.3|1|2|14 Palmerston Sq
+3131|81x9.1|1|1|16 Palmerston Sq
+4384|125x5.8|2|0|20 Palmerston Sq; 22 Palmerston Sq
+2865|140x7.1|2|0|33 Palmerston Sq; 31 Palmerston Sq
+2582|211x6.9|3|0|39 Palmerston Sq; 41 Palmerston Sq; 37 Palmerston Sq
+2931|122x9.2|2|0|42 Palmerston Sq; 44 Palmerston Sq
+2602|200x6.8|3|0|45 Palmerston Sq; 47 Palmerston Sq; 49 Palmerston Sq
+3020|100x9.7|2|0|55 Palmerston Sq; 53 Palmerston Sq; 51 Palmerston Sq
+2880|137x8.5|2|0|57 Palmerston Sq; 59 Palmerston Sq
+4378|109x6.8|2|0|61 Palmerston Sq; 63 Palmerston Sq
+3190|66x7.2|1|2|66 Palmerston Sq
+3103|85x7.7|1|1|68 Palmerston Sq
+8514|115x7.8|2|1|35 Pears Ave; 33 Pears Ave
+8510|116x7.8|2|1|37 Pears Ave; 39 Pears Ave
+8545|92x7.9|1|1|53 Pears Ave
+8504|120x3.1|1|0|~55 Pears Ave
+8586|61x5.8|1|0|55 Pears Ave
+8472|133x9.5|2|0|57 Pears Ave; 59 Pears Ave
+11050|60x4.9|1|0|~57 Pears Ave
+8527|108x8.6|1|0|61 Pears Ave
+8555|84x8.7|1|1|63 Pears Ave
+8455|140x9.7|2|1|65 Pears Ave; 67 Pears Ave
+8486|126x9.9|2|0|71 Pears Ave; 69 Pears Ave
+8467|135x8.3|2|0|81 Pears Ave; 79 Pears Ave
+8484|128x6.7|2|1|89 Pears Ave; 91 Pears Ave
+8581|68x7.6|1|1|93 Pears Ave
+8531|106x9.0|1|0|103 Pears Ave
+10191|213x3.4|1|1|105 Pears Ave
+11051|121x3.9|3|0|~105 Pears Ave
+8567|79x6.0|1|0|111 Pears Ave; 109 Pears Ave
+9100|112x9.7|1|0|122 Pears Ave
+4493|200x5.4|2|0|3 Pendrith St; 1 Pendrith St
+3568|106x6.4|1|0|5 Pendrith St
+11195|89x4.6|2|0|~5 Pendrith St
+3750|85x6.1|1|0|7 Pendrith St
+3444|152x6.1|2|1|8 Pendrith St; 6 Pendrith St
+3932|56x6.0|1|1|10 Pendrith St
+3505|132x6.5|2|0|11 Pendrith St; 9 Pendrith St
+3613|99x5.9|1|0|12 Pendrith St
+3460|149x8.7|2|0|13 Pendrith St; 15 Pendrith St
+4598|81x5.7|1|0|14 Pendrith St
+3562|108x5.8|2|0|18 Pendrith St; 16 Pendrith St
+3532|117x7.8|1|0|19 Pendrith St
+3512|127x6.0|1|0|20 Pendrith St
+3522|123x7.2|1|0|21 Pendrith St
+3663|94x6.2|1|0|24 Pendrith St
+3585|104x6.2|1|0|26 Pendrith St
+3530|118x7.1|1|0|27 Pendrith St; 25 Pendrith St
+3582|104x7.5|2|0|29 Pendrith St
+3540|116x6.3|1|1|30 Pendrith St
+3581|104x6.2|1|0|31 Pendrith St
+3482|144x6.7|1|1|32 Pendrith St
+3747|85x5.7|1|1|33 Pendrith St
+4590|120x8.0|1|1|35 Pendrith St
+3243|201x6.8|2|0|36 Pendrith St; 34 Pendrith St
+11187|409x3.6|8|0|~36 Pendrith St
+3277|185x5.8|2|0|39 Pendrith St; 37 Pendrith St
+3233|206x6.8|2|1|40 Pendrith St; 38 Pendrith St
+3678|92x6.0|1|0|41 Pendrith St
+3548|113x6.5|1|1|42 Pendrith St
+3413|158x6.9|2|0|46 Pendrith St; 44 Pendrith St
+4585|140x5.8|3|1|47 Pendrith St; 45 Pendrith St
+3384|163x6.8|2|0|51 Pendrith St; 49 Pendrith St
+11200|107x3.7|3|0|~51 Pendrith St
+7822|104x6.9|1|0|17 Poplar Plains Cres
+7848|86x7.4|1|0|19 Poplar Plains Cres
+7843|90x7.1|1|1|21 Poplar Plains Cres
+7825|102x8.7|1|1|23 Poplar Plains Cres
+7834|99x6.6|1|0|25 Poplar Plains Cres
+7840|94x6.3|1|0|27 Poplar Plains Cres
+7842|91x9.4|1|1|29 Poplar Plains Cres
+7859|77x8.7|1|1|39 Poplar Plains Cres
+7860|76x7.2|1|1|41 Poplar Plains Cres
+11027|91x3.6|3|0|~41 Poplar Plains Cres
+7836|98x6.1|1|1|43 Poplar Plains Cres
+7838|97x6.5|1|0|45 Poplar Plains Cres
+10004|91x8.6|1|0|47 Poplar Plains Cres
+7857|78x7.6|1|0|71 Poplar Plains Cres
+7817|108x7.2|1|0|73 Poplar Plains Cres
+7705|155x7.2|1|0|74 Poplar Plains Cres
+7841|94x8.7|1|0|75 Poplar Plains Cres
+7787|122x5.0|1|0|81 Poplar Plains Cres
+7814|110x8.3|1|0|3 Poplar Plains Rd
+10008|93x9.6|1|1|13 Poplar Plains Rd
+10007|118x10.2|1|1|15 Poplar Plains Rd
+7773|128x8.9|1|2|17 Poplar Plains Rd
+7748|138x8.0|1|2|19 Poplar Plains Rd
+7780|124x5.4|1|1|19A Poplar Plains Rd
+7809|113x8.1|1|0|25 Poplar Plains Rd
+7657|171x7.2|2|0|27 Poplar Plains Rd; 29 Poplar Plains Rd
+9993|106x9.3|1|0|34 Poplar Plains Rd
+10001|117x8.3|1|0|36 Poplar Plains Rd
+7564|200x6.2|2|0|57 Poplar Plains Rd
+9110|106x7.8|1|0|~88 Prince Arthur Ave
+4785|202x5.9|1|0|39A Queen's Park Cres E
+4789|104x4.7|1|0|~39A Queen's Park Cres E
+7831|99x10.8|1|2|6 Rathnelly Ave
+7853|83x12.9|1|1|10 Rathnelly Ave
+7662|169x7.4|2|1|18 Rathnelly Ave; 16 Rathnelly Ave
+7808|113x10.4|1|1|20 Rathnelly Ave
+7765|131x9.7|1|0|29 Rathnelly Ave
+7846|88x11.9|1|0|31 Rathnelly Ave
+7829|100x12.7|1|1|39 Rathnelly Ave
+7779|124x7.9|1|0|68 Rathnelly Ave
+7858|78x8.3|1|0|74B Rathnelly Ave; 74A Rathnelly Ave; 74 Rathnelly Ave
+7794|120x4.1|1|0|76 Rathnelly Ave
+5320|91x7.6|1|0|30 Robert St
+5143|156x5.9|1|1|32 Robert St
+5243|118x7.4|1|0|72 Robert St
+5250|113x6.7|1|0|74 Robert St
+5103|169x5.6|2|0|80 Robert St; 78 Robert St
+5542|157x6.7|2|0|86 Robert St; 88 Robert St
+11258|187x2.3|4|0|~86 Robert St
+5550|185x6.9|2|1|90 Robert St; 92 Robert St
+5543|96x8.9|2|1|94 Robert St
+5545|118x5.9|1|0|98 Robert St
+5057|188x7.5|2|2|101 Robert St; 99 Robert St
+5551|87x8.0 + 59x9.1|1|0|102 Robert St
+5018|208x6.1|2|1|104 Robert St; 106 Robert St
+11244|91x4.7|2|0|~111 Robert St
+5522|91x7.2|1|2|117 Robert St
+5515|109x7.3|1|2|119 Robert St
+5240|118x7.0|2|2|121 Robert St
+5310|94x8.8|1|0|143 Robert St
+5286|99x8.2|1|1|150 Robert St
+5533|168x7.0|2|1|160 Robert St; 162 Robert St
+5255|112x7.6|2|2|164 Robert St
+5101|170x7.4|2|2|168 Robert St; 166 Robert St
+5536|142x9.0|2|1|172 Robert St; 170 Robert St
+5083|178x7.1|3|1|228 Robert St; 230 Robert St
+5315|91x4.9|2|1|232 Robert St
+5403|137x7.5|3|0|236 Robert St; 238 Robert St
+5136|158x7.0|2|1|242 Robert St; 240 Robert St
+5119|164x6.9|2|2|246 Robert St; 244 Robert St
+5351|73x8.3|1|2|272 Robert St
+5356|66x8.0|1|2|274 Robert St
+5218|128x8.2|3|2|278 Robert St; 276 Robert St
+5174|145x9.0|2|2|280 Robert St; 282 Robert St
+5171|146x8.9|2|0|310 Robert St; 312 Robert St
+5130|160x7.2|2|1|318 Robert St; 320 Robert St
+8562|80x7.6|1|2|10 Roden Pl
+11104|59x5.4|1|0|30 Roden Pl
+10843|316x3.2|5|0|105 Rosie Ienco Lane
+6318|86x6.9|1|0|11 Ross St
+6352|217x7.3|2|0|23 Ross St; 25 Ross St
+6227|213x6.9|2|1|26 Ross St; 24 Ross St
+2638|184x7.3|2|1|1 Rossmore Rd; 3 Rossmore Rd
+4331|167x6.5|1|0|9 Rossmore Rd
+11133|189x3.5|4|0|17 Rossmore Rd
+2926|122x7.3|1|0|27 Rossmore Rd
+4335|194x7.1|2|0|31 Rossmore Rd; 29 Rossmore Rd
+2860|142x7.9|2|0|39 Rossmore Rd; 37 Rossmore Rd
+11128|166x3.5|5|0|~39 Rossmore Rd
+4332|171x7.4|2|0|43 Rossmore Rd; 41 Rossmore Rd
+8513|115x8.4|2|1|52 Roxborough St W
+8497|121x8.3|2|1|54 Roxborough St W
+10187|118x8.4|1|0|69 Roxborough St W
+8473|132x8.2|1|1|73 Roxborough St W; 73A Roxborough St W
+11042|201x3.1|5|0|~74 Roxborough St W
+8502|120x9.2|1|0|79 Roxborough St W
+8538|101x7.2|1|1|80 Roxborough St W
+8511|115x6.0|1|2|~82 Roxborough St W
+10171|106x6.8|1|2|82 Roxborough St W
+8540|98x7.2|1|1|86 Roxborough St W; 84 Roxborough St W
+8487|126x8.4|1|0|96 Roxborough St W
+8463|137x8.3|1|0|98 Roxborough St W
+8483|128x9.5|1|0|99 Roxborough St W
+8546|92x7.9|2|1|101 Roxborough St W
+8506|117x8.8|1|1|102 Roxborough St W
+10167|149x8.1|1|1|104 Roxborough St W
+8534|103x12.4|1|2|107 Roxborough St W
+8438|149x8.8|1|0|120 Roxborough St W
+8519|113x9.9|1|1|121 Roxborough St W
+10169|121x7.3|1|1|122 Roxborough St W
+8552|85x10.6|1|2|123 Roxborough St W
+8582|67x6.4|1|1|125 Roxborough St W
+10168|88x7.2|1|1|126 Roxborough St W
+8488|125x8.8|1|0|132 Roxborough St W
+11045|188x3.3|3|0|~132 Roxborough St W
+8469|135x10.3|1|0|136 Roxborough St W
+8507|117x7.4|1|0|138 Roxborough St W
+8440|148x9.1|1|0|140A Roxborough St W; 140 Roxborough St W
+8453|141x7.6|1|0|142 Roxborough St W
+8529|106x8.9|1|2|173 Roxborough St W
+7716|150x7.3|1|0|32 Russell Hill Rd
+7636|180x6.8|1|0|34 Russell Hill Rd
+5508|89x7.7|1|1|38 Russell St
+5509|170x7.0|2|2|42 Russell St; 40 Russell St
+5117|164x6.6|2|2|46 Russell St; 44 Russell St
+5091|175x6.5|2|1|50 Russell St; 48 Russell St
+10820|86x6.6|1|0|32 Scollard St
+8458|139x6.8|1|1|86 Scollard St
+8523|111x8.5|2|2|107A Scollard St; 107 Scollard St
+11099|116x9.0|1|3|~120 Scollard St
+11100|140x9.0|1|2|~120 Scollard St
+11101|113x9.0|1|2|120 Scollard St
+7271|136x7.8|2|0|5 Sidney St; 3 Sidney St
+7282|131x8.4|3|0|9 Sidney St; 7 Sidney St
+7288|126x7.1|2|0|11 Sidney St; 13 Sidney St
+7321|107x10.1|2|0|15 Sidney St
+7314|109x11.6|2|0|17 Sidney St
+7267|139x10.1|2|1|18 Sidney St; 20 Sidney St
+7343|96x11.1|2|1|19 Sidney St
+7308|113x9.2|2|1|21 Sidney St
+7199|213x7.4|2|1|22 Sidney St; 26 Sidney St; 22-24 Sidney St
+7332|101x7.7|1|0|23 Sidney St
+6401|89x7.1|2|3|351 Spadina Ave; 353 Spadina Ave
+6125|70x6.1|1|2|368 Spadina Ave
+6395|45x2.3|1|1|~375 Spadina Ave
+6400|91x4.2|2|2|~375 Spadina Ave
+6336|173x7.2|4|3|391 Spadina Ave; 389 Spadina Ave
+6339|115x4.7|3|3|~391 Spadina Ave
+5273|107x9.4|1|1|580 Spadina Ave
+5198|136x8.7|1|2|586 Spadina Ave
+5513|116x9.5|1|2|588 Spadina Ave
+5186|140x10.3|1|2|590 Spadina Ave
+5247|116x7.0|1|1|592 Spadina Ave
+5311|93x8.5|1|0|594 Spadina Ave
+5517|142x10.0|1|0|604 Spadina Ave
+5516|134x7.5|1|0|606 Spadina Ave
+11242|269x3.0|5|0|~630 Spadina Ave
+5503|315x4.0|1|1|473 Spadina Cres
+5510|142x9.1|1|1|560 Spadina Cres
+10588|141x8.7|1|0|53 Spadina Rd
+9092|117x7.1|1|0|55 Spadina Rd
+9068|127x5.8|1|0|65 Spadina Rd
+9034|140x8.0|1|0|77 Spadina Rd
+9094|115x8.3|1|1|95 Spadina Rd
+10633|136x7.2|1|0|117 Spadina Rd
+9554|131x9.1|1|1|120 Spadina Rd
+9448|162x7.2|1|1|124 Spadina Rd
+11060|58x4.0|1|0|~136 Spadina Rd
+9436|166x7.4|1|0|140 Spadina Rd
+9091|118x8.7|1|0|143 Spadina Rd
+9017|145x7.9|1|0|151 Spadina Rd
+9602|117x8.5|1|1|152 Spadina Rd
+9606|117x10.3|1|0|154 Spadina Rd
+9000|150x7.4|1|0|167 Spadina Rd
+9002|149x7.0|1|1|177 Spadina Rd
+9022|144x8.3|1|0|179 Spadina Rd
+8048|137x7.6|2|1|202 Spadina Rd; 200 Spadina Rd
+8044|139x7.1|2|1|204 Spadina Rd; 206 Spadina Rd
+7671|167x4.4|1|0|~288 Spadina Rd
+8008|150x7.1|1|0|290 Spadina Rd
+6100|97x4.2|3|3|~27 St Andrew St
+8872|197x7.4|1|0|266 St George St
+11058|147x5.4|2|0|~276 St George St
+9073|125x9.6|1|0|305 St George St
+9028|142x10.1|1|1|307 St George St
+9063|131x9.1|1|1|309 St George St
+9019|144x9.3|1|0|321 St George St
+9050|134x8.1|1|0|323 St George St
+9108|109x9.9|1|1|324 St George St
+9099|112x10.0|1|1|326 St George St
+9117|103x10.3|1|0|328 St George St
+9078|124x6.6|1|0|330 St George St
+4790|101x9.7|1|0|22 St Joseph St
+5672|199x7.3|1|0|~81A St Mary St
+5435|91x7.8|1|1|29 Sussex Ave
+4853|92x7.8|1|1|31 Sussex Ave
+4848|119x9.8|1|0|33 Sussex Ave
+4845|138x8.1|2|0|43 Sussex Ave; 45 Sussex Ave
+4856|57x5.1|1|0|47 Sussex Ave
+5272|108x10.9|1|0|57 Sussex Ave
+5282|101x11.6|1|2|67 Sussex Ave
+5195|137x6.4|1|1|90 Sussex Ave
+5188|140x9.8|1|0|91 Sussex Ave
+5220|127x7.3|1|1|92 Sussex Ave
+5360|57x5.9|1|0|94 Sussex Ave
+5344|81x6.4|2|0|98 Sussex Ave; 100 Sussex Ave
+5187|140x8.3|2|1|106 Sussex Ave; 106A Sussex Ave; 104 Sussex Ave
+5177|144x8.6|2|1|108 Sussex Ave; 110 Sussex Ave
+5239|118x8.6|1|0|109 Sussex Ave
+5321|90x6.0|1|0|156A Sussex Mews; 156 Sussex Mews
+10411|91x11.7|1|1|16 Tranby Ave
+10389|107x9.5|1|2|17 Tranby Ave
+9125|93x12.8|1|0|18 Tranby Ave
+9136|83x9.3|1|0|20 Tranby Ave
+9011|147x8.3|2|1|45 Tranby Ave; 43 Tranby Ave
+10388|146x9.8|2|2|53 Tranby Ave; 51 Tranby Ave
+9139|78x9.8|1|2|59 Tranby Ave
+9059|133x8.1|2|1|64 Tranby Ave; 62 Tranby Ave
+5044|195x6.1|2|1|10 Ulster St; 8 Ulster St
+5175|144x7.4|2|0|30 Ulster St; 28 Ulster St
+5115|165x6.8|2|1|34 Ulster St; 32 Ulster St
+5616|138x5.9|2|1|56 Ulster St; 54 Ulster St
+5339|85x7.3|1|2|58 Ulster St
+5196|136x6.9|2|2|62 Ulster St; 60 Ulster St
+5334|87x11.0|1|1|63 Ulster St
+5322|90x6.7|1|2|64 Ulster St
+5212|130x7.4|2|1|68 Ulster St; 66 Ulster St
+5194|137x8.3|3|1|71 Ulster St; 75 Ulster St; 73 Ulster St
+5063|186x6.1|3|1|74 Ulster St; 70 Ulster St; 72 Ulster St
+5228|123x10.0|3|1|81A Ulster St; 81C Ulster St; 81B Ulster St
+11229|232x3.3|6|0|~87 Ulster St
+11259|279x3.9|7|0|87 Ulster St
+10883|162x3.5|3|0|~116 Ulster St
+10884|66x4.6|1|0|116 Ulster St
+608|112x9.8|1|0|135 Ulster St
+4843|140x9.4|2|0|~19 Ursula Franklin St
+5048|192x7.0|3|0|5 Vankoughnet St; 3 Vankoughnet St; 7 Vankoughnet St
+11266|65x3.9|1|0|10 Vankoughnet St
+5347|80x6.9|1|0|11 Vankoughnet St
+4322|91x6.9|1|0|2B Vermont Ave
+2735|164x7.2|2|1|6 Vermont Ave; 4 Vermont Ave
+2946|116x6.9|1|2|8 Vermont Ave
+2848|147x7.6|1|2|10 Vermont Ave
+2906|129x6.9|1|1|12 Vermont Ave
+11121|195x4.6|3|0|~12 Vermont Ave
+4323|130x9.0|1|1|14 Vermont Ave
+2953|115x6.8|1|1|16 Vermont Ave
+2961|113x9.1|1|1|18 Vermont Ave
+3120|83x8.1|1|1|20 Vermont Ave
+2918|123x6.3|1|1|22 Vermont Ave
+2957|114x6.7|1|1|24 Vermont Ave
+11130|228x3.2|7|0|~31 Vermont Ave
+3198|62x6.6|1|2|32A Vermont Ave
+3165|73x8.5|1|1|33 Vermont Ave
+2863|141x8.1|2|0|35 Vermont Ave; 37 Vermont Ave
+3032|98x6.4|1|1|36 Vermont Ave
+11123|244x3.2|6|0|~36R Vermont Ave
+3119|83x7.8|1|2|38 Vermont Ave
+3118|83x9.3|2|1|51 Vermont Ave
+3084|89x9.1|2|2|53 Vermont Ave
+2732|165x7.5|2|0|54 Vermont Ave; 52 Vermont Ave
+11125|218x3.0|6|0|~54 Vermont Ave
+2642|182x7.1|2|1|56 Vermont Ave; 58 Vermont Ave
+4320|184x7.0|2|1|64 Vermont Ave; 62 Vermont Ave
+2944|117x6.3|1|2|66 Vermont Ave
+11126|210x3.0|5|0|~66 Vermont Ave
+2899|132x8.5|3|0|71 Vermont Ave; 73 Vermont Ave
+4317|117x7.3|1|1|72 Vermont Ave
+3160|74x9.6|1|1|74 Vermont Ave
+9658|104x7.3|1|1|8 Walmer Rd
+9453|161x3.2|1|0|9A Walmer Rd; 9 Walmer Rd
+10603|113x1.4|1|0|~16 Walmer Rd
+10604|102x6.2|1|0|16 Walmer Rd
+9674|98x6.0|1|0|18 Walmer Rd
+9665|102x5.3|1|0|20A Walmer Rd
+9691|94x6.2|1|0|20 Walmer Rd
+9325|214x7.4|1|0|53 Walmer Rd; 55 Walmer Rd
+9407|173x7.1|2|0|66 Walmer Rd
+9598|118x8.7|1|0|67 Walmer Rd; 67A Walmer Rd
+9653|106x6.0|1|0|68A Walmer Rd
+9666|102x7.3|1|0|68 Walmer Rd
+10629|95x10.2|1|1|79 Walmer Rd
+9595|120x10.3|1|1|81 Walmer Rd
+9498|149x6.7|1|0|87 Walmer Rd; 87A Walmer Rd
+9536|136x10.0|1|1|112 Walmer Rd
+9577|124x9.7|1|0|128 Walmer Rd
+11062|210x5.1|3|0|~136 Walmer Rd
+9347|199x7.2|2|0|159 Walmer Rd; 157 Walmer Rd
+11057|197x3.8|4|0|~162 Walmer Rd
+9419|171x6.9|1|0|163 Walmer Rd
+9581|123x8.6|1|0|164 Walmer Rd
+9499|148x7.8|1|1|166 Walmer Rd
+9678|98x9.7|1|1|168 Walmer Rd
+9634|109x7.2|2|1|169 Walmer Rd
+9660|104x9.5|1|0|170 Walmer Rd
+9584|122x8.6|1|0|171 Walmer Rd
+9656|104x10.0|1|1|172 Walmer Rd
+9557|130x8.7|2|1|173 Walmer Rd
+9650|106x8.7|1|1|175 Walmer Rd
+10523|130x9.0|1|0|177 Walmer Rd
+9629|110x6.9|1|0|182 Walmer Rd
+8480|129x9.3|1|1|8 Webster Ave
+8354|198x7.5|2|2|18 Webster Ave; 20 Webster Ave
+9694|93x10.2|1|0|17 Wells St
+9659|104x9.5|2|0|23 Wells St
+9503|147x7.2|1|0|34 Wells St; 36 Wells St
+10664|129x7.7|1|0|38 Wells St
+9689|95x6.2|1|1|40 Wells St
+9690|94x6.7|1|1|42 Wells St
+9685|96x6.5|1|0|44 Wells St
+10659|149x7.4|1|1|46 Wells St
+9710|85x7.9|1|1|96 Wells St
+9566|127x8.3|1|1|98 Wells St
+9368|191x7.5|2|1|112 Wells St; 114 Wells St
+9661|104x9.3|1|0|120 Wells St
+5173|145x8.3|2|1|82 Willcocks St; 80 Willcocks St
+5331|88x8.9|1|0|86 Willcocks St
+5264|110x7.6|1|1|88 Willcocks St
+2844|148x8.7|2|1|1 Yarmouth Gdns; 820 Palmerston Ave; 818 Palmerston Ave
+3195|64x8.7|1|0|2 Yarmouth Gdns
+2818|153x7.5|2|0|6 Yarmouth Gdns; 4 Yarmouth Gdns
+2707|169x6.6|2|1|10 Yarmouth Gdns; 8 Yarmouth Gdns
+2671|176x7.2|2|1|13 Yarmouth Gdns; 11 Yarmouth Gdns
+2839|149x6.6|2|2|18 Yarmouth Gdns; 16 Yarmouth Gdns
+2737|164x6.6|2|2|21 Yarmouth Gdns; 19 Yarmouth Gdns
+2792|157x6.7|2|2|22 Yarmouth Gdns; 20 Yarmouth Gdns
+2618|190x6.8|2|1|25 Yarmouth Gdns; 23 Yarmouth Gdns
+2855|145x6.7|2|1|26 Yarmouth Gdns; 24 Yarmouth Gdns
+3142|80x8.1|1|1|28 Yarmouth Gdns
+2694|171x6.4|2|2|32 Yarmouth Gdns; 30 Yarmouth Gdns
+2816|153x6.5|2|1|36 Yarmouth Gdns; 34 Yarmouth Gdns
+2733|165x6.5|2|1|41 Yarmouth Gdns; 39 Yarmouth Gdns
+2822|152x6.7|2|0|45 Yarmouth Gdns; 43 Yarmouth Gdns
+2894|133x6.9|2|0|5A Yarmouth Rd; 5 Yarmouth Rd; 3 Yarmouth Rd
+4471|96x6.0|1|1|8 Yarmouth Rd
+3176|70x6.5|1|1|10 Yarmouth Rd
+3067|92x7.7|1|0|11 Yarmouth Rd; 13 Yarmouth Rd
+3058|93x6.9|1|2|12 Yarmouth Rd
+11139|232x3.0|6|0|~12 Yarmouth Rd
+4450|67x7.7|1|1|14 Yarmouth Rd
+2803|155x6.4|2|0|15 Yarmouth Rd; 17 Yarmouth Rd
+2949|115x6.5|2|0|18 Yarmouth Rd; 16 Yarmouth Rd
+3129|82x6.9|1|0|20 Yarmouth Rd
+3107|85x7.2|1|0|22 Yarmouth Rd
+3137|80x9.7|1|1|24A Yarmouth Rd; 24 Yarmouth Rd
+3060|93x8.6|1|1|26 Yarmouth Rd
+4455|103x8.9|1|0|30 Yarmouth Rd
+4454|69x7.2|1|0|32 Yarmouth Rd
+4456|82x8.1|1|0|42A Yarmouth Rd
+11115|157x2.6|4|0|~42A Yarmouth Rd
+3523|121x5.8|2|2|48 Yarmouth Rd; 46 Yarmouth Rd
+3546|113x5.8|2|1|52 Yarmouth Rd; 50 Yarmouth Rd
+3589|103x6.1|1|1|54 Yarmouth Rd
+3310|175x6.8|2|0|55 Yarmouth Rd; 57 Yarmouth Rd
+3921|66x6.5|1|2|56 Yarmouth Rd
+4643|175x6.0|2|2|58 Yarmouth Rd; 60 Yarmouth Rd
+11147|215x3.1|5|0|~58 Yarmouth Rd
+4650|98x6.2|2|0|59 Yarmouth Rd
+3528|119x6.5|1|0|61 Yarmouth Rd
+3593|102x5.9|1|1|62 Yarmouth Rd
+3284|183x6.7|2|0|63 Yarmouth Rd; 65 Yarmouth Rd
+4629|177x7.1|2|0|69 Yarmouth Rd; 67 Yarmouth Rd
+10274|164x5.6|2|1|77 Yorkville Ave
+4841|149x5.4|3|0|80 bpNichol Lane
+4854|88x7.0|2|0|~80 bpNichol Lane
+4849|105x9.5|1|0|~100 bpNichol Lane
+11230|47x4.5|1|0|100 bpNichol Lane

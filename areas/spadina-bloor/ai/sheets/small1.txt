@@ -1,0 +1,714 @@
+id|footprint_m2 x average_height_m, per piece|lots|touching|address (~ = none of its own, this is the nearest)
+2118|346x3.2|1|0|~
+2121|287x0.7|1|0|~
+2326|109x6.1|1|0|~
+3552|112x2.8|1|0|~
+4010|65x4.6|1|0|~
+4851|97x8.7|1|0|~
+7609|187x7.1|1|0|~
+11120|81x4.1|1|0|~
+9722|61x9.7|1|2|222 1/2 Albany Ave
+9625|111x7.0|1|0|903 1/2 Bathurst St
+5289|99x7.6|2|0|143 1/2 Borden St; 143 Borden St
+5652|72x6.8|1|0|277 1/2 Brunswick Ave
+688|67x7.6|1|0|305 1/2 Clinton St
+268|199x7.5|2|0|307 1/2 Clinton St; 307 Clinton St
+497|147x7.0|2|2|638 1/2 Euclid Ave; 640 Euclid Ave
+1772|110x7.1|1|1|640 1/2 Euclid Ave
+8187|67x9.2|1|0|326 1/2 Howland Ave
+562|129x8.0|1|0|439 1/2 Manning Ave
+651|96x8.0|1|1|347 1/2 Markham St
+657|91x10.2|1|0|392 1/2 Markham St
+11145|350x3.0|8|0|3 1/2 Melville Ave
+5244|117x6.0|2|2|76 1/2 Ulster St; 76 Ulster St
+10485|129x8.8|2|0|3 Admiral Rd; 1 Admiral Rd
+10769|102x6.0|1|0|12R Admiral Rd
+11079|92x4.0|1|0|~12R Admiral Rd
+8812|219x7.4|1|0|20 Admiral Rd
+10475|142x9.2|1|0|25 Admiral Rd
+9010|147x7.7|1|0|38 Admiral Rd
+9077|124x9.6|1|0|~42 Admiral Rd
+9014|146x9.3|1|0|43 Admiral Rd
+10474|159x7.3|1|0|45 Admiral Rd
+8952|165x7.4|1|0|54 Admiral Rd
+9023|144x5.6|1|0|57 Admiral Rd
+11064|172x5.5|2|0|59R Admiral Rd
+11068|258x3.5|5|0|~59R Admiral Rd
+11011|59x3.8|1|0|~82 Admiral Rd
+11056|99x5.9|1|0|~88 Admiral Rd
+8942|168x7.3|1|0|123 Admiral Rd
+10455|147x9.3|1|1|135 Admiral Rd
+8984|154x7.4|1|0|147 Admiral Rd; 145 Admiral Rd
+9004|149x9.2|2|1|161 Admiral Rd
+10464|126x9.8|1|2|163 Admiral Rd
+9012|147x8.5|1|1|165 Admiral Rd
+9617|113x7.1|1|0|37 Albany Ave
+10721|137x8.2|1|0|39 Albany Ave
+10731|129x7.2|1|0|49 Albany Ave
+9704|87x9.3|1|0|86 Albany Ave
+9552|131x9.3|1|0|88 Albany Ave
+9705|86x8.1|1|1|90 Albany Ave
+10710|115x6.1|1|0|117 Albany Ave
+9697|90x7.2|1|1|119 Albany Ave
+9712|84x6.6|1|1|121 Albany Ave
+10711|92x6.5|1|0|123 Albany Ave
+9621|112x11.1|1|0|124 Albany Ave
+9576|124x9.2|1|1|125 Albany Ave
+9605|117x7.1|1|0|131 Albany Ave
+9592|121x7.9|1|0|133 Albany Ave
+9538|135x7.6|1|0|135 Albany Ave
+9533|136x7.6|1|0|137 Albany Ave
+9546|133x7.8|1|0|139 Albany Ave
+9649|107x8.6|1|0|141 Albany Ave
+11083|212x3.5|6|0|~144 Albany Ave
+11078|125x6.0|2|0|154 Albany Ave
+9558|130x9.4|2|2|176 Albany Ave; 178 Albany Ave
+10689|123x7.6|1|0|181 Albany Ave
+9696|91x8.3|1|1|185 Albany Ave
+10682|100x9.0|1|2|187 Albany Ave
+10680|109x8.2|2|2|189 Albany Ave
+9680|97x6.8|1|0|190 Albany Ave
+9644|108x8.1|1|2|191 Albany Ave
+9670|100x7.2|1|2|~191 Albany Ave
+9585|122x9.0|1|1|192 Albany Ave
+9512|143x9.4|2|2|193 Albany Ave; 197 Albany Ave; 195 Albany Ave
+9510|144x8.7|2|1|196 Albany Ave; 194 Albany Ave
+9628|111x10.9|2|0|202 Albany Ave; 204 Albany Ave
+9642|108x7.6|1|0|206 Albany Ave
+9664|103x9.7|1|0|207 Albany Ave
+9708|85x6.5|1|1|208 Albany Ave
+9703|88x6.0|1|1|210 Albany Ave
+9647|107x11.1|1|0|211 Albany Ave
+9311|219x6.8|3|0|214 Albany Ave; 212A Albany Ave; 212 Albany Ave
+10767|105x6.9|1|1|216 Albany Ave
+9517|140x8.5|2|0|217 Albany Ave; 219 Albany Ave
+9688|95x6.8|1|1|218 Albany Ave
+9455|160x6.9|2|1|220 Albany Ave; 222 Albany Ave
+9721|61x9.0|1|1|224 Albany Ave
+9718|79x7.3|1|0|226 Albany Ave
+10685|189x7.0|2|0|227 Albany Ave; 225 Albany Ave
+9720|69x7.2|1|1|228 Albany Ave
+9635|109x8.7|1|0|233 Albany Ave
+9397|177x7.4|2|0|237 Albany Ave; 235 Albany Ave
+10678|108x9.0|1|0|239 Albany Ave
+10676|137x6.7|1|0|249 Albany Ave
+10692|94x7.5|1|1|251 Albany Ave
+10677|95x9.0|1|1|253 Albany Ave
+9695|92x10.4|1|1|257 Albany Ave
+10684|109x8.1|2|2|259 Albany Ave
+9547|133x10.5|2|2|263 Albany Ave; 261 Albany Ave
+8031|142x5.9|2|0|274 Albany Ave; 276 Albany Ave
+8057|132x7.9|2|0|282 Albany Ave; 284 Albany Ave
+8167|80x5.8|1|1|304 Albany Ave
+10093|68x7.1|1|2|306 Albany Ave
+8170|76x7.2|1|2|308 Albany Ave
+10089|165x6.8|2|1|312 Albany Ave; 310 Albany Ave
+8086|116x7.5|2|1|314 Albany Ave; 316 Albany Ave
+10079|90x6.7|2|2|318 Albany Ave
+8182|71x11.3|1|2|320 Albany Ave
+8149|88x10.6|1|1|322 Albany Ave
+8181|71x7.2|1|0|324 Albany Ave
+7994|158x6.7|2|1|328 Albany Ave; 326 Albany Ave
+10086|162x6.7|2|2|330 Albany Ave; 332 Albany Ave
+10080|80x6.2|1|2|340 Albany Ave
+8119|103x6.1|1|1|342 Albany Ave
+10066|82x6.1|1|0|343 Albany Ave
+8134|94x7.5|1|1|344 Albany Ave
+8169|77x5.8|1|0|345 Albany Ave
+8166|80x6.0|1|0|347 Albany Ave
+10087|118x6.6|2|1|348 Albany Ave; 346 Albany Ave
+8190|61x7.4|1|0|349 Albany Ave
+10081|138x7.3|2|1|350 Albany Ave; 352 Albany Ave
+10088|86x7.3|1|1|354 Albany Ave
+1872|126x8.9|1|1|24 Allan Reynolds Lane; 28 Allan Reynolds Lane; 26 Allan Reynolds Lane
+7527|213x6.2|1|0|38 Ardwold Gt
+7704|155x5.4|1|0|65 Ardwold Gt
+6018|80x4.9|0|1|~263 Augusta Ave
+5970|90x6.2|1|1|321A Augusta Ave
+8058|130x5.8|1|0|3 Austin Cres
+8042|139x8.3|1|0|4 Austin Cres
+8070|126x6.8|1|0|5 Austin Cres
+8068|127x9.3|1|0|6 Austin Cres
+8064|128x8.0|1|0|7 Austin Cres
+8093|112x7.9|1|0|8 Austin Cres
+8038|140x8.0|1|0|9 Austin Cres
+9876|147x8.3|2|1|10 Austin Cres
+8092|113x7.5|1|0|11 Austin Cres
+8094|112x8.1|1|0|14 Austin Cres
+9869|128x6.5|1|0|15 Austin Cres
+9858|114x8.2|1|0|16 Austin Cres
+8082|117x8.0|1|1|17 Austin Cres
+9859|158x6.8|1|0|18 Austin Cres
+9851|152x6.7|1|1|19 Austin Cres
+8089|114x6.6|1|0|20 Austin Cres
+9860|109x8.8|1|0|23 Austin Cres
+8023|144x6.4|1|0|24 Austin Cres
+8192|60x3.5|1|0|~24 Austin Cres
+8097|111x6.0|1|1|17 Austin Ter
+9857|131x5.3|1|0|19 Austin Ter
+8062|129x6.2|1|0|21 Austin Ter
+9874|162x5.7|1|1|23 Austin Ter
+9855|107x5.9|1|1|25 Austin Ter
+11028|82x5.3|1|0|~26 Austin Ter
+8130|95x5.9|1|0|27 Austin Ter
+9856|125x6.8|2|1|29 Austin Ter
+8125|99x7.3|1|1|31 Austin Ter
+9864|94x9.1|1|0|33 Austin Ter
+8547|91x9.2|1|1|183 Avenue Rd
+8444|146x7.2|1|0|190 Avenue Rd
+8468|135x4.7|1|1|231 Avenue Rd
+11037|135x3.8|2|0|~280 Avenue Rd
+7792|121x10.1|1|1|290 Avenue Rd
+7837|98x11.4|1|1|292 Avenue Rd
+6385|120x8.2|1|1|70 Baldwin St
+11275|70x5.4|1|0|114R Baldwin St; 118 1/2 Baldwin St
+6253|176x4.5|2|0|117R Baldwin St; 110 Huron St; 108 Huron St
+6402|79x3.5|1|1|132A Baldwin St
+9717|80x6.9|1|0|8 Barton Ave
+9630|110x11.3|1|0|10 Barton Ave
+9342|205x7.5|2|0|18 Barton Ave; 16 Barton Ave
+3021|100x8.0|1|1|22 Barton Ave
+2872|139x6.0|2|1|33 Barton Ave; 31 Barton Ave
+3022|100x7.3|1|0|51 Barton Ave; 53 Barton Ave
+3049|95x6.5|1|0|57 Barton Ave
+2784|158x4.9|2|0|86 Barton Ave; 88 Barton Ave
+2761|161x6.4|2|0|87 Barton Ave; 89 Barton Ave
+2852|146x7.7|2|0|90A Barton Ave; 90 Barton Ave
+3007|102x6.1|1|0|91 Barton Ave
+4371|87x6.7|1|0|92 Barton Ave
+4375|153x6.4|2|1|96 Barton Ave; 94 Barton Ave
+2799|156x6.3|2|1|100 Barton Ave; 98 Barton Ave; 100A Barton Ave
+3134|81x6.7|1|0|102 Barton Ave
+3158|75x12.4|1|0|104 Barton Ave
+2697|171x6.6|2|0|112 Barton Ave; 114 Barton Ave
+3169|72x10.9|1|0|113 Barton Ave
+3068|92x6.8|1|0|115 Barton Ave
+2999|105x9.2|1|0|118 Barton Ave
+2962|113x6.0|1|1|121 Barton Ave
+2994|106x8.0|1|1|123 Barton Ave
+3053|94x11.7|1|1|129 Barton Ave
+4504|68x8.5|1|1|131 Barton Ave
+3087|89x5.7|1|1|133 Barton Ave
+3183|68x6.5|1|2|135 Barton Ave
+2841|149x7.3|2|0|136 Barton Ave; 134 Barton Ave
+2971|110x6.7|1|1|137 Barton Ave; 137A Barton Ave
+4442|74x10.3|1|0|138 Barton Ave
+3185|67x9.2|1|0|139 Barton Ave
+3112|84x8.9|1|1|140 Barton Ave
+3157|75x12.1|1|1|141 Barton Ave
+3138|80x7.1|1|1|142 Barton Ave
+3155|76x9.8|1|1|143 Barton Ave
+3012|102x7.0|1|0|144 Barton Ave
+3143|79x5.8|1|0|145 Barton Ave
+11203|178x4.6|4|0|~145 Barton Ave
+4445|171x7.2|2|1|146 Barton Ave; 148 Barton Ave
+3091|88x6.9|1|0|147 Barton Ave
+2752|163x7.0|2|1|150 Barton Ave; 152 Barton Ave
+4497|162x6.3|2|0|204 Barton Ave
+11197|188x3.3|3|0|~206 Barton Ave
+3447|152x5.1|1|2|208 Barton Ave
+4588|221x6.2|2|2|210 Barton Ave; 210A Barton Ave
+3437|153x5.7|1|1|212 Barton Ave
+3383|163x4.7|1|0|214 Barton Ave
+3304|177x6.4|2|0|216A Barton Ave; 216 Barton Ave
+3328|172x4.3|1|0|218 Barton Ave
+3558|109x4.3|1|0|220 Barton Ave
+11201|57x4.5|1|0|~220 Barton Ave
+3514|126x4.2|1|0|222 Barton Ave
+3533|117x4.4|1|0|226 Barton Ave
+1955|104x6.1|2|1|~410 Bathurst St
+1956|51x6.1|1|1|~420 Bathurst St
+5991|137x8.7|1|1|429 Bathurst St
+11283|86x4.5|1|1|~429 Bathurst St
+5888|210x6.3|2|1|445 Bathurst St; 443 Bathurst St
+10973|256x3.0|6|0|~452 Bathurst St
+5987|120x7.2|1|1|471 Bathurst St
+11278|228x2.6|5|0|~471 Bathurst St
+5985|115x7.5|1|2|473 Bathurst St
+5929|162x5.9|2|2|477 Bathurst St; 475 Bathurst St
+5899|194x5.1|3|1|479 Bathurst St; 481 Bathurst St; 483 Bathurst St
+11301|143x9.0|1|0|508 Bathurst St; 506 Bathurst St
+1895|89x8.4|1|1|510 Bathurst St
+1900|91x8.9|1|2|512 Bathurst St
+10921|82x3.9|2|0|~522 Bathurst St
+588|118x8.5|1|0|546 Bathurst St
+179|221x7.4|2|0|552 Bathurst St; 554 Bathurst St
+11264|192x2.8|4|0|~561 Bathurst St
+5055|188x7.3|3|1|563 Bathurst St; 565 Bathurst St
+1897|118x9.1|1|1|566 Bathurst St
+1898|127x7.3|1|1|568 Bathurst St
+5608|119x8.1|2|0|573 Bathurst St
+11267|221x3.3|7|0|~573 Bathurst St
+5162|149x7.6|2|2|583 Bathurst St
+10900|370x3.2|9|0|~594 Bathurst St
+5270|108x8.0|2|1|597 Bathurst St
+5611|199x7.0|3|2|601 Bathurst St; 599 Bathurst St
+193|218x7.2|2|0|602 Bathurst St; 604 Bathurst St
+527|141x9.3|1|0|606 Bathurst St
+5208|131x9.8|2|0|619 Bathurst St
+11257|60x4.3|1|0|~619 Bathurst St
+10877|115x4.3|2|0|~620 Bathurst St
+4988|220x7.4|2|0|627 Bathurst St; 629 Bathurst St
+11237|154x3.0|4|1|~627 Bathurst St
+546|135x8.6|1|1|632 Bathurst St
+4998|216x7.2|2|1|637 Bathurst St; 635 Bathurst St
+5610|102x7.3|1|2|639 Bathurst St
+592|117x9.7|1|0|642 Bathurst St
+5233|121x7.5|1|1|649 Bathurst St
+5291|98x8.2|1|2|651 Bathurst St
+5246|116x8.0|2|1|659 Bathurst St
+1801|87x10.1|1|1|668 Bathurst St
+1805|73x9.2|1|1|670 Bathurst St
+273|198x7.5|2|0|674 Bathurst St; 672 Bathurst St
+5002|213x6.8|3|0|675 Bathurst St; 673 Bathurst St
+5236|119x9.3|1|0|677 Bathurst St
+10849|195x3.0|4|0|~686 Bathurst St
+548|134x8.3|1|1|696 Bathurst St
+1800|166x6.8|1|0|700 Bathurst St
+625|104x7.4|2|0|708 Bathurst St; 710 Bathurst St
+11089|161x2.4|4|0|~853 Bathurst St
+9328|213x7.4|2|1|861 Bathurst St; 863 Bathurst St
+3014|101x8.8|1|2|894 Bathurst St
+10759|209x6.7|2|0|903 Bathurst St; 901 Bathurst St
+9301|223x6.8|3|0|923 Bathurst St; 919 Bathurst St; 921 Bathurst St
+9439|164x5.0|2|0|925 Bathurst St; 927 Bathurst St
+9713|84x9.4|1|1|1019 Bathurst St
+2611|194x6.6|2|0|1020 Bathurst St; 1018 Bathurst St
+9493|150x8.4|2|2|1023 Bathurst St; 1021 Bathurst St
+9542|134x8.8|2|1|1027 Bathurst St; 1025 Bathurst St
+9527|138x8.5|2|1|1029 Bathurst St; 1031 Bathurst St
+9524|138x8.6|2|1|1033 Bathurst St; 1035 Bathurst St
+2933|121x6.2|1|0|1036 Bathurst St
+9540|135x8.7|2|1|1037 Bathurst St; 1039 Bathurst St
+9520|139x8.5|2|1|1047 Bathurst St; 1045 Bathurst St
+9454|161x7.2|2|2|1049 Bathurst St; 1051 Bathurst St
+9526|138x7.6|2|2|1055 Bathurst St; 1053 Bathurst St
+9719|74x8.6|1|1|1061 Bathurst St
+10763|154x7.3|1|1|1065 Bathurst St
+2132|244x3.6|1|0|1100 Bathurst St
+4006|60x6.5 + 72x4.3 + 52x4.6|1|0|~1130A Bathurst St
+10078|103x5.7|1|0|1177 Bathurst St; 1177 1/2 Bathurst St
+10077|97x7.6|1|1|1215 Bathurst St; 1215A Bathurst St
+10092|167x6.6|2|1|1219 Bathurst St; 1217 Bathurst St
+10076|171x6.6|2|2|1223 Bathurst St; 1221 Bathurst St
+10075|175x6.8|2|2|1225 Bathurst St; 1227 Bathurst St
+10074|168x6.7|2|2|1229 Bathurst St; 1231 Bathurst St
+10073|180x6.6|2|2|1233 Bathurst St; 1235 Bathurst St
+10072|166x4.5|2|1|1239 Bathurst St; 1237 Bathurst St
+10337|95x2.4|1|0|~8 Bedford Rd
+11074|66x4.9|1|0|~80 Bedford Rd
+9033|140x10.0|1|0|105 Bedford Rd; 103 Bedford Rd
+10385|124x8.9|1|0|109 Bedford Rd
+10491|174x6.6|1|0|122 Bedford Rd
+9006|148x8.2|1|0|123 Bedford Rd
+9065|129x9.7|2|0|141 Bedford Rd
+10418|115x7.9|2|1|145 Bedford Rd
+10469|146x9.9|1|0|146 Bedford Rd
+9123|93x8.9|1|1|148 Bedford Rd
+9122|94x8.3|1|2|150 Bedford Rd
+9051|134x9.0|2|1|243 Bedford Rd; 245 Bedford Rd
+10435|134x9.8|2|2|249 Bedford Rd; 247 Bedford Rd
+10434|131x7.3|2|1|253 Bedford Rd; 251 Bedford Rd
+10776|107x11.5|1|3|27 Bellair St
+5905|189x6.5|2|0|26 Bellevue Ave; 24 Bellevue Ave
+6049|244x3.7|3|1|27 Bellevue Ave
+5950|133x5.9|1|1|30 Bellevue Ave
+5958|119x6.5|1|2|32 Bellevue Ave
+5961|113x6.2|1|1|34 Bellevue Ave
+11284|73x4.8|1|0|34A Bellevue Ave
+5909|186x5.3|2|0|36 Bellevue Ave; 38 Bellevue Ave
+5937|148x6.3|1|1|44 Bellevue Ave
+6057|116x5.0|1|0|56 Bellevue Ave
+5943|136x4.9|1|0|58 Bellevue Ave
+5956|121x6.8|1|1|60 Bellevue Ave
+5972|84x8.7|1|0|67 Bellevue Ave
+5947|134x6.0|1|0|68 Bellevue Ave
+6025|79x9.8|1|0|77 Bellevue Ave
+6024|99x9.4|2|0|81 Bellevue Ave; 79 Bellevue Ave
+5941|138x8.7|2|2|92 Bellevue Ave; 90 Bellevue Ave
+5893|200x7.4|2|0|104 Bellevue Ave; 102 Bellevue Ave
+10200|46x11.7|1|1|4 Belmont St
+11327|62x9.0|1|1|6 Belmont St
+11322|68x9.0|1|2|8 Belmont St
+11106|56x7.0|1|1|9 Belmont St; 7 Belmont St
+11328|68x9.0|1|2|10 Belmont St
+11107|45x7.0|1|3|11 Belmont St
+11324|75x9.0|1|2|12 Belmont St
+11105|46x7.0|1|3|13 Belmont St
+11321|70x9.0|1|2|14 Belmont St
+10207|67x4.1|1|2|15 Belmont St
+11325|66x9.0|1|2|16 Belmont St
+10206|49x7.5 + 47x7.8|1|0|17 Belmont St; 15A Belmont St
+11323|66x9.0|1|2|18 Belmont St
+11326|53x9.0|1|1|20 Belmont St
+10204|61x5.9|2|2|21 Belmont St; 23 Belmont St
+11320|71x9.0|1|1|22 Belmont St
+11330|58x9.0|1|1|24 Belmont St
+11109|46x7.0|1|2|25 Belmont St
+11329|59x9.0|1|0|26 Belmont St
+11111|129x8.7|1|1|28 Belmont St
+10205|55x5.9|2|1|29 Belmont St; 27 Belmont St
+10203|46x6.9|1|1|30 Belmont St
+11094|60x7.0|1|0|33 Belmont St; 31 Belmont St
+11049|57x3.8|2|0|~38 Belmont St
+11110|68x8.7|1|1|~38 Belmont St
+10198|57x6.9|1|1|62 Belmont St; 60 Belmont St
+8509|116x7.2|1|2|82 Belmont St
+8573|76x7.6|1|1|92 Belmont St
+8580|68x12.2|1|1|104 Belmont St
+8584|64x11.3|1|1|108 Belmont St
+8560|81x7.1|1|0|114 Belmont St
+10417|91x7.1|1|0|6 Bernard Ave
+10416|96x8.1|1|0|10 Bernard Ave
+9082|121x6.6|1|0|14 Bernard Ave
+9060|133x8.3|1|1|16 Bernard Ave
+10402|111x7.6|1|1|21 Bernard Ave
+10409|120x8.1|1|1|27 Bernard Ave
+9084|121x9.3|1|0|43 Bernard Ave
+10401|127x8.5|1|1|45 Bernard Ave
+9081|122x8.8|1|1|47 Bernard Ave
+10428|131x9.4|1|2|48 Bernard Ave
+9132|87x6.8|1|0|55 Bernard Ave
+9134|86x6.7|1|0|57 Bernard Ave
+9121|96x6.4|1|0|59 Bernard Ave
+9133|87x6.3|1|0|61 Bernard Ave
+8886|190x7.4|1|1|62A Bernard Ave
+10768|101x9.7|1|0|63 Bernard Ave
+9064|129x8.5|2|0|100 Bernard Ave
+9104|110x9.0|1|0|108 Bernard Ave
+9702|88x8.9|1|1|113 Bernard Ave
+11072|51x3.8|1|0|~113 Bernard Ave
+11063|57x3.9|1|0|~114 Bernard Ave
+9462|159x6.3|1|0|146 Bernard Ave
+8442|147x8.4|2|0|9A Berryman St; 9 Berryman St
+8587|85x10.3 + 37x6.1|1|1|15 Berryman St
+10232|121x9.0|1|1|17 Berryman St
+8443|147x7.2|1|0|19 Berryman St
+8380|177x7.2|2|0|23 Berryman St; 25 Berryman St
+10228|51x10.6|1|2|30 Berryman St
+8460|138x7.1|3|1|31 Berryman St; 33 Berryman St; 35 Berryman St
+8477|131x7.4|2|1|39 Berryman St; 37 Berryman St
+8536|102x8.5|1|0|41 Berryman St
+10226|134x8.5|2|1|42 Berryman St; 42 1/2 Berryman St; 44 Berryman St
+10231|115x7.5|1|0|45 Berryman St
+10227|123x8.5|2|2|46 Berryman St; 48 Berryman St
+11102|164x2.9|5|0|~49 Berryman St
+9734|67x3.2|1|1|54 Berryman St
+6315|96x10.8|1|1|176 Beverley St
+6290|139x9.1|1|1|203 Beverley St
+6248|180x6.7|1|0|230 Beverley St
+6277|155x5.3|1|0|243 Beverley St
+8515|114x7.6|2|1|4 Bishop St; 6 Bishop St
+8485|127x6.0|2|0|8 Bishop St; 10 Bishop St
+8525|110x7.1|2|1|14 Bishop St; 12 Bishop St
+8522|112x9.5|2|1|16 Bishop St; 18 Bishop St
+8585|63x10.3|1|0|20 Bishop St
+8583|67x8.7|1|0|22 Bishop St
+8568|79x6.6|1|0|24 Bishop St
+8575|73x5.1|1|1|26 Bishop St
+8589|53x4.2|1|2|28 Bishop St
+8521|112x7.9|2|1|30A Bishop St; 30 Bishop St
+8516|114x9.2|2|0|32 Bishop St; 34 Bishop St
+10318|47x12.8|1|2|~130 Bloor St W
+10749|86x6.3|2|2|524A Bloor St W
+5370|45x11.2|1|2|~563 Bloor St W
+4398|85x3.9|1|3|~588 Bloor St W
+11004|54x8.6|1|1|~627 Bloor St W
+1779|70x6.3|1|1|~653 Bloor St W
+11005|121x7.8|1|1|657 Bloor St W
+4426|94x6.2|2|2|~680 Bloor St W
+4427|89x3.3|1|1|~680 Bloor St W
+4514|138x3.3|2|1|~714 Bloor St W
+5336|86x5.5|1|0|10 Borden St
+5333|87x7.3|1|1|14 Borden St
+5596|126x7.6|1|1|36 Borden St
+5154|152x6.8|2|2|38 Borden St
+5591|101x6.7|2|2|40 Borden St; 42 Borden St
+5593|95x9.3|2|2|46 Borden St; 48 Borden St
+5067|185x7.2|2|1|60 Borden St
+5127|161x7.3|3|2|74 Borden St
+5248|115x9.6|1|0|79 Borden St
+5226|124x6.6|2|2|80 Borden St; 76 Borden St
+5231|122x8.8|1|1|81 Borden St
+5621|112x6.8|1|2|82 Borden St
+5267|109x7.3|1|1|84 Borden St
+5229|122x7.1|2|0|103 Borden St
+5223|126x8.4|2|0|105 Borden St; 103 1/2 Borden St
+5361|56x9.4|1|1|107 Borden St
+5633|103x7.6|1|2|109 Borden St
+11248|194x3.2|5|0|~109 Borden St
+5010|211x6.0|2|2|111 Borden St; 113 Borden St
+5261|110x5.3|2|1|116 Borden St
+5192|138x9.5|2|2|117 Borden St; 115 Borden St
+5301|96x7.6|1|2|118 Borden St
+5131|160x7.5|3|1|120 Borden St
+5197|136x7.8|2|1|129 Borden St; 131 Borden St
+5176|144x7.1|3|2|133 Borden St; 135 Borden St
+5330|88x6.1|1|2|137 Borden St
+5102|170x7.1|2|1|141 Borden St; 139 Borden St
+5146|154x6.2|1|0|142 Borden St; 142A Borden St
+5266|109x8.8|1|0|144 Borden St
+5095|172x7.1|2|0|147 Borden St; 145 Borden St
+5337|86x9.7|1|1|148 Borden St
+11252|274x3.3|6|0|~148R Borden St
+11253|449x4.3|10|0|148R Borden St
+5094|173x6.5|2|2|150 Borden St; 152 Borden St
+5120|163x6.9|3|2|163 Borden St; 161 Borden St
+5169|147x6.2|2|1|165 Borden St; 167 Borden St
+5253|112x6.8|1|2|170 Borden St
+5012|210x6.5|3|2|178 Borden St; 182 Borden St; 180 Borden St
+5071|184x6.9|2|0|215 Borden St; 217 Borden St
+5225|124x7.9|1|1|219 Borden St
+5651|76x9.7|1|2|229 Borden St
+5395|136x6.7|2|2|237 Borden St; 235 Borden St
+5305|95x6.3|1|1|239 Borden St
+5137|158x6.9|2|1|243 Borden St; 241 Borden St
+5150|153x6.9|2|1|245 Borden St; 247 Borden St
+11233|252x3.3|6|0|~245 Borden St
+5204|131x8.7|1|1|251 Borden St
+5202|134x8.6|1|2|253 Borden St
+5332|88x8.1|1|2|255 Borden St
+5354|67x7.8|1|1|257 Borden St
+5329|88x7.8|1|1|259 Borden St
+5288|99x6.4|1|2|261 Borden St
+5345|81x7.0|1|2|263 Borden St
+5303|95x5.7|1|1|296 Borden St
+11069|77x4.1|1|0|~15 Boswell Ave
+9116|104x5.9|1|0|23 Boswell Ave
+10365|104x7.5|2|0|25 Boswell Ave
+9141|73x10.4|1|0|28 Boswell Ave
+9109|106x8.8|1|0|30 Boswell Ave
+8876|196x7.3|2|0|33 Boswell Ave; 31 Boswell Ave
+10384|140x8.8|2|1|36 Boswell Ave; 38 Boswell Ave
+10770|183x7.1|1|0|38A Boswell Ave
+9061|131x7.7|1|0|39 Boswell Ave
+10378|114x6.2|2|1|41 Boswell Ave
+9126|93x7.9|1|1|45 Boswell Ave
+10391|93x6.7|1|0|50 Boswell Ave
+10366|133x6.9|2|1|51 Boswell Ave; 49 Boswell Ave
+10400|85x9.5|1|0|52 Boswell Ave
+10375|60x8.5|1|1|53 Boswell Ave
+10359|157x6.9|1|0|55 Boswell Ave
+10392|75x11.6|1|2|58 Boswell Ave
+7572|198x7.4|1|0|4 Boulton Dr
+7526|213x7.2|1|0|10 Boulton Dr
+7613|186x7.3|1|1|18 Boulton Dr
+7795|120x7.6|1|0|59 Boulton Dr
+7664|169x6.3|1|0|71 Boulton Dr
+7819|106x6.9|1|0|73 Boulton Dr
+7861|72x6.6|1|0|77 Boulton Dr
+9995|146x8.2|1|0|79 Boulton Dr
+7835|98x6.1|1|0|83 Boulton Dr
+8208|110x9.1|1|0|85 Boulton Dr
+7771|129x5.0|1|1|93 Boulton Dr
+7729|146x5.6|1|0|95 Boulton Dr
+7502|224x6.8|1|0|96 Boulton Dr
+7756|135x4.8|1|0|100 Boulton Dr
+7802|117x5.2|1|0|104 Boulton Dr
+7797|119x4.9|1|0|112 Boulton Dr
+7796|120x4.6|1|0|116 Boulton Dr
+7789|122x7.3|1|0|147 Boulton Dr
+10046|94x10.7|1|1|2 Bridgman Ave
+8037|141x6.9|2|2|6 Bridgman Ave; 4 Bridgman Ave
+8040|140x6.0|2|2|10 Bridgman Ave; 8 Bridgman Ave
+8177|72x6.0|1|2|12 Bridgman Ave
+10056|89x7.1|1|1|14 Bridgman Ave
+10045|87x5.6|1|0|16 Bridgman Ave
+5577|137x7.2|1|0|42 Brunswick Ave
+11263|178x2.8|4|0|~48 Brunswick Ave
+5268|109x10.8|1|1|61 Brunswick Ave
+5182|141x8.2|1|0|68 Brunswick Ave
+5141|157x6.4|2|0|70 Brunswick Ave; 70A Brunswick Ave
+11255|216x3.0|5|0|~71 Brunswick Ave
+5183|141x9.8|1|0|80 Brunswick Ave
+5178|143x8.5|2|2|91 Brunswick Ave
+5632|142x8.1|2|1|110 Brunswick Ave; 108 Brunswick Ave
+5640|238x4.4|2|1|115 Brunswick Ave; 119 Brunswick Ave
+5637|103x7.5|1|2|121 Brunswick Ave
+5634|94x6.3|1|1|123 Brunswick Ave
+5251|113x7.5|1|1|127 Brunswick Ave
+11249|270x3.3|9|0|~132 Brunswick Ave
+5629|134x10.4|2|2|144 Brunswick Ave; 142 Brunswick Ave
+5628|111x7.2|1|2|146 Brunswick Ave
+5257|112x6.6|1|2|148 Brunswick Ave
+5625|219x6.5|2|2|150 Brunswick Ave; 152 Brunswick Ave
+5167|148x9.6|1|2|151 Brunswick Ave
+5312|92x6.6|1|2|156 Brunswick Ave
+11243|183x2.8|5|0|~161R Brunswick Ave
+11245|253x3.2|6|0|161R Brunswick Ave
+5159|150x7.3|2|2|174 Brunswick Ave
+5256|112x4.0|2|2|174R Brunswick Ave
+5209|130x6.0|1|1|175 Brunswick Ave
+5343|83x6.0|2|1|177 Brunswick Ave
+5191|139x5.5|3|1|178 Brunswick Ave; 176 Brunswick Ave
+5297|96x7.6|1|0|180 Brunswick Ave
+5284|100x6.1|2|0|181 Brunswick Ave
+5280|103x6.8|1|1|182 Brunswick Ave
+5258|112x5.0|3|0|183 Brunswick Ave; 185 Brunswick Ave
+5292|98x5.6|1|1|191 Brunswick Ave
+5309|94x8.0|1|0|193 Brunswick Ave
+5307|95x8.0|1|1|195 Brunswick Ave
+5213|130x7.3|2|1|197 Brunswick Ave; 199 Brunswick Ave
+5252|113x7.7|2|1|198 Brunswick Ave
+5410|79x7.3|1|1|201 Brunswick Ave
+11240|201x3.0|5|0|~202 Brunswick Ave
+5319|91x7.1|2|0|204 Brunswick Ave
+5358|63x7.4|2|1|206 Brunswick Ave
+5281|102x6.2|1|0|209 Brunswick Ave
+5241|118x7.2|1|1|211 Brunswick Ave
+5290|98x5.8|2|2|213 Brunswick Ave
+5224|125x8.0|2|1|216 Brunswick Ave
+5348|76x5.8|1|1|217 Brunswick Ave
+5133|159x5.6|2|2|218 Brunswick Ave; 220 Brunswick Ave
+5318|91x8.1|1|0|234 Brunswick Ave
+5277|105x8.3|1|0|238 Brunswick Ave
+5185|141x8.8|2|2|245 Brunswick Ave; 243 Brunswick Ave
+5300|96x11.7|2|0|246 Brunswick Ave; 244 Brunswick Ave
+5316|91x7.4|2|2|253 Brunswick Ave
+11231|154x2.6|4|0|~260 Brunswick Ave
+5041|195x6.3|2|1|265 Brunswick Ave; 267 Brunswick Ave
+5276|105x8.7|1|1|271 Brunswick Ave
+5086|177x5.9|2|2|272 Brunswick Ave; 274 Brunswick Ave
+5304|95x8.4|2|2|273 Brunswick Ave
+5089|176x7.1|2|2|278 Brunswick Ave; 276 Brunswick Ave
+11232|224x3.6|5|0|~278 Brunswick Ave
+5179|143x8.4|2|1|285 Brunswick Ave; 283 Brunswick Ave
+5390|89x8.8|2|2|287 Brunswick Ave
+5238|119x5.9|1|1|289 Brunswick Ave
+5388|107x4.7|1|2|~296 Brunswick Ave
+9596|119x8.8|1|1|312 Brunswick Ave
+9541|134x9.0|1|1|313 Brunswick Ave
+9692|94x8.7|1|1|314 Brunswick Ave
+9562|128x7.8|1|1|315 Brunswick Ave
+10599|126x8.3|1|0|323 Brunswick Ave
+10608|133x7.8|1|0|343 Brunswick Ave
+10597|130x10.5|1|0|344 Brunswick Ave
+11087|72x4.0|1|0|~344 Brunswick Ave
+9548|132x9.5|1|1|345 Brunswick Ave
+9679|98x8.7|1|2|347 Brunswick Ave
+9582|122x10.3|1|1|350 Brunswick Ave
+9687|95x8.9|1|1|356 Brunswick Ave
+9531|136x7.8|1|0|370 Brunswick Ave; 372 Brunswick Ave
+10714|135x7.8|1|0|~370 Brunswick Ave
+11085|118x3.6|2|0|~388 Brunswick Ave
+10615|147x3.4|1|0|~391 Brunswick Ave
+9513|143x7.5|1|0|395 Brunswick Ave
+10616|124x8.7|1|0|417 Brunswick Ave
+9522|138x8.8|1|1|423 Brunswick Ave
+10701|97x9.7|1|1|424 Brunswick Ave
+9507|145x7.8|1|1|456 Brunswick Ave
+9501|148x8.0|1|2|458 Brunswick Ave
+9511|144x7.5|1|1|460 Brunswick Ave
+9567|126x7.9|1|1|462 Brunswick Ave
+9525|138x7.8|1|2|464 Brunswick Ave
+9477|154x5.8|1|1|466 Brunswick Ave
+9655|104x8.9|1|1|475 Brunswick Ave
+9544|133x6.9|2|0|478 Brunswick Ave
+9569|126x9.2|1|0|480 Brunswick Ave
+9570|126x9.3|1|1|481 Brunswick Ave
+9578|123x9.0|1|0|482 Brunswick Ave
+10648|116x10.0|1|1|483 Brunswick Ave
+9588|122x9.0|1|0|484 Brunswick Ave
+9574|125x10.3|1|0|486 Brunswick Ave
+10665|148x8.3|1|0|488 Brunswick Ave
+9506|145x6.8|1|0|490 Brunswick Ave
+9686|96x10.0|1|0|491 Brunswick Ave
+11012|59x3.6|2|0|~491 Brunswick Ave
+9641|108x8.9|1|0|492 Brunswick Ave
+10646|112x9.1|1|0|493 Brunswick Ave
+10661|134x8.7|1|0|494 Brunswick Ave
+9523|138x6.2|1|0|496 Brunswick Ave
+9636|109x9.5|1|0|498 Brunswick Ave
+9657|104x8.1|1|1|508 Brunswick Ave
+10651|129x8.3|2|1|509 Brunswick Ave
+9675|98x8.4|1|1|514 Brunswick Ave
+9600|117x7.8|1|0|519 Brunswick Ave
+9639|109x8.8|1|0|520 Brunswick Ave
+10647|115x8.9|1|0|529 Brunswick Ave
+9654|106x8.9|1|1|534 Brunswick Ave
+10670|86x8.7|4|3|~538 Brunswick Ave
+11097|71x8.8|1|5|538 Brunswick Ave
+10645|110x7.1|1|1|539 Brunswick Ave
+6220|223x7.0|3|0|11 Cecil St; 9 Cecil St; 15 Cecil St
+6263|166x6.8|2|0|17 Cecil St; 204 Beverley St
+6282|148x7.6|2|0|19 Cecil St; 17A Cecil St
+6279|152x6.2|2|0|21 Cecil St; 21A Cecil St
+11274|191x3.0|3|0|~41 Cecil St
+6289|140x9.9|1|0|43 Cecil St
+11254|58x3.9|2|0|59 Chapel Hospice Lane
+8910|181x7.4|2|1|7 Chicora Ave; 9 Chicora Ave
+11048|56x4.6|1|0|~15 Chicora Ave
+9101|112x9.5|1|2|22 Chicora Ave
+9067|128x8.3|1|1|27 Chicora Ave
+9096|113x8.0|1|2|28 Chicora Ave
+11046|239x3.1|5|0|~28 Chicora Ave
+9039|137x7.8|1|1|29 Chicora Ave
+8860|201x6.8|2|1|30 Chicora Ave; 32 Chicora Ave
+9074|124x8.1|1|1|31 Chicora Ave
+10436|178x7.3|1|0|33 Chicora Ave
+10433|147x8.1|1|0|34 Chicora Ave
+9070|125x7.4|2|1|35 Chicora Ave
+9127|91x8.8|1|1|37 Chicora Ave
+9112|105x11.6|1|2|43 Chicora Ave
+9053|134x7.7|1|0|46 Chicora Ave
+2941|119x6.3|2|2|97 Christie St
+3111|84x6.2|1|1|99 Christie St
+3200|48x5.7|1|0|101 Christie St
+11207|269x3.4|5|0|~101 Christie St
+2652|180x5.4|2|0|103 Christie St; 105 Christie St
+3140|80x6.4|1|0|107 Christie St
+3334|171x7.4|1|1|118 Christie St
+4499|138x8.9|1|1|120 Christie St
+3539|116x7.4|1|1|126 Christie St
+3272|186x6.3|2|2|128 Christie St; 130 Christie St
+3228|220x7.1|3|2|134 Christie St; 132 Christie St; 136 Christie St
+3036|97x5.9|1|1|135 Christie St
+3037|97x5.5|1|2|137 Christie St
+3167|72x7.6|1|2|141 Christie St
+2575|215x6.7|2|0|147 Christie St; 149 Christie St
+3507|131x6.5|2|0|150 Christie St; 146 1/2 Christie St; 148 Christie St
+3510|130x7.3|3|0|152 Christie St
+3897|71x9.5|1|2|154A Christie St
+4494|64x9.0|1|1|154 Christie St
+4441|201x6.9|2|0|155 Christie St; 157 Christie St
+3230|217x6.9|3|1|164 Christie St; 162 Christie St; 160 Christie St
+4495|90x6.6|1|1|165 Christie St
+4496|223x6.7|2|1|166 Christie St; 168 Christie St; 166 1/2 Christie St
+11180|158x3.0|3|0|~166 Christie St
+2842|148x6.3|3|2|167 Christie St; 169 Christie St
+3001|104x6.5|1|2|171 Christie St
+3076|90x6.4|1|1|173 Christie St
+2871|139x6.2|1|0|175 Christie St
+3027|99x7.0|1|2|197 Christie St; 195 Christie St
+2915|124x5.8|2|1|199 Christie St
+3150|77x4.2|1|0|201 Christie St
+11176|100x4.3|2|0|~201R Christie St
+3126|82x4.4|1|0|203 Christie St
+4492|56x2.5|1|0|205 Christie St
+2960|113x5.4|1|1|207 Christie St
+4486|96x7.9|1|2|209 Christie St
+3122|83x7.4|1|1|211 Christie St
+4490|187x6.8|2|0|212 Christie St; 214 Christie St
+2623|189x7.0|2|0|215 Christie St; 213 Christie St
+11165|189x4.5|4|0|~215 Christie St
+3089|88x7.4|1|0|217 Christie St
+2789|158x7.4|2|1|219 Christie St; 221 Christie St
+3503|135x6.2|1|2|220 Christie St
+4489|163x6.5|3|1|223 Christie St; 225 Christie St
+2589|206x6.2|2|1|233 Christie St; 235 Christie St
+3015|101x7.7|1|1|237 Christie St
+2583|209x7.4|3|1|241 Christie St; 239 Christie St; 243 Christie St
+3331|172x6.8|2|0|242 Christie St; 240 Christie St
+2819|153x7.2|2|2|247 Christie St; 245 Christie St
+3011|102x3.4|1|1|249 Christie St; 25 Yarmouth Rd; 23 Yarmouth Rd
+3250|193x6.9|2|1|250 Christie St; 252 Christie St
+3098|86x7.2|1|1|263 Christie St
+3080|90x6.7|1|1|265 Christie St
+2886|136x6.3|2|0|269 Christie St; 267 Christie St
+2576|214x4.9|1|1|271 Christie St; 271A Christie St
+3135|81x6.9|1|1|273 Christie St
+3065|93x7.0|1|1|275 Christie St
+3052|94x5.4|1|2|277 Christie St
+3149|77x5.8|1|1|279 Christie St
+3188|66x7.2|1|0|281 Christie St
+3029|98x7.3|1|0|283 Christie St

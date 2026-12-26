@@ -1,0 +1,315 @@
+{
+ "n": 6661,
+ "missing": 0,
+ "totals": {
+  "homes": 51263,
+  "people": 90138,
+  "jobs": 108671
+ },
+ "use": {
+  "n": 3420,
+  "right": 0.7883,
+  "balanced": 0.6949,
+  "each": {
+   "house": [
+    1995,
+    2380
+   ],
+   "apartment": [
+    125,
+    304
+   ],
+   "business or mixed": [
+    430,
+    535
+   ],
+   "institution": [
+    146,
+    201
+   ]
+  }
+ },
+ "use, not house-sized": {
+  "n": 2309,
+  "right": 0.7068,
+  "balanced": 0.6801,
+  "each": {
+   "house": [
+    939,
+    1313
+   ],
+   "apartment": [
+    125,
+    285
+   ],
+   "business or mixed": [
+    422,
+    516
+   ],
+   "institution": [
+    146,
+    195
+   ]
+  }
+ },
+ "confused": [
+  [
+   "house called apartment",
+   319
+  ],
+  [
+   "apartment called business or mixed",
+   133
+  ],
+  [
+   "house called business or mixed",
+   64
+  ],
+  [
+   "business or mixed called apartment",
+   59
+  ],
+  [
+   "apartment called house",
+   40
+  ],
+  [
+   "institution called business or mixed",
+   37
+  ],
+  [
+   "business or mixed called institution",
+   26
+  ],
+  [
+   "business or mixed called house",
+   19
+  ],
+  [
+   "institution called apartment",
+   9
+  ]
+ ],
+ "confidence": {
+  "high": [
+   384,
+   457
+  ],
+  "medium": [
+   2170,
+   2717
+  ],
+  "low": [
+   142,
+   246
+  ]
+ },
+ "confidence, not house-sized": {
+  "high": [
+   358,
+   430
+  ],
+  "medium": [
+   1150,
+   1666
+  ],
+  "low": [
+   124,
+   213
+  ]
+ },
+ "counted homes": {
+  "AI": {
+   "n": 163,
+   "median miss": 0.2963,
+   "within 25%": 69,
+   "too low": 113,
+   "est total": 13668,
+   "real total": 15071
+  },
+  "floor area / 90": {
+   "n": 163,
+   "median miss": 0.5,
+   "within 25%": 37,
+   "too low": 132,
+   "est total": 16337,
+   "real total": 15071
+  }
+ },
+ "range holds": [
+  106,
+  163
+ ],
+ "areas": {
+  "n": 82,
+  "homes": {
+   "AI": {
+    "miss share": 0.2936,
+    "est total": 42385,
+    "real total": 34692.0,
+    "total off": 0.2218
+   },
+   "floor area / 90": {
+    "miss share": 1.4564,
+    "est total": 72457,
+    "real total": 34692.0,
+    "total off": 1.0886
+   }
+  },
+  "people": {
+   "AI": {
+    "miss share": 0.3681,
+    "est total": 74922,
+    "real total": 55655.0,
+    "total off": 0.3462
+   }
+  }
+ },
+ "jobs": {
+  "est": 25748,
+  "city": 22890,
+  "year": 2025,
+  "floor covered": 1.0,
+  "split": {
+   "shops": 615.648,
+   "office": 4570.6513,
+   "institution": 20545.7007,
+   "none": 16.1
+  },
+  "city split": {
+   "office": 2360,
+   "shops": 2520,
+   "institution": 17960
+  }
+ },
+ "unfinished": {
+  "n": 9,
+  "homes": 1902.0,
+  "but on a rental registry": [
+   "153 St George St"
+  ],
+  "list": [
+   [
+    "1305 Bay St; 48 Scollard St;",
+    250.0
+   ],
+   [
+    "302 Bloor St W; 308 Bloor St",
+    160.0
+   ],
+   [
+    "201 Davenport Rd; 205 Davenp",
+    45.0
+   ],
+   [
+    "27 Yorkville Ave; 37 Yorkvil",
+    1080.0
+   ],
+   [
+    "312 Palmerston Blvd",
+    18.0
+   ],
+   [
+    "310 Palmerston Blvd; 510 Col",
+    48.0
+   ],
+   [
+    "33 Avenue Rd; 136 Yorkville ",
+    250.0
+   ],
+   [
+    "153 St George St",
+    36.0
+   ],
+   [
+    "593 Bloor St W; 597 Bloor St",
+    15.0
+   ]
+  ]
+ },
+ "homes in use": 40026.37,
+ "area ids": [
+  "35204602",
+  "35204603",
+  "35204618",
+  "35200903",
+  "35200905",
+  "35200906",
+  "35200907",
+  "35200908",
+  "35200909",
+  "35200910",
+  "35200911",
+  "35200912",
+  "35200913",
+  "35204157",
+  "35201050",
+  "35201051",
+  "35201052",
+  "35201053",
+  "35201054",
+  "35201055",
+  "35201056",
+  "35201057",
+  "35201058",
+  "35201059",
+  "35201060",
+  "35201061",
+  "35201062",
+  "35204091",
+  "35201063",
+  "35201064",
+  "35201065",
+  "35201066",
+  "35201067",
+  "35201068",
+  "35201069",
+  "35201070",
+  "35201071",
+  "35201073",
+  "35200988",
+  "35202807",
+  "35202808",
+  "35202817",
+  "35202818",
+  "35202820",
+  "35200895",
+  "35200896",
+  "35201023",
+  "35201024",
+  "35204601",
+  "35200892",
+  "35200893",
+  "35200894",
+  "35201025",
+  "35201026",
+  "35201027",
+  "35201028",
+  "35201029",
+  "35201030",
+  "35201031",
+  "35201032",
+  "35201033",
+  "35201034",
+  "35201035",
+  "35201036",
+  "35201038",
+  "35201039",
+  "35201040",
+  "35201041",
+  "35201044",
+  "35201045",
+  "35201046",
+  "35201047",
+  "35201048",
+  "35201049",
+  "35203991",
+  "35204595",
+  "35204596",
+  "35204597",
+  "35204598",
+  "35204599",
+  "35204600",
+  "35201437"
+ ]
+}

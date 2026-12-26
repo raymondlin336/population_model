@@ -1,0 +1,824 @@
+id|footprint_m2 x average_height_m, per piece|lots|touching|address (~ = none of its own, this is the nearest)
+7712|125x7.7|1|0|20 Boyton Rd
+10004|135x8.9|1|1|24 Boyton Rd
+7455|173x7.0|2|0|25 Boyton Rd; 23 Boyton Rd
+9982|162x6.1|2|0|27 Boyton Rd; 29 Boyton Rd
+7578|143x7.3|2|0|31 Boyton Rd; 33 Boyton Rd
+7436|180x7.0|2|0|35 Boyton Rd; 37 Boyton Rd
+7418|205x7.3|2|0|36 Boyton Rd; 34 Boyton Rd
+10006|95x7.5|1|1|38 Boyton Rd
+9979|148x7.3|2|0|39 Boyton Rd; 41 Boyton Rd
+10003|119x6.3|1|1|40 Boyton Rd
+8198|67x8.6|1|0|42 Boyton Rd
+7842|109x5.8|1|0|43 Boyton Rd
+1010|154x6.3|1|0|1 Braemar Ave
+2130|148x7.1|1|1|3 Braemar Ave
+2132|160x6.7|1|1|5 Braemar Ave
+1017|152x6.8|1|0|7 Braemar Ave
+1005|156x6.1|1|0|11 Braemar Ave
+979|162x6.5|2|0|14 Braemar Ave
+2131|148x6.8|1|0|15 Braemar Ave
+882|194x6.3|1|0|17 Braemar Ave
+1063|134x6.5|1|1|18 Braemar Ave
+1102|119x4.4|1|0|20 Braemar Ave
+1025|148x6.2|1|0|21 Braemar Ave
+1113|115x6.0|1|0|22 Braemar Ave
+972|165x6.6|1|0|24 Braemar Ave
+923|179x6.2|1|0|25 Braemar Ave
+1008|155x6.6|1|0|26 Braemar Ave
+993|160x6.0|1|0|27 Braemar Ave
+2668|160x5.9|1|0|28 Braemar Ave
+924|179x7.1|1|0|30 Braemar Ave
+1056|137x7.1|1|0|31 Braemar Ave
+910|185x7.0|1|0|32 Braemar Ave
+1060|135x7.0|1|0|33 Braemar Ave
+999|157x7.2|1|0|34 Braemar Ave
+2684|137x6.3|1|0|35 Braemar Ave
+1009|155x7.0|1|0|36 Braemar Ave
+1084|125x7.4|1|0|39 Braemar Ave
+1035|145x6.4|1|0|40 Braemar Ave
+2138|127x7.2|1|1|42 Braemar Ave
+994|159x5.9|1|0|43 Braemar Ave
+1082|125x6.0|1|1|44 Braemar Ave
+1076|128x6.1|1|0|45 Braemar Ave
+2143|137x6.9|1|1|46 Braemar Ave
+1162|104x8.1|1|1|47 Braemar Ave
+1077|127x6.0|1|1|48 Braemar Ave
+2140|139x7.0|1|1|50 Braemar Ave
+2139|136x5.9|1|1|52 Braemar Ave
+1031|147x6.5|1|0|53 Braemar Ave
+2142|129x7.7|1|1|54 Braemar Ave
+1124|114x4.7|1|0|55 Braemar Ave
+2141|121x8.2|1|1|56 Braemar Ave
+967|167x7.4|1|0|57 Braemar Ave
+959|169x6.9|1|0|59 Braemar Ave
+838|206x7.0|2|0|93 Braemar Ave; 91 Braemar Ave
+963|168x7.3|1|0|98 Braemar Ave
+1899|116x6.3|1|1|100 Braemar Ave
+827|209x6.0|1|0|103 Braemar Ave
+813|213x7.0|2|1|106 Braemar Ave; 104 Braemar Ave
+1238|83x6.6|1|0|107 Braemar Ave
+1230|86x7.1|1|0|109 Braemar Ave
+832|207x7.3|1|0|110 Braemar Ave; 108 Braemar Ave
+810|215x6.9|1|0|112 Braemar Ave; 114 Braemar Ave
+825|210x7.1|2|0|116 Braemar Ave; 118 Braemar Ave
+808|217x7.1|1|0|122 Braemar Ave; 120 Braemar Ave
+839|206x7.2|1|0|130 Braemar Ave; 128 Braemar Ave
+13619|165x2.3|3|0|~133 Braemar Ave
+826|209x6.7|1|0|134 Braemar Ave; 132 Braemar Ave
+6567|146x8.3|1|0|18 Briar Hill Ave
+13612|57x6.9|1|1|~18 Briar Hill Ave
+3850|200x5.9|2|0|19 Briar Hill Ave; 21 Briar Hill Ave
+4055|135x7.8|1|0|25 Briar Hill Ave
+4291|100x6.6|1|0|27 Briar Hill Ave
+4133|121x7.0|1|0|28 Briar Hill Ave
+4420|81x5.5|1|0|~28 Briar Hill Ave
+4332|93x6.1|1|0|31 Briar Hill Ave
+6578|152x6.1|1|0|34 Briar Hill Ave
+4172|114x6.2|1|0|35 Briar Hill Ave
+6571|142x8.4|2|1|40 Briar Hill Ave
+6566|137x6.6|1|1|41 Briar Hill Ave
+4061|133x6.4|1|1|44 Briar Hill Ave
+6580|96x6.2|1|1|45 Briar Hill Ave
+6569|104x6.4|1|0|49 Briar Hill Ave
+3947|158x6.3|1|1|50 Briar Hill Ave
+4392|85x8.5|1|1|52 Briar Hill Ave
+6575|96x8.6|1|0|53 Briar Hill Ave
+7219|94x8.6|1|0|55 Briar Hill Ave
+4143|120x8.7|1|0|72 Briar Hill Ave
+4060|134x9.5|1|0|80 Briar Hill Ave
+3980|153x7.1|2|0|92 Briar Hill Ave; 94 Briar Hill Ave
+3989|151x7.1|1|0|100 Briar Hill Ave
+4407|83x7.0|1|1|101 Briar Hill Ave
+4357|91x6.6|1|1|103 Briar Hill Ave
+4377|88x6.3|1|1|105 Briar Hill Ave
+4054|135x6.6|1|0|106 Briar Hill Ave
+4404|84x6.5|1|1|107 Briar Hill Ave
+4113|124x5.8|1|0|112 Briar Hill Ave
+4075|131x6.6|1|0|113 Briar Hill Ave
+3963|156x6.0|2|0|117 Briar Hill Ave; 119 Briar Hill Ave
+4030|141x6.2|2|0|118 Briar Hill Ave; 116 Briar Hill Ave
+3982|153x6.0|1|0|122 Briar Hill Ave
+6524|129x8.0|1|1|126 Briar Hill Ave
+4126|122x7.4|1|0|127 Briar Hill Ave
+4103|126x8.8|1|1|130 Briar Hill Ave
+4456|72x8.2|1|0|131 Briar Hill Ave
+6561|101x12.2|2|1|132 Briar Hill Ave
+4339|92x5.6|1|0|135 Briar Hill Ave
+6522|109x6.9|1|1|137 Briar Hill Ave
+6527|93x8.6|2|1|138 Briar Hill Ave
+6521|114x7.9|1|1|141 Briar Hill Ave
+3901|176x6.8|3|0|142 Briar Hill Ave; 144 Briar Hill Ave
+4401|84x6.5|1|0|145 Briar Hill Ave
+4277|101x7.0|1|1|147 Briar Hill Ave
+3913|170x7.0|2|0|150 Briar Hill Ave; 148 Briar Hill Ave
+4100|126x7.0|1|1|151 Briar Hill Ave
+4032|140x6.6|1|1|152 Briar Hill Ave
+4367|89x6.5|1|1|153 Briar Hill Ave
+4341|92x6.0|1|1|156 Briar Hill Ave
+4005|146x7.4|1|1|157 Briar Hill Ave
+6545|88x6.2|1|1|158 Briar Hill Ave
+6536|84x9.0|1|1|160 Briar Hill Ave
+3882|184x7.2|2|0|163 Briar Hill Ave; 159 Briar Hill Ave
+4162|116x7.9|1|0|166 Briar Hill Ave
+4140|120x6.6|1|0|168 Briar Hill Ave
+6534|108x6.6|1|0|169 Briar Hill Ave
+4004|146x7.0|2|1|175 Briar Hill Ave; 173 Briar Hill Ave
+4082|130x6.3|1|0|176 Briar Hill Ave
+4329|94x6.4|1|1|179 Briar Hill Ave
+6558|109x5.8|1|1|180 Briar Hill Ave
+3858|196x6.4|2|0|181 Briar Hill Ave; 183 Briar Hill Ave
+6533|118x6.3|1|1|182 Briar Hill Ave
+4361|90x6.1|1|1|184 Briar Hill Ave
+4359|91x6.5|1|0|185 Briar Hill Ave
+4111|125x6.1|1|1|192 Briar Hill Ave
+4062|133x7.1|1|0|196 Briar Hill Ave
+3934|163x6.0|1|0|200 Briar Hill Ave
+4206|110x8.6|1|0|212 Briar Hill Ave
+4025|141x5.2|1|0|213 Briar Hill Ave
+4276|101x6.4|1|0|214 Briar Hill Ave
+4211|110x5.9|1|0|215 Briar Hill Ave
+6546|121x6.7|1|1|216 Briar Hill Ave
+4439|78x5.9|1|1|218 Briar Hill Ave
+4046|137x6.7|1|0|219 Briar Hill Ave
+4222|108x11.4|1|0|220 Briar Hill Ave
+6560|139x8.6|1|0|221 Briar Hill Ave
+6554|109x8.3|1|0|224 Briar Hill Ave
+4313|97x5.9|1|0|225 Briar Hill Ave
+6519|103x8.0|1|0|226 Briar Hill Ave
+4144|119x8.5|1|0|227 Briar Hill Ave
+4455|72x7.4|1|0|228 Briar Hill Ave
+6518|135x7.3|1|0|229 Briar Hill Ave
+4452|73x9.5|1|0|230 Briar Hill Ave
+4202|111x7.6|1|0|235 Briar Hill Ave
+4385|87x5.8|1|1|240 Briar Hill Ave
+3972|155x6.4|2|0|242 Briar Hill Ave; 244 Briar Hill Ave
+4325|94x5.7|1|1|246 Briar Hill Ave
+4353|91x8.3|1|0|247 Briar Hill Ave
+4383|87x5.7|1|1|248 Briar Hill Ave
+3883|184x5.3|2|0|250 Briar Hill Ave; 252 Briar Hill Ave
+4413|82x4.8|1|1|251 Briar Hill Ave
+4428|80x5.2|1|1|253 Briar Hill Ave
+4410|83x5.8|1|1|254 Briar Hill Ave
+4419|81x5.0|1|1|257 Briar Hill Ave
+4421|81x6.4|1|1|258 Briar Hill Ave
+4363|90x5.7|1|1|260 Briar Hill Ave
+4310|97x5.8|1|1|261 Briar Hill Ave
+4429|80x5.9|1|1|262 Briar Hill Ave
+4444|76x5.3|1|1|263 Briar Hill Ave
+4438|78x6.0|1|1|264 Briar Hill Ave
+4158|116x5.8|1|1|265 Briar Hill Ave
+4142|120x5.8|1|1|266 Briar Hill Ave
+4137|121x6.9|1|1|267 Briar Hill Ave
+4121|123x5.6|1|1|269 Briar Hill Ave
+4309|97x6.1|1|1|270 Briar Hill Ave
+5451|85x6.0|1|1|272 Briar Hill Ave
+6506|96x7.0|2|1|273 Briar Hill Ave
+5111|103x5.7|1|1|275 Briar Hill Ave
+5482|83x6.3|2|0|276 Briar Hill Ave
+6474|93x8.3|1|0|278 Briar Hill Ave
+6490|118x5.7|2|1|279 Briar Hill Ave
+6505|81x5.1|1|2|281 Briar Hill Ave
+4805|127x5.9|1|0|284 Briar Hill Ave
+5036|108x5.2|2|2|285 Briar Hill Ave
+5007|110x6.1|1|1|286 Briar Hill Ave
+5356|90x5.3|1|1|287 Briar Hill Ave
+4813|126x9.3|1|1|288 Briar Hill Ave
+5042|108x5.5|1|1|289 Briar Hill Ave
+5133|102x12.6|1|0|290 Briar Hill Ave
+4874|120x7.6|1|1|292 Briar Hill Ave
+5592|77x5.4|1|1|293 Briar Hill Ave
+5215|97x6.3|1|1|294 Briar Hill Ave
+5192|98x6.1|1|1|296 Briar Hill Ave
+5067|106x8.6|1|1|297 Briar Hill Ave; 299 Briar Hill Ave
+5076|105x6.2|1|1|~297 Briar Hill Ave
+4872|120x5.8|1|1|300 Briar Hill Ave
+5009|110x6.8|1|1|301 Briar Hill Ave
+5322|91x5.7|1|1|304 Briar Hill Ave
+5168|100x6.8|1|1|305 Briar Hill Ave
+5134|102x6.3|2|1|307 Briar Hill Ave
+5446|85x5.2|1|1|309 Briar Hill Ave
+4884|119x5.7|2|1|313 Briar Hill Ave
+4774|130x6.1|1|1|315 Briar Hill Ave
+5092|104x6.0|2|1|317 Briar Hill Ave
+4909|117x6.4|1|1|319 Briar Hill Ave
+4920|116x5.9|2|1|321 Briar Hill Ave
+4897|118x5.8|1|1|333 Briar Hill Ave
+5113|103x6.5|1|1|337 Briar Hill Ave
+4876|120x6.1|1|1|339 Briar Hill Ave
+6516|121x5.7|1|1|341 Briar Hill Ave
+4673|147x7.6|1|1|346 Briar Hill Ave
+4977|112x9.5|1|1|347 Briar Hill Ave
+5128|102x6.0|1|0|348 Briar Hill Ave
+4886|119x7.1|2|1|349 Briar Hill Ave
+6486|98x8.5|1|0|350 Briar Hill Ave
+5373|89x6.8|1|1|351 Briar Hill Ave
+5358|89x6.1|1|1|352 Briar Hill Ave
+5427|86x7.5|1|0|353 Briar Hill Ave
+6462|118x6.3|1|1|354 Briar Hill Ave
+6497|83x6.3|1|0|355 Briar Hill Ave
+6471|122x5.6|1|1|356 Briar Hill Ave
+6458|89x7.0|1|1|358 Briar Hill Ave
+5391|88x6.4|1|1|360 Briar Hill Ave
+5566|78x6.2|1|1|362 Briar Hill Ave
+5618|73x6.1|1|1|364 Briar Hill Ave
+6465|125x6.5|1|1|366 Briar Hill Ave
+5003|110x9.2|1|0|404 Briar Hill Ave
+4991|111x7.7|1|3|405 Briar Hill Ave
+5118|103x6.7|1|0|406 Briar Hill Ave
+4676|145x7.4|1|1|407 Briar Hill Ave
+6480|140x7.2|1|0|408 Briar Hill Ave
+6445|139x6.0|2|1|409 Briar Hill Ave
+4847|122x7.8|1|0|412 Briar Hill Ave
+6444|120x6.6|1|1|413 Briar Hill Ave
+5091|104x6.7|1|0|414 Briar Hill Ave
+5250|95x6.1|1|0|416 Briar Hill Ave
+4789|129x6.7|1|0|417 Briar Hill Ave
+5105|104x6.6|1|0|420 Briar Hill Ave
+6450|133x7.8|1|0|421 Briar Hill Ave
+4821|125x6.9|1|0|424 Briar Hill Ave
+5131|102x8.4|1|0|425 Briar Hill Ave
+5046|107x6.7|1|0|429 Briar Hill Ave
+5117|103x8.1|1|0|433 Briar Hill Ave
+4648|150x6.7|1|0|437 Briar Hill Ave
+4640|153x6.4|1|0|439 Briar Hill Ave
+4913|117x7.0|1|0|441 Briar Hill Ave
+5589|77x12.0|1|0|445 Briar Hill Ave
+4573|188x6.4|2|0|446 Briar Hill Ave
+4826|124x7.3|1|0|447 Briar Hill Ave
+4875|120x7.5|1|0|449 Briar Hill Ave
+5066|106x6.8|1|0|450 Briar Hill Ave
+4976|112x6.4|1|0|451 Briar Hill Ave
+4741|135x6.1|1|0|453 Briar Hill Ave
+5068|106x6.6|1|0|454 Briar Hill Ave
+4966|113x5.9|1|0|455 Briar Hill Ave
+5237|96x6.9|1|0|457 Briar Hill Ave
+5031|109x6.5|1|0|458 Briar Hill Ave
+5078|105x6.6|1|0|459 Briar Hill Ave
+5216|97x6.5|1|0|461 Briar Hill Ave
+5019|110x6.3|1|0|462 Briar Hill Ave
+5129|102x6.1|1|0|463 Briar Hill Ave
+4933|116x6.4|1|0|465 Briar Hill Ave
+5059|107x6.4|1|1|466 Briar Hill Ave
+4880|120x6.3|1|0|467 Briar Hill Ave
+4767|131x6.6|1|0|469 Briar Hill Ave
+6449|132x6.4|1|0|471 Briar Hill Ave
+4799|128x6.3|1|1|472 Briar Hill Ave
+4854|121x6.3|1|0|473 Briar Hill Ave
+5193|98x6.5|1|0|476 Briar Hill Ave
+4682|144x7.9|1|0|479 Briar Hill Ave
+5106|104x6.4|1|0|480 Briar Hill Ave
+4667|148x8.2|1|1|481 Briar Hill Ave
+5163|100x4.9|1|1|483 Briar Hill Ave
+4987|111x6.6|1|0|484 Briar Hill Ave
+4755|133x6.4|1|0|485 Briar Hill Ave
+5021|109x7.0|1|0|486 Briar Hill Ave
+4993|111x6.8|1|0|487 Briar Hill Ave
+4708|140x7.4|1|0|488 Briar Hill Ave; 11 Mona Dr
+5201|97x6.1|1|0|489 Briar Hill Ave
+4835|123x6.7|1|0|490 Briar Hill Ave
+4953|114x6.5|1|0|492 Briar Hill Ave
+5361|89x6.0|1|0|493 Briar Hill Ave
+5029|109x7.0|1|0|495 Briar Hill Ave
+4618|165x5.4|1|0|496 Briar Hill Ave
+5135|102x6.1|1|0|497 Briar Hill Ave
+4864|121x5.9|1|0|499 Briar Hill Ave
+6420|113x6.8|1|0|501 Briar Hill Ave
+4829|124x7.5|1|1|505 Briar Hill Ave
+4804|127x5.4|1|1|512 Briar Hill Ave; 10 Mona Dr
+4665|148x5.7|1|2|514 Briar Hill Ave
+4764|132x7.4|1|2|516 Briar Hill Ave
+4883|119x6.8|1|2|518 Briar Hill Ave
+4868|121x6.3|1|1|520 Briar Hill Ave
+6412|158x7.0|1|0|522 Briar Hill Ave
+12357|76x5.3|1|1|182A Broadway Ave; 182 Broadway Ave
+12366|74x5.9|1|1|184 Broadway Ave
+11950|137x5.7|2|0|186 Broadway Ave; 188 Broadway Ave
+11955|136x5.7|2|0|192 Broadway Ave; 190 Broadway Ave
+11943|138x6.4|2|0|196 Broadway Ave; 194 Broadway Ave
+11959|136x5.8|2|0|198 Broadway Ave; 200 Broadway Ave
+12806|147x7.6|2|0|204 Broadway Ave; 202 Broadway Ave
+12044|120x9.8|2|0|206A Broadway Ave; 206B Broadway Ave
+11985|131x7.7|2|0|208 Broadway Ave; 210 Broadway Ave
+12389|64x7.4|1|1|212 Broadway Ave
+12280|89x6.1|1|0|213 Broadway Ave
+12794|122x10.0|1|1|214 Broadway Ave
+12325|82x4.4|1|0|215 Broadway Ave
+12331|81x6.9|1|0|217 Broadway Ave
+12795|84x4.2|1|0|218 Broadway Ave
+12342|80x10.1|1|0|219 Broadway Ave
+12112|110x7.7|1|0|221 Broadway Ave
+12176|103x7.2|1|1|223 Broadway Ave
+12014|125x9.7|2|0|224 Broadway Ave; 222 Broadway Ave
+12805|94x6.2|1|0|226 Broadway Ave
+12268|90x6.4|1|1|227 Broadway Ave
+12084|113x9.0|1|0|228 Broadway Ave
+12883|111x6.9|1|0|229 Broadway Ave
+12247|95x10.1|1|0|231 Broadway Ave
+12149|107x7.3|1|0|233 Broadway Ave
+12086|113x7.2|1|0|235 Broadway Ave
+11962|135x6.6|2|0|237 Broadway Ave; 239 Broadway Ave
+13680|105x4.0|2|0|240R Broadway Ave
+11897|153x7.2|2|0|241 Broadway Ave; 243 Broadway Ave
+12893|154x6.4|2|0|245 Broadway Ave; 247 Broadway Ave
+12076|114x7.8|1|0|248C Broadway Ave
+12759|120x2.5|1|0|~248C Broadway Ave
+12760|266x2.3|1|0|~248A Broadway Ave
+11827|189x6.1|2|0|251 Broadway Ave; 249 Broadway Ave
+12336|80x7.2|1|0|252A Broadway Ave; 254 Broadway Ave
+11862|167x6.6|2|0|255 Broadway Ave; 253 Broadway Ave
+12181|102x6.3|1|0|256 Broadway Ave
+11874|161x5.8|2|0|258 Broadway Ave; 260 Broadway Ave
+11974|132x10.0|2|0|259 Broadway Ave; 257 Broadway Ave
+12758|168x7.1|2|0|262 Broadway Ave; 264 Broadway Ave
+11909|150x8.7|2|0|263 Broadway Ave; 261 Broadway Ave
+11992|129x6.9|2|0|265 Broadway Ave; 267 Broadway Ave
+11914|148x5.7|2|0|268 Broadway Ave; 266 Broadway Ave
+11939|139x7.1|2|0|269 Broadway Ave; 271 Broadway Ave
+11828|189x6.0|2|0|272 Broadway Ave; 270 Broadway Ave
+12394|61x11.3|2|0|~272 Broadway Ave
+12411|51x4.2|1|0|~272 Broadway Ave
+11995|128x7.4|2|0|273 Broadway Ave; 275 Broadway Ave
+11906|150x7.3|2|0|276 Broadway Ave; 274 Broadway Ave
+12393|62x8.0|1|0|283 Broadway Ave
+12340|80x5.9|1|0|284 Broadway Ave
+12752|124x8.1|1|0|286 Broadway Ave
+12007|126x7.0|2|0|287 Broadway Ave; 285 Broadway Ave
+12027|123x5.6|2|0|289 Broadway Ave; 291 Broadway Ave
+12155|106x4.9|2|0|294 Broadway Ave; 292 Broadway Ave
+12410|53x5.1|1|0|295 Broadway Ave
+12142|107x4.6|2|0|296 Broadway Ave; 298 Broadway Ave
+12407|55x5.4|1|0|297 Broadway Ave
+11918|147x8.0|1|0|299 Broadway Ave
+12058|117x4.6|2|0|300 Broadway Ave; 302 Broadway Ave
+12049|118x7.6|1|0|301 Broadway Ave
+12145|107x5.1|2|0|304 Broadway Ave; 306 Broadway Ave
+12199|101x5.6|1|0|305 Broadway Ave
+11958|136x7.0|1|0|307 Broadway Ave
+11971|134x4.8|2|0|308 Broadway Ave; 310 Broadway Ave
+12024|123x7.2|1|0|311 Broadway Ave
+11967|135x7.7|1|0|313 Broadway Ave
+11796|222x6.8|2|0|316 Broadway Ave; 318 Broadway Ave
+12059|117x6.3|1|0|317 Broadway Ave
+12886|91x5.3|1|0|319 Broadway Ave
+12857|146x8.3|1|0|321 Broadway Ave
+12865|144x8.5|1|0|323 Broadway Ave
+12746|148x7.4|1|0|324 Broadway Ave
+12291|87x3.9|1|0|325 Broadway Ave
+12748|141x8.9|1|0|326 Broadway Ave
+12868|144x8.6|1|0|327 Broadway Ave
+12745|134x7.9|1|0|328 Broadway Ave
+12147|107x9.6|1|0|329 Broadway Ave
+12173|103x5.3|1|0|330 Broadway Ave
+12845|136x8.7|1|0|335 Broadway Ave
+12737|131x6.2|1|0|336 Broadway Ave
+12848|77x4.6|1|0|337 Broadway Ave
+12021|124x6.0|1|0|338 Broadway Ave
+11963|135x8.5|1|0|339 Broadway Ave
+12836|128x8.3|1|0|341 Broadway Ave
+12220|98x6.3|1|0|342 Broadway Ave
+12733|132x10.3|1|0|344 Broadway Ave
+12265|91x6.3|1|0|345 Broadway Ave
+12741|129x7.0|1|0|346 Broadway Ave
+12648|98x4.4|1|0|5 Brynhurst Crt
+12629|105x6.0|1|0|7 Brynhurst Crt
+13195|147x6.8|1|0|8 Brynhurst Crt
+12670|87x7.7|1|0|9 Brynhurst Crt
+13187|138x4.9|1|0|10 Brynhurst Crt
+12675|83x5.4|1|0|11 Brynhurst Crt
+12621|107x10.3|1|0|12 Brynhurst Crt
+12686|73x10.8|1|0|14 Brynhurst Crt
+13188|124x7.1|1|0|15 Brynhurst Crt
+12681|81x6.3|1|0|16 Brynhurst Crt
+5157|100x12.0|1|0|14 Burnaby Blvd
+4914|117x6.6|1|0|15 Burnaby Blvd
+6755|121x7.5|1|0|16 Burnaby Blvd
+4996|111x8.1|1|0|17 Burnaby Blvd
+5202|97x6.6|1|0|18 Burnaby Blvd
+4851|121x8.0|1|0|20B Burnaby Blvd
+4856|121x8.6|1|0|20A Burnaby Blvd
+5075|105x10.4|1|0|21 Burnaby Blvd
+6743|140x8.9|1|0|22 Burnaby Blvd
+4924|116x8.6|1|0|23 Burnaby Blvd
+4700|141x8.2|1|0|24 Burnaby Blvd
+5079|105x7.9|1|1|25 Burnaby Blvd
+5172|99x6.5|1|1|26 Burnaby Blvd
+5385|88x7.5|1|1|27 Burnaby Blvd
+4878|120x6.1|1|1|28 Burnaby Blvd
+5127|102x11.5|1|1|29 Burnaby Blvd
+4895|118x6.3|1|1|30 Burnaby Blvd
+5089|104x6.1|1|1|32 Burnaby Blvd
+4882|119x9.6|1|1|33 Burnaby Blvd
+5540|80x5.7|1|1|34 Burnaby Blvd
+4825|124x6.5|1|1|35 Burnaby Blvd
+5321|91x5.5|1|1|36 Burnaby Blvd
+5086|105x6.5|1|0|37 Burnaby Blvd
+5375|89x6.9|1|1|38 Burnaby Blvd
+5084|105x6.2|1|1|40 Burnaby Blvd
+4566|194x6.5|2|0|44 Burnaby Blvd; 42 Burnaby Blvd
+6775|95x8.7|2|0|45B Burnaby Blvd; 45A Burnaby Blvd
+6774|130x10.3|3|0|47A Burnaby Blvd; 47B Burnaby Blvd; 47C Burnaby Blvd
+5643|68x7.4|1|0|56 Burnaby Blvd
+5644|68x7.2|1|0|58 Burnaby Blvd
+5639|69x7.0|1|0|60 Burnaby Blvd
+5637|69x10.9|1|0|62 Burnaby Blvd
+4689|143x7.7|1|0|64 Burnaby Blvd
+4677|145x6.8|1|1|66 Burnaby Blvd
+4681|144x9.2|1|1|68 Burnaby Blvd
+4546|218x6.9|1|0|69 Burnaby Blvd; 67 Burnaby Blvd
+4693|142x6.8|1|1|70 Burnaby Blvd
+4713|139x6.8|1|1|72 Burnaby Blvd
+4695|142x6.7|1|1|74 Burnaby Blvd
+4539|223x6.7|2|0|75 Burnaby Blvd; 77 Burnaby Blvd
+4670|147x7.1|1|1|76 Burnaby Blvd
+4714|138x8.8|1|0|78 Burnaby Blvd
+4730|136x9.2|1|0|80 Burnaby Blvd
+4547|218x7.1|1|0|81 Burnaby Blvd; 79 Burnaby Blvd
+4721|138x6.8|1|1|82 Burnaby Blvd
+4716|138x6.8|1|1|84 Burnaby Blvd
+4552|210x7.3|2|0|85 Burnaby Blvd; 83 Burnaby Blvd
+4723|136x6.9|1|0|86 Burnaby Blvd
+4678|144x8.3|2|0|88 Burnaby Blvd
+5071|106x6.7|1|0|92 Burnaby Blvd
+4565|195x6.9|2|0|93 Burnaby Blvd; 91 Burnaby Blvd
+5245|95x6.6|1|0|126 Burnaby Blvd
+5408|87x6.8|1|0|128 Burnaby Blvd
+5582|77x7.0|2|0|130 Burnaby Blvd
+12908|86x6.0|1|0|9 Cardiff Rd
+12162|105x8.4|1|0|10 Cardiff Rd
+11919|147x6.1|2|0|11 Cardiff Rd; 11A Cardiff Rd
+12293|87x7.6|1|1|12 Cardiff Rd
+12911|113x8.2|1|2|14 Cardiff Rd
+12946|105x7.5|1|0|15 Cardiff Rd
+12253|94x6.7|1|1|16 Cardiff Rd
+12935|102x7.7|1|0|17 Cardiff Rd
+12212|99x7.3|1|0|19 Cardiff Rd
+12315|84x3.8|1|0|21 Cardiff Rd
+12297|86x12.0|1|0|23 Cardiff Rd
+12075|114x9.6|1|0|29 Cardiff Rd
+12323|83x9.1|1|0|31 Cardiff Rd
+12277|89x6.4|1|0|33 Cardiff Rd
+12333|81x7.2|1|1|35 Cardiff Rd
+12864|129x8.5|1|2|37 Cardiff Rd
+12869|127x8.6|1|2|39 Cardiff Rd
+12152|106x9.1|1|2|41 Cardiff Rd
+11894|154x5.8|2|0|44 Cardiff Rd; 42 Cardiff Rd
+12050|118x5.7|1|0|45 Cardiff Rd
+11907|150x7.8|1|0|46 Cardiff Rd
+12866|130x7.7|1|0|47 Cardiff Rd
+11938|140x5.8|1|0|48 Cardiff Rd
+12327|82x7.7|1|0|49 Cardiff Rd
+11970|134x7.7|1|0|51 Cardiff Rd
+12898|155x6.6|1|0|52 Cardiff Rd
+12854|143x10.5|1|0|55 Cardiff Rd
+12749|105x4.7|1|0|70 Cardiff Rd
+12747|141x8.5|1|0|71 Cardiff Rd
+11904|151x6.8|1|0|72 Cardiff Rd
+12753|122x6.7|1|0|73 Cardiff Rd
+12041|121x5.2|1|0|74 Cardiff Rd
+12090|112x7.1|1|0|75 Cardiff Rd
+12047|119x3.4|1|0|76 Cardiff Rd
+12751|185x6.1|1|0|77 Cardiff Rd
+12085|113x5.2|1|0|78 Cardiff Rd
+11856|173x6.5|1|0|79 Cardiff Rd
+12171|104x5.7|1|0|80 Cardiff Rd
+8734|137x7.0|1|1|2 Carey Rd
+8835|103x6.2|2|2|4 Carey Rd
+10147|99x7.7|2|2|6A Carey Rd
+10171|112x7.9|1|1|6B Carey Rd
+8868|94x8.5|1|1|7 Carey Rd
+8807|110x7.5|1|1|8 Carey Rd
+8938|83x9.8|1|2|9 Carey Rd
+8896|89x7.7|1|1|10 Carey Rd
+8787|116x7.8|1|1|12 Carey Rd
+8837|103x7.9|1|1|14 Carey Rd
+10141|142x8.7|1|0|15 Carey Rd
+8820|106x7.3|1|1|16 Carey Rd
+10159|136x9.9|1|0|17 Carey Rd
+8808|109x7.7|1|1|18 Carey Rd
+8741|135x8.0|1|0|19 Carey Rd
+10172|85x7.1|1|0|20 Carey Rd
+10158|100x6.3|1|0|21 Carey Rd
+10150|83x6.8|1|1|22 Carey Rd
+10176|99x7.0|1|0|23 Carey Rd
+10148|90x6.4|1|1|24 Carey Rd
+10144|99x8.6|1|0|25 Carey Rd
+10173|114x7.5|1|0|26 Carey Rd
+10142|132x9.1|1|0|28 Carey Rd
+10482|85x6.2|1|1|34 Carey Rd
+6779|148x6.7|1|0|23 Castle Knock Rd
+5085|105x6.6|1|0|25 Castle Knock Rd
+6780|160x5.9|1|0|27 Castle Knock Rd
+5335|91x7.0|1|1|28 Castle Knock Rd
+4983|111x12.1|1|0|29 Castle Knock Rd
+5002|111x6.5|1|1|30 Castle Knock Rd
+4736|136x6.3|1|0|32 Castle Knock Rd
+5387|88x6.3|1|0|33 Castle Knock Rd
+4879|120x6.2|1|0|34 Castle Knock Rd
+5395|88x7.3|1|1|35 Castle Knock Rd
+5309|92x6.5|1|0|36 Castle Knock Rd
+5053|107x5.7|1|1|37 Castle Knock Rd
+5159|100x7.2|1|0|38 Castle Knock Rd
+5207|97x7.0|1|0|39 Castle Knock Rd
+5320|91x6.8|1|0|40 Castle Knock Rd
+5235|96x6.6|1|0|41 Castle Knock Rd
+5300|93x6.9|1|0|42 Castle Knock Rd
+5142|101x5.4|1|0|43 Castle Knock Rd
+5050|107x7.2|1|0|44 Castle Knock Rd
+4769|131x5.9|1|0|45 Castle Knock Rd
+4931|116x6.4|1|0|46 Castle Knock Rd
+5174|99x6.6|1|0|48 Castle Knock Rd
+6794|128x6.7|1|0|50 Castle Knock Rd
+5058|107x7.8|1|1|51 Castle Knock Rd
+5211|97x6.4|1|0|52 Castle Knock Rd
+4902|117x6.3|1|1|53 Castle Knock Rd
+5011|110x6.0|1|0|55 Castle Knock Rd
+4956|114x5.6|1|0|57 Castle Knock Rd
+5123|102x6.8|1|0|59 Castle Knock Rd
+5228|96x7.1|1|1|60 Castle Knock Rd
+5124|102x6.4|1|0|61 Castle Knock Rd
+6813|142x7.3|1|2|62 Castle Knock Rd
+4900|117x6.2|1|0|63 Castle Knock Rd
+5144|101x6.9|1|1|64 Castle Knock Rd
+4740|135x7.5|1|0|65 Castle Knock Rd
+5151|101x7.0|1|0|66 Castle Knock Rd
+4712|139x6.2|1|0|67 Castle Knock Rd
+5156|100x6.4|1|0|69 Castle Knock Rd
+5125|102x6.6|1|0|70 Castle Knock Rd
+5425|86x7.4|1|0|71 Castle Knock Rd
+5141|101x6.9|1|0|72 Castle Knock Rd
+6716|102x7.7|1|1|73 Castle Knock Rd
+5110|104x6.7|1|0|74 Castle Knock Rd
+6731|108x6.3|1|1|75 Castle Knock Rd
+5102|104x6.8|1|0|76 Castle Knock Rd
+5018|110x6.4|1|0|77 Castle Knock Rd
+5122|103x6.4|1|0|78 Castle Knock Rd
+5304|92x6.3|1|0|79 Castle Knock Rd
+5269|94x7.8|1|0|80 Castle Knock Rd
+4871|121x4.9|1|0|81 Castle Knock Rd
+5331|91x6.3|1|0|82 Castle Knock Rd
+5274|94x6.4|1|0|84 Castle Knock Rd
+4848|122x6.1|1|0|86 Castle Knock Rd
+5183|99x6.3|1|0|88 Castle Knock Rd
+4992|111x6.4|1|0|89 Castle Knock Rd
+5319|91x6.0|1|0|90 Castle Knock Rd
+5227|96x6.0|1|1|93 Castle Knock Rd; 91 Castle Knock Rd
+5401|87x6.8|1|1|~93 Castle Knock Rd
+5025|109x11.9|1|0|95 Castle Knock Rd
+4950|114x4.8|1|0|96 Castle Knock Rd
+6812|88x10.6|1|0|98 Castle Knock Rd
+3905|174x6.1|2|0|17 Castlefield Ave; 15 Castlefield Ave
+3915|169x6.7|1|0|19 Castlefield Ave
+4224|108x8.7|2|0|29 Castlefield Ave
+4186|112x7.1|1|0|30 Castlefield Ave
+4106|125x6.0|1|0|31 Castlefield Ave
+4384|87x9.4|1|1|33 Castlefield Ave
+3925|166x5.7|2|0|34 Castlefield Ave; 36 Castlefield Ave
+4228|107x8.5|2|1|35 Castlefield Ave
+4380|87x11.3|2|1|37 Castlefield Ave
+6595|120x8.4|1|1|38A Castlefield Ave
+6603|120x8.2|1|2|38B Castlefield Ave
+6589|147x8.6|2|1|39 Castlefield Ave
+4156|117x8.3|1|1|40 Castlefield Ave
+6604|116x7.5|2|1|41 Castlefield Ave
+4265|103x6.6|1|1|42 Castlefield Ave
+6594|118x7.3|2|1|43 Castlefield Ave
+4337|93x8.4|1|2|44 Castlefield Ave
+4102|126x8.4|3|0|45A Castlefield Ave; 45 Castlefield Ave
+4356|91x8.2|1|1|46 Castlefield Ave
+4150|118x8.0|1|0|48 Castlefield Ave
+3911|171x7.5|3|0|49 Castlefield Ave
+4066|132x8.7|2|1|51 Castlefield Ave; 53 Castlefield Ave
+3897|177x7.1|2|0|54 Castlefield Ave; 56 Castlefield Ave
+4089|129x8.8|2|2|55 Castlefield Ave
+4091|128x8.4|2|1|57 Castlefield Ave
+4131|122x7.6|2|0|59 Castlefield Ave
+4015|144x6.1|1|0|60 Castlefield Ave; 58 Castlefield Ave
+6592|126x8.4|1|1|62 Castlefield Ave
+6602|125x8.5|1|1|64 Castlefield Ave
+3948|158x7.0|2|0|65 Castlefield Ave; 67 Castlefield Ave
+4238|106x6.1|1|0|66 Castlefield Ave
+4308|97x7.0|1|1|68 Castlefield Ave
+3979|153x7.1|1|0|71 Castlefield Ave
+4391|85x7.7|1|1|72 Castlefield Ave
+4217|109x7.8|2|0|73 Castlefield Ave
+3907|173x7.1|2|0|74 Castlefield Ave; 76 Castlefield Ave
+6597|109x7.6|2|0|77 Castlefield Ave
+4321|95x8.8|1|0|78 Castlefield Ave
+4282|100x7.7|2|0|79 Castlefield Ave
+3898|177x6.0|2|0|81 Castlefield Ave; 83 Castlefield Ave
+3900|176x6.2|3|0|85 Castlefield Ave; 87 Castlefield Ave
+3916|168x6.8|2|0|88 Castlefield Ave; 86 Castlefield Ave
+4174|114x8.1|2|0|89 Castlefield Ave
+4070|132x6.0|2|0|90 Castlefield Ave; 92 Castlefield Ave
+4167|115x6.6|2|0|93 Castlefield Ave
+6600|128x7.8|1|1|96 Castlefield Ave
+4008|145x6.2|3|0|97 Castlefield Ave; 99 Castlefield Ave
+6596|125x9.7|1|0|100 Castlefield Ave
+4362|90x6.8|2|1|103 Castlefield Ave
+4323|95x7.0|2|1|105 Castlefield Ave
+4405|83x9.4|2|0|109 Castlefield Ave
+6697|170x6.6|2|1|110 Castlefield Ave; 112 Castlefield Ave
+4096|127x8.5|3|1|113 Castlefield Ave; 111 Castlefield Ave
+6698|135x6.4|3|2|114 Castlefield Ave; 116 Castlefield Ave
+4472|61x7.3|2|1|115 Castlefield Ave
+4459|71x6.7|1|1|119 Castlefield Ave
+3971|155x7.3|3|1|120 Castlefield Ave; 118 Castlefield Ave
+4240|106x6.3|1|1|121 Castlefield Ave
+3977|155x6.3|2|0|124 Castlefield Ave; 30 Rosewell Ave
+4063|133x6.0|2|0|125 Castlefield Ave; 123 Castlefield Ave
+4165|115x8.1|1|0|127 Castlefield Ave
+4157|116x7.6|1|0|129 Castlefield Ave
+4338|92x6.0|1|0|135 Castlefield Ave
+4358|91x7.8|1|0|136 Castlefield Ave
+4259|104x4.9|1|1|138 Castlefield Ave
+4406|83x6.7|1|1|140 Castlefield Ave
+6514|92x6.4|1|0|142 Castlefield Ave
+3939|161x7.1|2|0|143 Castlefield Ave; 141 Castlefield Ave
+2840|147x9.3|1|0|146 Castlefield Ave
+4003|147x7.7|1|0|148 Castlefield Ave
+6508|92x5.9|1|1|150 Castlefield Ave
+6499|137x7.1|1|1|152 Castlefield Ave
+4088|129x7.9|1|0|154 Castlefield Ave
+4415|82x8.7|1|0|157 Castlefield Ave
+4273|102x9.0|1|0|159 Castlefield Ave
+3895|178x6.2|2|0|160 Castlefield Ave; 158 Castlefield Ave
+4074|131x9.1|1|0|161 Castlefield Ave
+4098|126x6.7|1|0|162 Castlefield Ave
+4092|128x9.6|1|0|164 Castlefield Ave
+4306|98x6.7|1|1|171 Castlefield Ave
+6511|165x6.3|2|0|172 Castlefield Ave; 170 Castlefield Ave
+6709|128x7.0|2|1|175 Castlefield Ave
+3880|184x7.2|2|0|176 Castlefield Ave; 174 Castlefield Ave
+4124|122x7.9|2|0|181 Castlefield Ave; 179 Castlefield Ave
+3959|157x5.9|2|0|182 Castlefield Ave; 184 Castlefield Ave
+6707|109x6.6|1|0|183 Castlefield Ave
+13608|96x3.6|2|0|~187 Castlefield Ave
+3941|161x6.4|2|0|190 Castlefield Ave; 188 Castlefield Ave
+6701|112x6.3|2|0|191 Castlefield Ave
+4666|148x6.4|2|0|201 Castlefield Ave; 203 Castlefield Ave
+4762|132x6.4|2|0|220 Castlefield Ave; 218 Castlefield Ave
+4591|176x6.6|2|0|224 Castlefield Ave; 226 Castlefield Ave
+4609|168x6.3|2|0|225 Castlefield Ave; 227 Castlefield Ave
+4705|140x7.1|2|0|229 Castlefield Ave; 231 Castlefield Ave
+4558|200x6.1|2|0|230 Castlefield Ave; 232 Castlefield Ave
+4671|147x6.9|2|0|233 Castlefield Ave; 235 Castlefield Ave
+6496|192x6.4|2|0|238 Castlefield Ave; 236 Castlefield Ave
+4668|147x6.9|2|0|241 Castlefield Ave; 243 Castlefield Ave
+4684|143x6.3|2|0|244 Castlefield Ave; 242 Castlefield Ave
+4672|147x8.7|2|0|245 Castlefield Ave; 247 Castlefield Ave
+6501|145x6.5|2|0|248 Castlefield Ave; 246 Castlefield Ave
+6515|122x8.4|1|0|250 Castlefield Ave
+4779|130x7.1|2|0|251 Castlefield Ave; 249 Castlefield Ave
+4905|117x7.0|1|1|252 Castlefield Ave
+4791|129x6.6|1|1|254 Castlefield Ave
+5208|97x4.4|1|0|256 Castlefield Ave
+4663|148x6.1|2|0|259 Castlefield Ave; 257 Castlefield Ave
+4595|175x6.6|2|0|260 Castlefield Ave; 258 Castlefield Ave
+4611|168x6.0|2|0|261 Castlefield Ave; 263 Castlefield Ave
+5565|79x6.4|1|0|265 Castlefield Ave
+5587|77x6.3|1|1|267 Castlefield Ave
+6714|125x8.4|1|1|269 Castlefield Ave
+5020|109x6.3|1|2|271 Castlefield Ave
+6728|121x6.5|1|1|303 Castlefield Ave
+6727|118x6.6|1|1|305 Castlefield Ave
+6724|107x5.9|1|1|307 Castlefield Ave
+6723|122x7.6|1|1|309 Castlefield Ave
+5008|110x6.8|1|1|311 Castlefield Ave
+5140|101x6.1|1|0|315 Castlefield Ave
+6726|118x7.2|1|0|325 Castlefield Ave
+6733|119x7.2|1|1|329 Castlefield Ave
+6718|105x6.7|1|1|331 Castlefield Ave
+5171|99x7.0|1|1|333 Castlefield Ave
+5197|98x4.4|1|1|335 Castlefield Ave
+5196|98x6.4|1|1|339 Castlefield Ave
+5264|94x6.7|1|1|341 Castlefield Ave
+5543|80x10.2|1|1|345 Castlefield Ave
+5442|85x6.9|1|1|347 Castlefield Ave
+5306|92x7.6|1|1|349 Castlefield Ave
+5041|108x5.7|1|1|351 Castlefield Ave
+5048|107x5.7|1|1|355 Castlefield Ave
+5062|106x6.9|1|1|357 Castlefield Ave
+5114|103x7.2|1|0|361 Castlefield Ave
+5541|80x6.5|1|0|363 Castlefield Ave
+4928|116x6.2|1|1|365 Castlefield Ave
+5057|107x7.3|1|1|367 Castlefield Ave
+5178|99x7.6|1|1|369 Castlefield Ave
+5173|99x6.5|1|1|371 Castlefield Ave
+5434|85x5.9|1|1|373 Castlefield Ave
+5390|88x6.3|1|1|379 Castlefield Ave
+5152|101x6.6|1|1|383 Castlefield Ave
+5049|107x6.1|1|1|385 Castlefield Ave
+5615|74x6.0|1|1|386 Castlefield Ave
+5030|109x6.1|1|1|387 Castlefield Ave
+5642|68x5.5|1|1|388 Castlefield Ave
+5596|76x6.7|1|1|389 Castlefield Ave
+6435|99x6.5|1|1|390 Castlefield Ave
+5426|86x6.5|1|1|391 Castlefield Ave
+5617|74x5.5|1|1|392 Castlefield Ave
+6436|113x7.0|1|1|394 Castlefield Ave
+5634|70x6.9|1|1|395 Castlefield Ave
+5531|80x6.5|1|1|397 Castlefield Ave
+5421|86x6.1|1|1|399 Castlefield Ave
+4749|134x7.0|1|1|400 Castlefield Ave
+6819|133x6.6|1|1|401 Castlefield Ave
+5354|90x6.4|1|0|402 Castlefield Ave
+6816|121x8.1|1|1|403 Castlefield Ave
+4929|116x5.4|1|0|404 Castlefield Ave
+4873|120x8.0|1|1|405 Castlefield Ave
+4844|122x6.3|1|0|406 Castlefield Ave
+5026|109x7.0|1|1|407 Castlefield Ave
+4893|118x6.3|1|0|408 Castlefield Ave
+5044|108x5.9|1|1|409 Castlefield Ave
+5255|95x7.0|1|0|410 Castlefield Ave
+4843|122x6.8|1|1|411 Castlefield Ave
+5313|92x6.5|1|0|412 Castlefield Ave
+5217|97x6.5|1|0|414 Castlefield Ave
+4941|115x6.4|1|0|415 Castlefield Ave
+5136|102x6.6|1|1|416 Castlefield Ave
+5167|100x6.1|1|1|418 Castlefield Ave
+5613|74x8.3|1|1|420 Castlefield Ave
+5349|90x7.2|1|1|422 Castlefield Ave
+5332|91x6.7|1|1|423 Castlefield Ave
+6441|83x9.8|1|1|424 Castlefield Ave
+5465|84x10.4|1|1|426 Castlefield Ave
+6331|131x5.8|1|2|427 Castlefield Ave
+5397|88x6.5|1|1|428 Castlefield Ave
+6434|119x7.4|1|1|430 Castlefield Ave
+5526|81x6.2|1|1|432 Castlefield Ave
+6336|86x6.5|1|1|433 Castlefield Ave
+5440|85x6.5|1|1|435 Castlefield Ave
+5435|85x6.3|1|1|436 Castlefield Ave
+6339|109x6.4|1|1|437 Castlefield Ave
+6431|94x6.4|1|1|438 Castlefield Ave
+5147|101x7.8|1|1|439 Castlefield Ave
+6433|85x6.6|1|1|440 Castlefield Ave
+4852|121x7.0|1|1|441 Castlefield Ave
+5424|86x8.9|1|1|442 Castlefield Ave
+5431|85x6.2|1|1|444 Castlefield Ave
+5010|110x7.0|1|1|445 Castlefield Ave
+5430|86x6.2|1|1|446 Castlefield Ave
+5415|86x8.3|1|1|447 Castlefield Ave
+5467|84x6.0|1|1|448 Castlefield Ave
+5017|110x6.8|1|1|449 Castlefield Ave
+5477|83x6.2|1|1|450 Castlefield Ave
+5330|91x5.5|1|1|452 Castlefield Ave
+5480|83x6.1|1|1|454 Castlefield Ave
+5378|88x6.1|1|1|457 Castlefield Ave
+4962|113x6.5|1|2|459 Castlefield Ave
+4955|114x6.8|1|1|461 Castlefield Ave
+5191|98x5.9|1|1|462 Castlefield Ave
+5633|70x5.7|1|1|464 Castlefield Ave
+5381|88x6.5|1|1|466 Castlefield Ave
+5266|94x6.5|1|0|468 Castlefield Ave
+5162|100x5.2|1|0|470 Castlefield Ave
+5258|95x7.4|1|0|472 Castlefield Ave
+5244|95x7.2|1|0|484 Castlefield Ave
+5206|97x7.2|1|0|485 Castlefield Ave
+6146|98x6.1|1|1|486 Castlefield Ave
+6189|83x6.3|1|0|487 Castlefield Ave
+6130|100x5.9|1|1|493 Castlefield Ave
+6337|106x7.9|1|2|495 Castlefield Ave
+4797|128x2.9|3|0|~15 Castlewood Rd
+5573|78x6.8|1|0|15 Castlewood Rd
+5568|78x7.7|1|1|17 Castlewood Rd
+5492|82x6.9|1|1|19 Castlewood Rd
+6266|106x7.3|1|1|21 Castlewood Rd
+5383|88x6.6|1|0|22 Castlewood Rd
+6263|87x8.5|1|1|24 Castlewood Rd
+6260|79x6.7|1|1|25 Castlewood Rd
+6268|90x7.8|1|1|26 Castlewood Rd
+5311|92x7.0|1|1|28 Castlewood Rd
+5382|88x7.0|1|1|29 Castlewood Rd
+5619|73x6.6|1|1|30 Castlewood Rd
+4922|116x5.5|1|1|31 Castlewood Rd
+6259|103x7.6|1|1|32 Castlewood Rd
+5462|84x6.6|1|1|34 Castlewood Rd
+5305|92x7.9|1|1|35 Castlewood Rd
+6270|104x7.4|1|1|36 Castlewood Rd
+5488|82x6.4|1|1|37 Castlewood Rd
+5380|88x6.3|1|1|38 Castlewood Rd
+6265|110x7.5|1|1|39 Castlewood Rd
+5398|87x8.0|1|1|40 Castlewood Rd
+5438|85x6.6|1|1|43 Castlewood Rd
+5407|87x7.7|1|1|47 Castlewood Rd
+4881|119x7.0|1|0|48 Castlewood Rd
+5528|81x6.7|1|1|49 Castlewood Rd
+4753|133x5.0|1|0|50 Castlewood Rd
+6257|97x6.7|1|1|53 Castlewood Rd
+6271|108x6.0|1|1|55 Castlewood Rd
+5371|89x7.7|1|0|57 Castlewood Rd
+4975|112x5.5|1|0|58 Castlewood Rd
+5000|111x8.1|1|0|59 Castlewood Rd
+5500|82x7.8|1|1|60 Castlewood Rd
+4943|115x7.4|1|0|61 Castlewood Rd
+6269|124x7.6|1|1|62 Castlewood Rd
+5453|85x7.1|1|0|63 Castlewood Rd
+5513|81x7.0|1|1|64 Castlewood Rd
+5155|100x6.5|1|1|65 Castlewood Rd
+5585|77x6.8|1|1|66 Castlewood Rd
+5527|81x6.1|1|1|67 Castlewood Rd
+5606|75x7.1|1|1|68 Castlewood Rd
+5423|86x10.7|1|0|69 Castlewood Rd
+5218|97x6.1|1|1|70 Castlewood Rd
+5324|91x4.8|1|0|72 Castlewood Rd

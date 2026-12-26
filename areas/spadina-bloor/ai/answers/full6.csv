@@ -1,0 +1,239 @@
+id,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,occupied_pct,residents,jobs,confidence,homes_low,homes_high,why
+4985,98,0,0,0,2,5,93,10,0,medium,3,7,Three Major Street row houses of three storeys with some split into flats
+10826,0,70,25,0,5,0,0,0,10,medium,0,1,Small Scollard Street house form now used for grooming club and upstairs offices
+5498,0,1,8,86,5,0,0,0,420,high,0,0,Large university science complex with library and laboratories around Willcocks Street
+9191,97,0,0,0,3,5,92,11,0,medium,3,8,Three Howland addresses in two to three storey houses with basement flats
+125,97,0,0,0,3,5,92,10,0,medium,2,7,Pair of Bathurst Street houses likely divided into several rental flats
+5769,0,2,8,86,4,0,0,0,160,high,0,0,Large tall-floored sports or campus building on Devonshire Place without homes
+6276,96,0,0,0,4,3,92,7,0,medium,1,6,Older detached Beverley Street house probably divided for students and other renters
+5715,30,57,8,0,5,7,87,11,45,medium,3,11,Yonge Street storefront row with food shops below and flats on upper floors
+9352,98,0,0,0,2,5,93,10,0,medium,2,7,Tall Annex semi-detached pair with three storeys and probable basement apartments
+2728,98,0,0,0,2,4,93,9,0,medium,2,6,Three storey semi-detached pair on London Street with some rental flats
+9263,97,0,0,0,3,4,92,9,0,medium,2,7,Large Brunswick Avenue house with two addresses probably split into flats
+2657,97,0,0,0,3,3,95,7,0,medium,2,4,Modest Vermont Avenue semi-detached pair mostly occupied by families with one basement flat
+10564,0,0,2,96,2,0,0,0,60,high,0,0,Public elementary school building with classrooms offices and a taller gymnasium section
+8357,0,85,12,0,3,0,0,0,24,medium,0,1,Hair salon fills most of this tall converted house on Scollard Street
+8721,45,45,5,0,5,4,85,7,8,medium,2,6,Dupont Street storefronts with a cafe and vacancy below and flats upstairs
+1875,35,52,9,0,4,13,90,22,75,medium,7,19,College Street corner row with restaurants and dentists below apartments on upper floors
+10270,3,72,20,0,5,2,80,3,215,high,0,7,Large Yorkville retail complex with boutiques salons bars and some upstairs offices
+8343,97,0,0,0,3,3,94,7,0,high,3,5,Three narrow Marlborough Place row houses each mostly used as one home
+7691,97,0,0,0,3,3,93,6,0,medium,2,4,Rathnelly Avenue semi-detached pair with family homes and perhaps one basement flat
+10030,97,0,0,0,3,4,94,9,0,high,4,5,Four tall narrow Spadina Road townhouses each occupied by a single household
+7463,95,0,0,0,5,1,93,3,0,high,1,2,Large detached house on Glen Edyth Drive for one well-off household
+8391,97,0,0,0,3,3,93,6,0,medium,2,4,Macpherson Avenue semi-detached pair with mainly single family use
+8358,96,0,0,0,4,2,92,4,0,medium,1,4,Large detached Roxborough house probably one home with an additional apartment
+6169,5,3,12,78,2,0,0,0,8,medium,0,2,Large old Cecil Street house serving as an arts and activism centre
+8318,97,0,0,0,3,3,93,7,0,medium,2,5,Large Roxborough semi-detached pair with mostly family use and possible flat
+10283,2,78,15,0,5,0,0,0,18,medium,0,2,Yorkville Avenue boutiques in converted buildings with one storefront now for lease
+5546,97,0,0,0,3,4,92,9,0,medium,2,6,Major Street semi-detached pair with student rentals and basement apartments likely
+10583,0,3,2,85,10,0,0,0,12,medium,0,0,Low single-storey structure at Spadina Road most likely a subway station entrance
+5000,97,0,0,0,3,4,93,10,0,medium,2,6,Brunswick Avenue pair of three storey houses with some rental units
+8694,97,0,0,0,3,6,92,11,0,medium,3,9,Large Huron Street pair of Annex houses commonly divided into apartments
+8258,97,0,0,0,3,4,94,10,0,high,4,6,Four Webster Avenue row houses each three storeys and mainly single homes
+4460,97,0,0,0,3,2,95,6,0,medium,2,4,Yarmouth Road semi-detached infill pair with one family in each
+5480,0,0,10,85,5,0,0,0,280,medium,0,0,Large five storey university building on College Street with teaching and offices
+6020,35,60,0,0,5,2,88,4,8,medium,1,3,Small Kensington corner building with a cafe below and flats above
+854,97,0,0,0,3,4,94,9,0,medium,2,5,Grace Street semi-detached pair with families and one or two basement flats
+9313,97,0,0,0,3,5,92,9,0,medium,2,8,Spadina Road pair of large houses likely converted to several apartments
+826,97,0,0,0,3,3,94,8,0,medium,2,5,Grace Street semi-detached pair of ordinary size with a probable basement flat
+9370,97,0,0,0,3,3,94,8,0,medium,2,6,Albany Avenue semi-detached pair with family homes and some secondary suites
+10758,97,0,0,0,3,4,92,8,0,medium,2,6,Bathurst Street semi-detached pair with several flats in ordinary rental use
+128,97,0,0,0,3,5,92,10,0,medium,2,7,Large Palmerston Boulevard pair with rooms and flats over three levels
+6309,75,0,0,0,25,2,85,4,1,low,0,3,Small old McCaul Street row beside a public car park of uncertain use
+10570,2,0,6,88,4,0,0,0,7,high,0,1,Downtown church with a tall spire and rooms for congregation activities
+1841,82,0,6,8,4,13,92,23,4,low,0,24,Large low Clinton Street building possibly converted from institutional use to lofts
+1785,97,0,0,0,3,3,95,9,0,medium,2,5,Euclid Avenue semi-detached pair of two storeys with a probable basement suite
+130,97,0,0,0,3,5,93,11,0,medium,2,7,Large Euclid Avenue pair with three floors and several likely apartments
+5819,5,15,73,0,7,1,80,1,38,medium,0,5,Three storey College Street building mainly occupied by a medical centre
+10733,97,0,0,0,3,5,93,11,0,medium,2,8,Large Brunswick Avenue pair of Annex houses with several flats
+8336,97,0,0,0,3,4,94,9,0,high,4,5,Four small Belmont Street row houses each occupied by one household
+10794,5,65,25,0,5,1,70,1,30,low,0,4,Newer four storey Yorkville Avenue building suited to boutiques with offices above
+1905,97,0,0,0,3,3,94,8,0,medium,2,5,Markham Street semi-detached pair of modest height with some secondary suites
+5442,86,8,0,0,6,235,94,390,70,medium,165,310,Mid-rise residential slabs near campus above Bloor Street restaurants and shops
+10463,20,75,0,0,5,1,80,1,9,medium,0,2,Small Davenport Road building with an animal hospital and possible upper flat
+7138,0,3,6,86,5,0,0,0,360,high,0,0,Major public reference library with cafe event space and several large reading floors
+4391,2,0,6,90,2,0,0,2,7,high,0,1,Large Roman Catholic church on Bathurst Street with parish rooms and residence space
+8838,97,0,0,0,3,4,93,7,0,medium,2,6,Dupont Street semi-detached pair probably partly divided into rental apartments
+324,97,0,0,0,3,3,94,8,0,medium,2,5,Markham Street semi-detached pair with family use and a possible basement flat
+8659,57,38,0,0,5,9,91,15,12,medium,4,12,Dupont Street row with a cafe at ground level and flats above
+7433,95,0,0,0,5,2,90,4,0,medium,1,4,Large Boulton Drive house probably serving one or two households
+2809,96,0,0,0,4,2,94,5,0,medium,1,4,Large Euclid Avenue house with one family and perhaps a flat
+6247,97,0,0,0,3,5,92,10,0,medium,3,7,Tall Beverley Street houses with a half address suggesting several apartments
+9326,97,0,0,0,3,5,92,9,0,medium,2,8,Spadina Road house pair over three floors likely divided into apartments
+368,96,0,0,0,4,3,93,7,0,medium,1,5,Large detached Palmerston Boulevard house with probable flats on separate floors
+334,97,0,0,0,3,3,94,8,0,medium,2,5,Euclid Avenue semi-detached pair with ordinary family and basement apartment use
+6147,0,88,8,0,4,0,0,0,32,high,0,1,College Street bar and pool hall occupying a two storey commercial building
+6061,93,0,2,3,2,68,95,78,6,low,35,95,Five storey apartment block on Leonard Avenue with small units and recent work
+10527,96,0,0,0,4,4,91,7,0,medium,1,7,Large detached Madison Avenue house typical of conversions to several apartments
+1792,92,0,4,0,4,1,92,3,0,medium,1,3,Tall narrow Markham Street house attached on both sides with small footprint
+10444,65,12,16,0,7,18,90,30,28,low,0,34,Four to five storey Davenport Road block with uncertain residential and office mix
+5768,86,6,4,0,4,195,94,315,32,medium,140,260,Tall Spadina Avenue apartment tower with small shops and clinics at the base
+9871,95,0,0,0,5,1,95,3,0,high,1,2,Detached house on quiet Lyndhurst Court for one family
+12,97,0,0,0,3,7,93,16,0,medium,4,11,Group of large Euclid Avenue houses with half the space probably rented flats
+4368,96,0,0,0,4,2,95,5,0,medium,1,4,Single large Euclid Avenue house with possible basement or upper apartment
+10383,97,0,0,0,3,3,91,6,0,medium,1,5,Corner Boswell and Bedford house with two addresses and separate units
+9393,96,0,0,0,4,2,92,5,0,medium,1,5,Detached Walmer Road house used by a family with possible extra apartments
+2503,70,0,8,18,4,6,90,12,3,low,0,11,Broad Bathurst Street building with uncertain apartment or community use
+9268,96,0,0,0,4,4,92,8,0,medium,1,6,Large detached Brunswick Avenue house probably divided into several flats
+5404,97,0,0,0,3,4,93,9,0,high,3,6,Three small Major Street row houses with one possible extra flat
+448,96,0,0,0,4,2,94,5,0,medium,1,4,Single Palmerston Boulevard house over three floors with a possible extra unit
+3214,97,0,0,0,3,4,94,10,0,medium,3,6,Three Christie Street row houses with modest height and some basement flats
+8651,75,0,10,12,3,3,88,8,4,low,0,8,Very large Bedford Road house possibly apartments or a small institution
+9486,97,0,0,0,3,2,93,5,0,medium,1,4,Tall Walmer Road semi-detached house with one or two homes inside
+10467,12,0,8,77,3,0,0,28,12,medium,0,10,Supportive residence on St George Street with shared rooms and staff offices
+8878,96,0,0,0,4,2,92,5,0,medium,1,5,Large Bernard Avenue house with family use and possible rental units
+6251,97,0,0,0,3,4,92,9,0,medium,2,6,Tall Henry Street house pair near campus with student apartments likely
+2550,97,0,0,0,3,4,94,10,0,medium,3,6,Three Manning Avenue row houses with families and one or two suites
+10211,58,14,15,3,10,240,93,355,215,medium,170,320,Yonge Street apartment tower over a large podium with shops clinic and offices
+6486,0,0,8,86,6,0,0,0,560,medium,0,0,Large hospital research centre with laboratories and support floors downtown
+3097,96,0,0,0,4,1,60,1,0,low,1,2,Small old Clinton Street house with a new permit suggesting imminent replacement
+10297,0,76,20,0,4,0,0,0,40,low,0,6,Recently built Yonge Street commercial row with retail below and space above
+8922,96,0,0,0,4,3,92,6,0,medium,1,5,Tall Lowther Avenue house with two addresses indicating at least two homes
+2568,97,0,0,0,3,3,94,9,0,medium,2,6,Manning Avenue semi-detached pair with family homes and probable basement suite
+10422,97,0,0,0,3,4,92,7,0,medium,2,6,Corner Bernard and Bedford house pair with several probable apartments
+9351,97,0,0,0,3,4,93,10,0,medium,2,7,Tall Brunswick Avenue semi-detached pair with some flats across three floors
+192,57,40,0,0,3,4,92,7,14,medium,2,6,Markham Street corner pizzeria at ground level with apartments above and beside
+10038,95,0,0,0,5,18,94,41,0,medium,15,24,Long run of tall Walmer Road townhouses each with its own address
+74,97,0,0,0,3,4,94,10,0,medium,2,6,Wide Manning Avenue house pair of two storeys plus basement suites
+10824,64,11,17,0,8,72,83,115,110,medium,45,115,Bay Street condominium tower with retail and office space in the podium
+6171,45,8,0,45,2,3,90,7,4,medium,1,5,Baldwin and Huron corner houses including a Chinese cultural association
+8520,96,0,0,0,4,1,65,2,0,medium,1,2,Small Roxborough Street house with a fresh permit pointing to coming rebuild
+5394,97,0,0,0,3,6,93,14,0,medium,4,9,Four Brunswick Avenue row houses with several secondary apartments near campus
+9045,0,92,3,0,5,0,0,0,7,high,0,0,Single storey Esso station with convenience store and car wash
+10813,95,0,1,0,4,38,93,58,1,medium,22,58,Six storey St George Street apartment block with compact older rental units
+5999,1,0,6,91,2,0,0,0,7,high,0,1,Historic Anglican church with parish space and a small seed library
+9209,97,0,0,0,3,5,93,11,0,medium,2,7,Large Albany Avenue pair with two to three storeys and flats
+10091,22,18,55,0,5,3,88,5,26,low,0,6,Low Bathurst Street commercial buildings with a film company and tart shop
+10336,0,2,3,85,10,0,0,0,14,high,0,0,Low St George subway station entrance and bus platform building
+260,97,0,0,0,3,4,93,9,0,medium,2,6,Three storey Euclid Avenue semi-detached pair with some basement apartments
+211,97,0,0,0,3,5,92,10,0,medium,2,7,Tall Palmerston Boulevard semi-detached pair with probable multiple flats
+4931,97,0,0,0,3,5,93,12,0,high,4,7,Four Lippincott Street row houses with one or more basement apartments
+4956,97,0,0,0,3,4,92,9,0,medium,2,6,Two Ulster Street addresses on one lot with likely rental units
+3146,95,0,0,0,5,1,94,3,0,medium,1,2,Tall slim house on Palmerston Square with a small footprint
+109,97,0,0,0,3,5,92,10,0,medium,2,8,Large Bathurst Street semi-detached pair likely divided into several rentals
+5760,90,5,0,0,5,175,93,265,28,medium,130,225,New Spadina Avenue rental tower with restaurant and bar spaces at ground level
+4806,85,0,3,8,4,8,91,18,2,low,3,15,Harbord Street row under one owner near campus probably rented as apartments
+8496,96,0,0,0,4,1,94,3,0,medium,1,3,Three storey Roxborough Street house with one main household
+5788,47,12,30,0,11,800,91,1160,2700,high,650,950,Bloor Street complex with residential tower large office block and shopping podium
+10027,95,0,0,0,5,1,94,2,0,high,1,1,Narrow tall Walmer Road townhouse in a longer attached row
+10654,97,0,0,0,3,4,93,9,0,medium,2,6,Brunswick Avenue semi-detached pair with family homes and some flats
+11296,94,0,0,0,6,18,0,0,0,low,8,28,Planned mid-rise on Palmerston Boulevard drawn from plans and probably not yet built
+6252,92,0,3,2,3,3,91,7,0,medium,1,6,Tall Beverley Street house near campus probably shared or divided for renters
+9896,92,0,2,2,4,11,90,20,1,low,3,24,Very large Austin Terrace building probably containing low-rise apartments or townhouses
+4424,2,56,28,10,4,0,0,0,42,medium,0,3,Three storey Bloor Street building with gym karaoke spa and small organisations
+1656,62,35,0,0,3,4,91,7,9,medium,2,6,Bathurst Street pair with an animal hospital and apartments in remaining space
+4869,97,0,0,0,3,8,93,19,0,medium,5,11,Five Brunswick Avenue row houses with several extra units near campus
+10376,97,0,0,0,3,4,91,8,0,medium,1,8,Large Elgin Avenue house over three floors possibly divided into apartments
+7833,96,0,0,0,4,1,95,3,0,high,1,2,Small Boulton Drive house rebuilt after an old permit for one household
+7582,92,0,5,0,3,4,90,7,1,medium,2,6,Avenue Road semi-detached pair with probable apartments on separate floors
+6133,0,0,8,88,4,0,0,0,100,medium,0,0,Large three storey school building on Orde Street also used for testing services
+4513,32,50,14,0,4,10,90,17,62,medium,4,16,Bloor and Christie corner block with food shops dentist and upper apartments
+8641,97,0,0,0,3,7,92,14,0,medium,5,10,Five attached Boswell Avenue houses with a few additional rental units
+7497,97,0,0,0,3,4,92,9,0,medium,2,7,Tall Poplar Plains Road pair with large homes and possible apartments
+9167,95,0,1,0,4,78,94,115,2,medium,50,110,Ten storey Spadina Road apartment building with mostly small and medium rentals
+11346,95,0,0,0,5,1,0,0,0,low,1,3,Small tall Rossmore Road building modelled from plans and probably not finished
+4401,28,68,0,0,4,3,88,5,14,medium,1,5,Bloor Street restaurant at ground level with a few flats upstairs
+9147,28,55,6,7,4,13,90,23,125,medium,6,20,Bloor Street row of restaurants and shops with church space and upper apartments
+10316,58,23,9,0,10,175,82,290,390,medium,110,260,Bloor Street condominium building with large luxury homes above several retail floors
+4823,97,0,0,0,3,5,92,11,0,medium,2,7,Washington Avenue house pair near campus with likely student rental flats
+6238,97,0,0,0,3,5,92,10,0,medium,2,8,Tall Beverley Street semi-detached pair probably divided into rental units
+10201,96,0,0,0,4,1,94,2,0,high,1,2,Very narrow Belmont Street house in a row with one household
+8423,94,0,3,0,3,3,91,5,0,medium,1,4,Corner Davenport Road house with three addresses suggesting separate units
+2565,97,0,0,0,3,4,94,9,0,high,3,6,Three Palmerston Avenue row houses with family use and maybe one suite
+10150,42,55,0,0,3,3,90,5,11,medium,1,5,Dupont Street nail bar and restaurant with flats on upper floors
+10713,97,0,0,0,3,7,92,14,0,medium,3,10,Tall four level Albany Avenue pair likely split into several apartments
+4908,97,0,0,0,3,5,92,12,0,medium,2,8,Large Brunswick Avenue pair with deep floors and probable basement units
+6017,25,70,0,0,5,1,85,2,7,medium,0,3,Low Kensington corner building with cafe space and little room for homes
+8831,97,0,0,0,3,4,93,8,0,medium,2,7,Madison Avenue semi-detached pair with family homes and rental suites
+4768,96,0,0,0,4,12,92,22,0,high,12,16,Row of twelve compact Irwin Avenue townhouses each with its own address
+10696,97,0,0,0,3,6,92,13,0,medium,3,9,Large Howland Avenue pair over three floors with several apartments probable
+1786,97,0,0,0,3,3,94,8,0,medium,2,5,Euclid Avenue semi-detached pair with families and one probable basement flat
+5414,97,0,0,0,3,6,93,14,0,medium,3,9,Three large Robert Street houses near campus with several rental units
+2692,97,0,0,0,3,3,95,7,0,medium,2,5,Ordinary Manning Avenue semi-detached pair with a possible basement apartment
+2490,18,37,40,0,5,4,88,7,48,medium,1,9,Bathurst Street row with medical dental offices pharmacy pub and some flats
+4881,97,0,0,0,3,8,93,20,0,medium,6,11,Six Borden Street row houses with a few basement apartments
+10562,96,0,0,0,4,3,92,6,0,medium,1,6,Large Lowther Avenue house with one main home and probable flats
+7488,97,0,0,0,3,3,93,7,0,medium,2,5,Cottingham Street semi-detached pair with well kept family homes
+9534,96,0,0,0,4,3,94,7,0,medium,2,4,Tall narrow Howland Avenue row houses each mainly used as one home
+2643,97,0,0,0,3,3,94,8,0,medium,2,5,Palmerston Avenue semi-detached pair with family use and possible suite
+446,96,0,0,0,4,2,93,5,0,medium,1,4,Single Markham Street house with a likely second unit in basement
+5792,0,0,5,5,90,0,0,0,10,medium,0,0,Low hospital parking structure on Leonard Avenue with a small office
+9405,97,0,0,0,3,5,93,11,0,medium,2,7,Tall Howland Avenue semi-detached pair with room for several flats
+10515,97,0,0,0,3,3,92,6,0,medium,1,6,Madison Avenue house with a large plan and probable separate apartments
+8598,0,48,45,0,7,0,0,0,48,medium,0,4,Three storey Davenport Road design showroom building with offices above
+10797,0,82,12,0,6,0,0,0,35,low,0,4,Yonge Street commercial replacement building with McDonalds and recent permit possibly still fitting out
+164,97,0,0,0,3,4,93,9,0,medium,2,6,Markham Street semi-detached pair with three levels and extra flats likely
+2558,97,0,0,0,3,4,95,10,0,high,3,6,Three Manning Avenue row houses in family use with possible basement flat
+11297,85,9,0,0,6,48,0,0,0,low,28,75,Planned College Street mid-rise over ground shops that is probably not finished
+84,97,0,0,0,3,3,94,9,0,medium,2,5,Broad low Clinton Street house pair with a likely basement flat
+9724,88,4,0,0,8,95,84,150,18,medium,60,135,Mid-rise Scollard Street condominium with a restaurant at the base
+8414,15,75,7,0,3,1,80,2,11,medium,0,2,Hazelton Avenue gallery and clothing shop in converted house buildings
+7922,96,0,0,0,4,1,65,2,0,medium,1,2,Older Austin Terrace detached house with a recent permit for replacement
+6167,3,0,70,24,3,0,0,0,28,medium,0,2,Historic George Brown House used for offices and public heritage events
+7134,0,95,3,0,2,0,0,0,65,medium,0,0,Low Bloor Street retail pavilion with bank cafe clothing and electronics
+24,96,0,0,0,4,11,92,19,0,medium,4,16,Large Palmerston Boulevard building with three to four floors of apartments
+6338,38,54,4,0,4,21,90,40,115,medium,12,30,Long Spadina Avenue storefront row with restaurants below and flats above
+4983,97,0,0,0,3,4,93,10,0,medium,2,6,Brunswick Avenue semi-detached pair near College with some rental suites
+10803,94,0,0,0,6,26,92,45,1,medium,12,40,Five storey Brunswick Avenue apartment or loft building on one lot
+10322,0,94,3,0,3,0,0,0,28,high,0,1,Duke of York pub occupying several levels of a large old house
+5030,96,0,0,1,3,4,91,10,0,medium,2,7,Sussex Avenue house pair beside campus likely rented to students or staff
+10779,93,0,0,0,7,15,88,33,1,low,8,30,Newer three to four storey Davenport Road townhouse style development
+7592,95,0,0,0,5,1,93,3,0,high,1,2,Large Ardwold Gate detached house for a single wealthy household
+9166,95,0,1,0,4,19,93,29,0,medium,10,28,Three storey walk-up apartment building on Spadina Road with modest units
+8218,97,0,0,0,3,4,94,9,0,high,4,5,Four small Marlborough Place row houses with one household in each
+3064,96,0,0,0,4,2,70,3,0,low,1,3,Small old Manning Avenue pair with a recent rebuilding permit on the lot
+1887,97,0,0,0,3,5,93,11,0,medium,2,7,Tall Euclid Avenue semi-detached pair with large floors and several flats
+10031,97,0,0,0,3,4,94,9,0,high,4,5,Four narrow tall Spadina Road townhouses each with one household
+8666,97,0,0,0,3,6,91,12,0,medium,2,10,Large Admiral Road pair of tall Annex houses likely containing several units
+4953,97,0,0,0,3,4,93,11,0,medium,2,7,Large Borden Street pair near College with some student rentals
+1958,64,25,0,0,11,95,93,155,85,medium,55,140,Six storey Bathurst Street rental building above supermarket and fast food shops
+4893,97,0,0,0,3,6,93,14,0,medium,5,9,Row of narrow Borden Street houses with several addresses and basement flats
+8765,72,4,20,0,4,4,89,7,4,low,1,8,Large Davenport Road house pair with likely flats and perhaps office space
+4326,8,8,79,0,5,1,85,2,45,medium,0,10,Three storey Dupont Street building with medical clinic and other small offices
+8630,3,2,35,56,4,0,0,0,28,low,0,8,Large Bloor Street house style building likely used by an institution
+9158,95,0,1,0,4,22,92,36,1,medium,10,34,Low-rise Walmer Road apartment building of three to four large floors
+5016,97,0,0,0,3,4,93,10,0,medium,2,6,Major Street semi-detached pair near campus with probable rental flats
+103,97,0,0,0,3,4,93,11,0,medium,2,7,Large Manning Avenue house pair near College with some secondary suites
+10301,0,22,70,0,8,0,0,0,75,low,0,3,Mid-rise Yorkville medical office building with vacancy and a recent redevelopment permit
+495,97,0,0,0,3,3,94,7,0,medium,2,5,Tall narrow Manning Avenue semi-detached pair with one possible extra flat
+5426,90,0,3,4,3,5,91,12,0,medium,1,9,Large Spadina Avenue house near campus likely split into rental units
+7655,97,0,0,0,3,3,93,6,0,medium,2,4,Mc Master Avenue semi-detached pair mostly used as family homes
+5449,12,0,18,68,2,1,85,6,14,low,0,8,Three storey St George Street house form probably in campus related use
+7698,97,0,0,0,3,3,93,6,0,medium,2,4,Macpherson Avenue semi-detached pair with family homes and possibly one flat
+3005,35,62,0,0,3,1,90,2,5,medium,0,2,Small corner cafe on Palmerston Avenue with possible flat above or behind
+10254,3,82,11,0,4,0,0,0,27,medium,0,4,Three storey Yorkville Avenue boutiques and gallery with some upstairs offices
+5123,97,0,0,0,3,4,93,9,0,medium,2,6,Robert Street semi-detached pair with three levels and some student flats
+11302,90,3,0,0,7,250,0,0,0,low,150,400,Planned Yorkville condominium tower drawn from plans and likely still unfinished
+8657,20,72,3,0,5,3,85,5,26,medium,0,6,Avenue Road storefronts with an Italian restaurant and a vacant unit
+8632,30,66,0,0,4,3,90,5,10,medium,1,6,Dupont Street corner supermarket with a few homes in the upper part
+5867,95,0,2,0,3,5,91,10,0,medium,2,7,Bathurst Street semi-detached pair near College divided into likely rentals
+9450,97,0,0,0,3,4,93,10,0,medium,2,6,Tall Albany Avenue semi-detached pair with room for extra flats
+10397,97,0,0,0,3,6,92,11,0,medium,2,9,Large Bedford Road pair of Annex houses with several probable apartments
+5017,76,0,10,11,3,5,90,14,3,low,1,11,Large Spadina Avenue house with rear wing near campus and uncertain use
+8605,97,0,0,0,3,24,93,40,0,medium,14,26,Dupont Street row where paired addresses suggest two flats in each house
+10706,97,0,0,0,3,5,93,12,0,medium,2,8,Tall Howland Avenue semi-detached pair with several levels and likely flats
+9261,94,2,0,0,4,7,92,12,0,medium,2,11,Three storey Dupont Street building probably a small walk-up apartment house
+11291,40,57,0,0,3,1,90,2,3,medium,0,2,Small Kensington vintage clothing shop with probable flat on the upper floor
+7443,97,0,0,0,3,3,92,8,0,medium,2,6,Large Poplar Plains Crescent pair with family homes and perhaps a flat
+1791,15,50,22,8,5,8,88,13,95,low,0,20,Restored Bloor and Markham block with bank restaurants offices and some homes
+10911,2,0,0,0,98,0,0,0,0,medium,0,3,Low structures across thirteen lots at Manning Avenue likely lane garages
+5170,96,0,0,0,4,2,94,5,0,medium,1,3,Three storey Brunswick Avenue house built after a permit in 2003
+5068,97,0,0,0,3,4,93,9,0,medium,2,6,Major Street semi-detached pair with student rentals and possible basement flats
+8913,97,0,0,0,3,3,92,7,0,medium,2,5,Tall Chicora Avenue semi-detached pair with mostly family occupancy
+4861,30,48,12,6,4,6,89,11,22,low,1,12,Spadina Avenue commercial building with a pho restaurant and some upper units
+246,97,0,0,0,3,4,94,9,0,medium,2,6,Manning Avenue semi-detached pair near College with probable basement flat
+9730,62,2,8,24,4,36,91,56,10,low,0,65,Large four to five storey Spadina Road building possibly apartments near subway
+4942,97,0,0,0,3,4,93,11,0,high,3,7,Three Borden Street row houses with possible rental suites near campus
+9255,97,0,0,0,3,5,93,11,0,medium,2,8,Large Albany Avenue semi-detached pair with several levels and some flats
+1293,4,5,72,15,4,0,0,0,34,medium,0,5,Low Bathurst Street building with charity offices and other work space
+11304,94,0,0,0,6,36,0,0,0,low,18,60,Planned seven storey St George Street apartment block probably not completed
+10309,0,20,69,5,6,0,0,0,300,medium,0,30,Bay Street office building above subway station shops cafes and clinics
+8435,97,0,0,0,3,3,92,5,0,medium,2,4,Hillsboro Avenue semi-detached pair of small homes with possible flat
+10307,0,7,85,2,6,0,0,0,1950,high,0,0,Tall Bloor Street office tower with bank consulate shops and some vacancy
+9282,97,0,0,0,3,6,92,13,0,medium,3,9,Large tall Albany Avenue pair with several apartments over three floors
+194,97,0,0,0,3,4,94,9,0,medium,2,6,Euclid Avenue semi-detached pair with ordinary homes and basement suites
+2821,97,0,0,0,3,3,95,7,0,medium,2,4,Palmerston Gardens semi-detached pair mainly occupied by single families
+8703,97,0,0,0,3,7,91,14,0,medium,3,11,Large Madison Avenue pair of tall houses often converted to apartments
+4766,40,46,10,0,4,7,89,11,20,medium,3,12,St Joseph Street row with salons and cafe below upstairs apartments
+10212,0,0,7,89,4,0,0,0,48,high,0,1,Private school occupying a three storey building set back from Yonge Street
+9984,95,0,0,0,5,1,93,3,0,high,1,2,Large low Ardwold Gate detached house with a single household

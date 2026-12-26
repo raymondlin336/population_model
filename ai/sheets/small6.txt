@@ -1,0 +1,824 @@
+id|footprint_m2 x average_height_m, per piece|lots|touching|address (~ = none of its own, this is the nearest)
+834|206x7.2|1|0|7 Killarney Rd
+982|161x7.1|1|0|9 Killarney Rd
+1137|110x8.1|1|0|14 Killarney Rd
+966|167x7.0|1|0|15 Killarney Rd
+958|169x7.3|1|0|17 Killarney Rd
+2464|140x7.1|1|0|18 Killarney Rd
+2657|178x2.9|1|0|19 Killarney Rd
+1454|137x6.8|1|0|10 Lascelles Blvd; 1 Wilberton Rd
+13630|111x4.6|1|0|~25 Lascelles Blvd
+2216|164x5.8|1|0|30 Lascelles Blvd
+2217|134x7.3|1|0|31 Lascelles Blvd
+415|116x6.9|1|0|33 Lascelles Blvd
+446|112x6.0|1|0|35 Lascelles Blvd
+2214|146x6.2|1|0|36 Lascelles Blvd
+2105|195x6.3|1|0|37 Lascelles Blvd
+225|153x6.9|1|0|38 Lascelles Blvd
+260|142x6.5|1|0|39 Lascelles Blvd
+107|197x5.8|1|1|41 Lascelles Blvd
+619|86x8.7|1|1|42 Lascelles Blvd
+115|191x5.8|1|1|43 Lascelles Blvd
+364|124x6.8|1|0|46 Lascelles Blvd
+2108|165x6.1|1|0|47 Lascelles Blvd
+2556|137x3.1|1|1|49 Lascelles Blvd
+275|139x6.6|1|0|53 Lascelles Blvd
+149|175x6.4|1|0|54 Lascelles Blvd
+2106|164x6.4|1|0|55 Lascelles Blvd
+13626|74x3.8|1|0|~58 Lascelles Blvd
+319|131x5.1|1|0|59 Lascelles Blvd
+2550|149x3.3|1|0|61 Lascelles Blvd
+2051|174x7.1|1|0|62 Lascelles Blvd
+13625|94x3.8|2|0|~64 Lascelles Blvd
+189|164x6.8|1|0|66 Lascelles Blvd
+2064|165x6.5|1|1|67 Lascelles Blvd
+165|169x6.4|1|0|68 Lascelles Blvd
+2054|191x6.6|1|0|69 Lascelles Blvd
+2045|213x6.1|1|0|70 Lascelles Blvd
+219|154x6.8|1|0|71 Lascelles Blvd
+170|168x6.9|1|0|73 Lascelles Blvd
+324|130x6.2|1|0|74 Lascelles Blvd
+369|123x6.0|1|0|75 Lascelles Blvd
+178|166x7.1|1|0|76 Lascelles Blvd
+206|156x7.4|1|0|77 Lascelles Blvd
+92|204x6.8|1|0|78 Lascelles Blvd
+306|134x7.2|1|0|79 Lascelles Blvd
+83|212x6.4|1|0|80 Lascelles Blvd
+99|201x7.2|1|0|81 Lascelles Blvd
+2066|172x6.8|1|0|83 Lascelles Blvd
+365|124x9.1|1|1|84 Lascelles Blvd
+393|120x7.0|1|1|103 Lascelles Blvd
+385|121x8.7|1|1|104 Lascelles Blvd
+305|134x7.0|1|1|105 Lascelles Blvd
+1998|142x7.4|1|0|107 Lascelles Blvd
+350|125x7.2|1|0|108 Lascelles Blvd
+2585|105x4.0|1|1|109 Lascelles Blvd
+597|89x7.6|1|0|110 Lascelles Blvd
+1997|108x7.1|1|1|111 Lascelles Blvd
+2009|105x7.9|1|1|112 Lascelles Blvd
+579|92x6.6|1|0|113 Lascelles Blvd
+505|105x6.0|1|0|115 Lascelles Blvd
+405|118x6.8|1|0|116 Lascelles Blvd
+2012|124x7.2|1|0|117 Lascelles Blvd
+236|147x6.9|1|1|118 Lascelles Blvd
+253|143x6.9|1|0|119 Lascelles Blvd
+200|158x6.8|1|1|120 Lascelles Blvd
+1991|107x6.6|1|0|121 Lascelles Blvd
+2560|127x4.0|1|0|122 Lascelles Blvd
+529|101x9.0|1|0|123 Lascelles Blvd
+480|108x8.0|1|0|126 Lascelles Blvd
+376|121x9.0|1|1|127 Lascelles Blvd
+266|141x6.7|1|1|130 Lascelles Blvd
+2553|139x6.5|1|1|131 Lascelles Blvd
+478|108x7.6|1|0|138 Lascelles Blvd
+487|108x6.6|1|0|139 Lascelles Blvd
+548|98x7.2|1|0|140 Lascelles Blvd
+466|110x5.4|1|0|141 Lascelles Blvd
+2811|118x3.6|1|0|142 Lascelles Blvd
+622|85x6.5|1|0|143 Lascelles Blvd
+1940|143x6.4|1|0|144 Lascelles Blvd
+565|94x7.9|1|0|145 Lascelles Blvd
+2596|92x3.5|1|1|146 Lascelles Blvd
+577|93x6.9|1|0|147 Lascelles Blvd
+2558|133x3.5|1|1|148 Lascelles Blvd
+554|96x6.9|1|0|149 Lascelles Blvd
+2586|105x5.9|1|1|150 Lascelles Blvd
+564|94x6.0|1|0|151 Lascelles Blvd
+1934|145x6.1|1|1|152 Lascelles Blvd
+1949|118x7.5|1|1|153 Lascelles Blvd
+2594|99x2.6|1|0|154 Lascelles Blvd
+628|84x6.5|1|1|155 Lascelles Blvd
+340|127x6.2|1|0|156 Lascelles Blvd
+638|81x6.6|1|0|157 Lascelles Blvd
+2810|103x3.5|1|0|158 Lascelles Blvd
+645|79x5.4|1|0|159 Lascelles Blvd
+1937|112x6.5|1|0|160 Lascelles Blvd
+600|88x6.5|1|1|161 Lascelles Blvd
+397|118x5.9|1|0|162 Lascelles Blvd
+474|108x4.8|1|1|163 Lascelles Blvd
+627|84x5.7|1|0|164 Lascelles Blvd
+523|102x7.9|1|1|165 Lascelles Blvd
+5930|129x7.1|2|0|16 Latimer Ave; 14 Latimer Ave
+6273|165x5.6|2|0|20 Latimer Ave; 22 Latimer Ave
+4963|113x6.2|1|0|21 Latimer Ave
+5334|91x5.9|1|1|23 Latimer Ave
+5199|97x4.4|1|1|25 Latimer Ave
+6183|85x6.3|1|0|26 Latimer Ave
+5077|105x5.3|1|1|27 Latimer Ave
+5648|67x6.6|1|1|29 Latimer Ave
+6112|103x7.4|1|0|30 Latimer Ave
+6262|119x5.8|1|1|31 Latimer Ave
+5654|63x7.2|1|1|33 Latimer Ave
+5649|66x7.7|1|1|35 Latimer Ave
+6276|107x6.2|1|1|37 Latimer Ave
+5650|66x7.8|1|1|39 Latimer Ave
+6129|100x5.7|1|0|40 Latimer Ave
+5645|68x6.4|1|1|41 Latimer Ave
+5099|104x7.0|1|1|43 Latimer Ave
+13587|131x5.0|2|0|44 Latimer Ave; 42 Latimer Ave
+5651|65x6.6|1|1|45 Latimer Ave
+5848|142x5.7|2|0|46 Latimer Ave; 48 Latimer Ave
+5653|64x8.3|1|1|47 Latimer Ave
+6172|91x6.5|1|1|50 Latimer Ave
+6212|69x6.3|1|1|52 Latimer Ave
+6214|66x8.0|1|1|54 Latimer Ave
+6261|128x9.0|1|1|55 Latimer Ave
+6275|126x7.3|1|1|57 Latimer Ave
+5308|92x7.1|1|1|61 Latimer Ave
+6063|111x7.8|1|1|62 Latimer Ave
+6170|92x7.2|1|1|64 Latimer Ave
+5418|86x7.0|1|1|65 Latimer Ave
+6016|118x7.2|1|1|66 Latimer Ave
+5195|98x8.6|1|1|67 Latimer Ave
+13586|119x5.9|1|1|68 Latimer Ave
+5288|93x7.1|1|1|69 Latimer Ave
+5333|91x7.1|1|0|71 Latimer Ave
+6041|114x7.8|1|1|72 Latimer Ave
+6037|115x7.5|1|0|74 Latimer Ave
+6042|114x6.9|1|1|76 Latimer Ave
+6288|189x5.4|1|1|78 Latimer Ave
+5763|163x7.2|2|0|84 Latimer Ave; 86 Latimer Ave
+4637|156x7.4|2|0|87 Latimer Ave; 85 Latimer Ave
+6034|115x8.9|1|0|88 Latimer Ave
+5640|69x9.1|1|1|89 Latimer Ave
+5978|123x7.7|1|1|90 Latimer Ave
+4782|130x6.4|1|1|91 Latimer Ave
+6211|69x6.7|1|1|92 Latimer Ave
+4781|130x6.8|2|0|95 Latimer Ave; 97 Latimer Ave
+6290|193x7.4|2|0|96 Latimer Ave; 94 Latimer Ave
+6049|113x9.3|1|0|100 Latimer Ave
+4760|132x8.1|2|0|101 Latimer Ave; 99 Latimer Ave
+4915|117x7.6|1|0|105 Latimer Ave
+6291|128x7.8|1|0|106 Latimer Ave
+4945|114x8.5|1|1|109 Latimer Ave
+4718|138x9.0|1|1|111 Latimer Ave
+5969|124x6.8|1|1|112 Latimer Ave
+4701|141x9.8|1|0|115 Latimer Ave
+6293|142x7.4|1|1|118 Latimer Ave
+5038|108x7.8|1|0|123 Latimer Ave
+4910|117x8.4|1|0|125 Latimer Ave
+6300|132x8.2|1|0|129 Latimer Ave
+6279|139x8.1|1|1|130 Latimer Ave
+4857|121x8.2|1|1|131 Latimer Ave
+6197|80x4.8|1|1|132 Latimer Ave
+4785|130x8.9|1|1|133 Latimer Ave
+6308|125x5.2|1|1|134 Latimer Ave
+4727|136x8.8|1|1|135 Latimer Ave
+6305|124x4.7|1|1|136 Latimer Ave
+4840|123x7.1|1|1|137 Latimer Ave
+6012|119x5.1|1|1|138 Latimer Ave
+4815|125x7.5|1|1|139 Latimer Ave
+5254|95x6.2|1|1|141 Latimer Ave
+6298|128x7.9|1|1|142 Latimer Ave
+5393|88x5.2|1|0|143 Latimer Ave
+5945|127x4.0|1|1|144 Latimer Ave
+6108|104x4.0|1|0|146 Latimer Ave
+2286|96x8.1|1|0|98 Lawton Blvd
+2763|121x9.8|1|0|100 Lawton Blvd
+1503|122x8.2|1|0|120 Lawton Blvd
+1493|124x7.1|1|0|122 Lawton Blvd
+2755|136x4.4|2|0|124 Lawton Blvd
+2753|137x4.0|1|0|126 Lawton Blvd
+1640|77x8.3|1|0|141 Lawton Blvd
+1525|116x7.8|1|0|144 Lawton Blvd
+1556|107x6.5|2|0|145 Lawton Blvd; 143 Lawton Blvd
+1626|87x6.6|1|0|146 Lawton Blvd
+1518|117x4.8|2|0|150 Lawton Blvd; 148 Lawton Blvd
+310|133x5.5|1|0|18 Lola Rd
+506|105x6.6|1|0|28 Lola Rd
+586|91x6.6|1|1|30 Lola Rd
+520|102x6.1|1|1|32 Lola Rd
+180|166x6.6|2|0|33 Lola Rd; 35 Lola Rd
+2080|76x7.4|1|1|34 Lola Rd
+578|92x7.4|1|1|36 Lola Rd
+131|184x6.4|2|0|37 Lola Rd; 39 Lola Rd
+631|83x6.6|1|1|38 Lola Rd
+2563|125x3.5|1|1|40 Lola Rd
+2082|172x7.2|2|0|41 Lola Rd; 43 Lola Rd
+630|83x7.2|1|1|42 Lola Rd
+2078|104x8.3|1|1|45 Lola Rd
+4024|141x7.3|1|0|7 Lytton Blvd
+13594|46x4.4|1|0|~10 Lytton Blvd
+3942|161x7.0|1|0|11 Lytton Blvd
+2960|173x6.0|1|0|12 Lytton Blvd
+4134|121x6.0|1|0|15 Lytton Blvd
+7147|135x8.2|1|0|17 Lytton Blvd
+3045|155x7.2|1|0|20 Lytton Blvd
+7145|129x6.4|1|0|23 Lytton Blvd
+13597|193x4.1|3|0|~30 Lytton Blvd
+2923|187x6.1|1|0|34 Lytton Blvd
+2920|189x6.6|1|0|42 Lytton Blvd
+3113|139x9.1|1|0|54 Lytton Blvd
+13601|60x3.9|1|0|~57 Lytton Blvd
+3859|195x7.4|1|0|59 Lytton Blvd
+3024|157x6.4|1|0|62 Lytton Blvd
+2914|192x6.7|1|0|66 Lytton Blvd
+7126|184x6.9|1|0|69 Lytton Blvd
+2947|178x6.3|1|0|70 Lytton Blvd
+2921|188x5.7|1|0|74 Lytton Blvd
+3872|190x7.2|1|0|75 Lytton Blvd
+3013|160x6.6|1|0|78 Lytton Blvd
+13602|61x3.8|1|1|~79 Lytton Blvd
+2894|208x6.0|1|0|80 Lytton Blvd
+13599|165x4.2|3|0|~80 Lytton Blvd
+2929|184x6.5|1|0|90 Lytton Blvd
+3005|163x6.4|1|0|98 Lytton Blvd
+3291|112x7.2|1|0|102 Lytton Blvd
+3841|214x5.9|1|0|103 Lytton Blvd
+3885|183x6.7|1|0|107 Lytton Blvd
+3888|181x6.6|1|0|115 Lytton Blvd
+3847|203x6.8|1|0|117 Lytton Blvd
+3873|190x6.5|1|0|119 Lytton Blvd
+2980|168x7.2|1|0|126 Lytton Blvd
+3215|123x8.1|1|0|132 Lytton Blvd
+4019|144x6.4|1|0|141 Lytton Blvd
+3887|181x7.3|1|0|145 Lytton Blvd
+3896|177x7.3|1|0|147 Lytton Blvd
+4242|106x10.2|1|0|151 Lytton Blvd
+3878|186x7.1|1|0|153 Lytton Blvd
+3986|152x6.4|1|0|155 Lytton Blvd
+3082|146x8.7|1|0|162 Lytton Blvd
+7103|153x5.9|1|0|164 Lytton Blvd
+2971|171x7.0|1|0|168 Lytton Blvd
+7382|124x9.3|1|0|228 Lytton Blvd
+13585|277x2.5|1|0|~230 Lytton Blvd
+6868|118x7.5|1|0|242 Lytton Blvd
+6853|185x6.6|1|0|244 Lytton Blvd
+4735|136x6.5|1|0|247 Lytton Blvd
+3605|144x6.6|1|0|248 Lytton Blvd
+4820|125x7.5|1|0|249 Lytton Blvd
+6888|116x7.7|1|0|250 Lytton Blvd
+4543|220x7.2|1|0|253 Lytton Blvd
+6891|135x6.7|1|0|254 Lytton Blvd
+4560|198x5.7|1|0|255 Lytton Blvd
+6838|162x5.9|1|0|256 Lytton Blvd
+4699|141x8.5|1|0|257 Lytton Blvd
+4579|185x6.8|1|0|259 Lytton Blvd
+6881|170x6.8|1|0|262 Lytton Blvd
+6878|190x6.8|1|0|273 Lytton Blvd
+4814|126x7.1|1|0|275 Lytton Blvd
+4564|195x6.1|1|0|277 Lytton Blvd
+4766|131x7.6|1|0|285 Lytton Blvd
+4569|192x7.4|1|0|287 Lytton Blvd
+4657|149x6.6|1|0|293 Lytton Blvd
+4997|111x7.6|1|0|295 Lytton Blvd
+8946|82x10.7|1|1|1 Manor Lane; 78 Manor Rd E
+8844|101x10.0|1|0|12 Manor Rd E
+10170|202x6.1|2|0|15 Manor Rd E; 17 Manor Rd E
+8869|94x7.8|1|0|18 Manor Rd E
+8879|92x6.3|1|0|20 Manor Rd E
+8784|117x7.1|1|0|23 Manor Rd E
+8650|203x6.1|2|0|24 Manor Rd E; 22 Manor Rd E
+10146|77x7.6|2|0|25 Manor Rd E
+8683|174x6.6|2|0|26 Manor Rd E; 28 Manor Rd E
+10169|106x7.3|2|1|27 Manor Rd E
+10145|105x7.1|1|1|29 Manor Rd E
+8768|123x7.0|1|1|32 Manor Rd E
+10140|85x6.7|1|0|33 Manor Rd E
+8920|85x6.8|1|1|34 Manor Rd E
+10167|115x6.4|1|0|35 Manor Rd E
+8940|83x6.9|1|1|36 Manor Rd E
+8961|80x6.3|1|0|37 Manor Rd E
+8918|86x6.5|1|1|38 Manor Rd E
+8858|96x6.8|1|1|39 Manor Rd E
+10139|99x6.8|1|1|41 Manor Rd E
+10183|97x6.7|1|0|43 Manor Rd E
+10166|149x8.2|1|0|45 Manor Rd E
+10138|122x7.6|1|1|47 Manor Rd E
+8654|201x7.3|2|0|48 Manor Rd E; 50 Manor Rd E
+10165|125x9.8|1|1|49 Manor Rd E
+8676|187x6.6|2|0|62 Manor Rd E; 60 Manor Rd E
+8651|203x7.1|2|0|64 Manor Rd E; 66 Manor Rd E
+10136|122x8.1|1|1|65 Manor Rd E
+10116|125x7.8|1|1|67 Manor Rd E
+9847|168x7.4|2|0|68 Manor Rd E; 70 Manor Rd E
+8772|122x6.7|1|0|69 Manor Rd E
+10132|87x7.8|1|1|71 Manor Rd E
+10134|197x7.2|2|0|77 Manor Rd E; 75 Manor Rd E
+10111|99x8.4|1|1|79 Manor Rd E
+9839|135x8.3|1|1|80 Manor Rd E
+10117|125x8.0|1|1|81 Manor Rd E
+8990|68x7.5|1|0|82 Manor Rd E
+9837|92x6.9|1|0|84 Manor Rd E
+8761|128x7.8|1|0|86 Manor Rd E
+8878|92x9.4|1|0|88 Manor Rd E
+8792|116x8.8|1|0|90 Manor Rd E
+10100|111x7.1|1|0|91 Manor Rd E
+8893|90x10.1|1|0|92 Manor Rd E
+10104|87x6.2|1|1|93 Manor Rd E
+8864|95x6.8|1|0|94 Manor Rd E
+10105|83x7.4|1|1|95 Manor Rd E
+8927|84x7.1|1|0|96 Manor Rd E
+8836|103x7.0|1|0|98 Manor Rd E
+8922|85x6.7|1|0|100 Manor Rd E
+10091|90x8.6|1|0|101 Manor Rd E
+8842|101x6.8|1|0|102 Manor Rd E
+10106|88x6.8|1|1|103 Manor Rd E
+8863|95x6.5|1|1|104 Manor Rd E
+10099|96x6.6|1|1|105 Manor Rd E
+8944|83x6.8|1|1|106 Manor Rd E
+10094|113x9.0|1|0|107 Manor Rd E
+8891|90x12.7|1|0|108 Manor Rd E
+8957|81x11.6|1|0|110 Manor Rd E
+8812|108x8.6|1|0|112 Manor Rd E
+8746|133x7.4|1|0|114 Manor Rd E
+8833|104x12.0|1|0|116 Manor Rd E
+8854|97x9.1|1|1|117 Manor Rd E
+8786|116x7.2|1|0|118 Manor Rd E
+8871|94x9.4|2|2|119 Manor Rd E
+9853|99x6.5|1|1|120 Manor Rd E
+9848|141x10.3|1|2|122 Manor Rd E
+8911|87x9.1|2|1|123 Manor Rd E
+8744|134x8.3|1|1|125 Manor Rd E
+10065|146x8.7|1|0|127 Manor Rd E
+9862|137x8.6|1|0|128 Manor Rd E
+8732|138x7.6|1|0|129 Manor Rd E
+9874|116x7.0|1|1|130 Manor Rd E
+8715|147x7.2|1|0|131 Manor Rd E
+9865|94x6.3|1|1|132 Manor Rd E
+9869|87x6.8|1|1|134 Manor Rd E
+9861|77x6.9|1|1|136 Manor Rd E
+9876|86x6.0|1|1|138 Manor Rd E
+9860|84x6.0|1|1|140 Manor Rd E
+8798|114x7.1|1|1|142 Manor Rd E
+9877|81x8.4|1|1|144 Manor Rd E
+9878|84x6.1|1|1|146 Manor Rd E
+8716|146x6.9|2|0|147 Manor Rd E; 149 Manor Rd E
+8877|92x6.4|1|1|148 Manor Rd E
+8909|88x7.6|1|1|150 Manor Rd E
+8956|81x6.4|1|1|152 Manor Rd E
+9873|95x8.2|1|1|154 Manor Rd E
+8849|99x6.9|1|1|156 Manor Rd E
+9875|104x6.0|1|1|158 Manor Rd E
+9880|91x5.9|1|1|160 Manor Rd E
+8785|117x6.4|2|1|162 Manor Rd E
+8953|81x6.1|1|1|164 Manor Rd E
+9857|122x8.0|1|1|166 Manor Rd E
+8972|77x5.9|1|1|168 Manor Rd E
+9885|90x5.5|1|1|198 Manor Rd E
+8534|82x6.7|1|1|200 Manor Rd E
+8567|75x6.4|1|1|202 Manor Rd E
+9891|126x8.4|1|1|204 Manor Rd E
+8411|116x6.2|1|1|206 Manor Rd E
+8575|72x9.4|1|1|208 Manor Rd E
+8584|71x5.9|1|1|210 Manor Rd E
+8561|76x6.3|1|1|212 Manor Rd E
+8593|69x6.0|1|1|214 Manor Rd E
+9900|90x7.9|1|1|218 Manor Rd E
+9883|128x8.7|1|1|220 Manor Rd E
+9902|132x8.5|1|1|222 Manor Rd E
+8496|92x6.9|1|1|224 Manor Rd E
+8369|127x6.7|1|1|226 Manor Rd E
+8481|97x8.2|1|1|228 Manor Rd E
+8406|117x10.3|1|0|229 Manor Rd E
+13694|99x5.0|2|0|229R Manor Rd E
+8447|107x8.0|1|1|230 Manor Rd E
+8471|101x8.7|1|0|231 Manor Rd E
+8598|66x6.1|1|1|232 Manor Rd E
+10048|91x6.6|1|1|233 Manor Rd E
+8556|78x6.7|1|1|234 Manor Rd E
+9901|133x8.7|1|2|236 Manor Rd E
+8370|127x6.6|2|1|237 Manor Rd E; 235 Manor Rd E
+9884|132x8.7|1|1|238 Manor Rd E
+10030|116x4.3|1|0|239 Manor Rd E
+10037|119x5.2|1|0|241 Manor Rd E
+10029|70x6.4|1|1|243 Manor Rd E
+8330|142x7.1|2|1|245 Manor Rd E; 247 Manor Rd E
+10035|131x8.8|1|1|249 Manor Rd E
+10031|115x7.2|1|1|251 Manor Rd E
+8440|109x5.3|1|2|255 Manor Rd E
+8374|127x9.5|1|1|257 Manor Rd E
+8399|119x7.0|1|0|263 Manor Rd E
+7648|131x7.6|2|1|264 Manor Rd E; 262 Manor Rd E
+8589|70x5.9|1|1|265 Manor Rd E
+7921|101x8.8|1|1|266 Manor Rd E
+8530|83x7.2|1|1|267 Manor Rd E
+9904|126x6.7|1|1|268 Manor Rd E
+10011|62x6.4|1|1|269 Manor Rd E
+7980|94x5.3|1|1|270 Manor Rd E
+10008|67x5.9|1|1|271 Manor Rd E
+9905|70x7.0|1|1|272 Manor Rd E
+8604|63x7.2|1|1|273 Manor Rd E
+9910|87x8.2|1|1|274 Manor Rd E
+8601|65x7.9|1|1|275 Manor Rd E
+8178|69x6.0|1|1|276 Manor Rd E
+10016|86x8.6|1|1|277 Manor Rd E
+8215|64x6.1|1|1|278 Manor Rd E
+10478|119x9.0|1|1|279 Manor Rd E
+9906|83x5.5|1|1|280 Manor Rd E
+10007|62x6.9|1|1|281 Manor Rd E
+8033|88x6.3|1|1|282 Manor Rd E
+8594|68x7.6|1|1|283 Manor Rd E
+8071|83x6.5|1|1|284 Manor Rd E
+8569|74x8.4|1|1|285 Manor Rd E
+7984|94x8.9|1|1|286 Manor Rd E
+8365|128x6.9|2|1|287 Manor Rd E; 289 Manor Rd E
+9907|95x5.7|1|1|288 Manor Rd E
+7975|95x7.1|1|1|290 Manor Rd E
+7856|108x6.2|1|1|293 Manor Rd E
+7889|104x5.8|1|1|295 Manor Rd E
+8100|80x5.6|1|0|297 Manor Rd E
+9914|110x9.0|1|1|298 Manor Rd E
+8074|83x6.7|1|1|300 Manor Rd E
+7579|143x6.5|2|0|301 Manor Rd E; 299 Manor Rd E
+7973|95x7.7|1|1|302 Manor Rd E
+7922|101x6.3|1|0|303 Manor Rd E
+8164|71x5.8|1|1|304 Manor Rd E
+10000|76x6.1|1|1|305 Manor Rd E
+8168|70x6.4|1|1|306 Manor Rd E
+9990|91x6.5|1|1|307 Manor Rd E
+8211|65x6.5|1|1|308 Manor Rd E
+7895|103x5.8|1|0|310 Manor Rd E
+9911|187x5.4|2|0|312 Manor Rd E; 314 Manor Rd E
+7544|148x6.4|2|0|313 Manor Rd E; 311 Manor Rd E
+8051|86x5.9|1|0|315 Manor Rd E
+8049|86x6.7|1|1|317 Manor Rd E
+10002|120x9.0|1|1|319 Manor Rd E
+7815|113x6.4|1|1|321 Manor Rd E
+7793|117x7.4|1|0|322 Manor Rd E
+8086|82x10.3|1|1|323 Manor Rd E
+7599|139x5.5|1|1|324 Manor Rd E
+9994|82x7.0|1|1|325 Manor Rd E
+8041|87x6.4|1|1|327 Manor Rd E
+7916|102x6.4|1|0|328 Manor Rd E
+8050|86x7.1|1|1|329 Manor Rd E
+10001|122x9.2|1|1|331 Manor Rd E
+7458|170x7.0|2|0|332 Manor Rd E; 330 Manor Rd E
+8089|81x8.2|1|0|333 Manor Rd E
+7456|172x6.7|2|0|334 Manor Rd E; 336 Manor Rd E
+7501|157x6.6|2|0|338 Manor Rd E; 340 Manor Rd E
+7937|99x8.4|1|1|339 Manor Rd E
+8022|89x7.9|1|2|341 Manor Rd E
+8039|87x7.7|1|0|342 Manor Rd E
+7396|87x8.0|1|1|343 Manor Rd E
+7978|94x6.5|1|1|344 Manor Rd E
+9980|71x5.6|1|1|345 Manor Rd E
+7997|93x7.7|1|1|346 Manor Rd E
+9985|130x9.5|1|1|347 Manor Rd E
+7866|106x6.8|1|1|348 Manor Rd E
+8030|88x6.6|1|0|349 Manor Rd E
+7950|98x7.7|1|1|350 Manor Rd E
+7466|166x6.6|2|0|351 Manor Rd E; 353 Manor Rd E
+7998|93x9.0|1|1|352 Manor Rd E
+8090|81x6.1|1|0|355 Manor Rd E
+7965|96x6.2|1|1|356 Manor Rd E
+7896|103x5.6|1|1|358 Manor Rd E
+9986|135x9.5|1|0|359 Manor Rd E
+7992|93x6.4|1|0|360 Manor Rd E
+7460|168x6.6|2|0|362 Manor Rd E; 364 Manor Rd E
+7801|115x4.4|1|0|365 Manor Rd E
+7577|143x7.3|2|0|369 Manor Rd E; 371 Manor Rd E
+8026|89x5.8|1|0|373 Manor Rd E
+7942|98x6.7|1|0|375 Manor Rd E
+7769|119x6.8|1|0|377 Manor Rd E
+7890|104x7.5|1|1|379 Manor Rd E
+9972|123x6.2|1|1|381 Manor Rd E
+7669|128x4.7|1|0|383 Manor Rd E
+640|80x6.9|1|0|29 Manor Rd W
+1981|188x6.3|2|0|30 Manor Rd W; 28 Manor Rd W
+192|163x6.2|2|0|31 Manor Rd W; 33 Manor Rd W
+1979|184x6.4|2|0|34 Manor Rd W; 32 Manor Rd W
+89|208x6.3|2|0|36 Manor Rd W; 38 Manor Rd W
+174|167x6.3|2|0|37 Manor Rd W; 35 Manor Rd W
+1980|187x6.5|2|0|40 Manor Rd W; 42 Manor Rd W
+2079|169x6.5|2|0|41 Manor Rd W; 39 Manor Rd W
+2545|163x7.0|2|1|48 Manor Rd W; 50 Manor Rd W
+171|168x7.4|2|0|49 Manor Rd W; 47 Manor Rd W
+140|179x6.7|2|0|53 Manor Rd W; 51 Manor Rd W
+7683|127x8.4|2|0|2 Marmot St; 4 Marmot St
+9683|87x5.5|1|0|17 Marmot St
+9665|98x8.0|1|0|18 Marmot St
+9675|126x7.5|1|0|20 Marmot St
+7823|112x8.3|1|0|21 Marmot St
+9686|121x6.0|1|0|23 Marmot St
+7720|124x5.9|1|0|27 Marmot St
+7740|123x8.0|1|0|29 Marmot St
+9676|119x7.0|1|0|30 Marmot St
+8029|88x7.8|1|0|33 Marmot St
+9670|106x6.6|1|1|34 Marmot St
+9671|95x4.7|1|1|36 Marmot St
+7875|106x8.0|1|0|37 Marmot St
+7902|103x6.2|1|0|38 Marmot St
+7886|104x8.3|1|0|41 Marmot St
+7454|173x7.3|1|0|42 Marmot St
+7877|106x8.2|1|0|43 Marmot St
+7663|129x6.8|1|0|45 Marmot St
+9672|92x5.1|1|0|48 Marmot St
+8233|58x6.0|1|0|49 Marmot St
+9673|66x6.8|1|0|52 Marmot St
+7848|108x7.2|1|0|53 Marmot St
+8103|79x7.2|1|0|54 Marmot St
+8116|76x7.6|1|0|55 Marmot St
+7780|118x8.4|1|0|56 Marmot St
+8006|92x6.4|1|0|59 Marmot St
+7755|121x8.4|1|1|60 Marmot St
+7854|108x7.5|1|1|62 Marmot St
+7714|125x4.7|1|0|63 Marmot St
+8238|53x5.2|1|0|66 Marmot St
+7892|103x7.9|1|1|67 Marmot St
+9700|120x8.6|1|1|69 Marmot St
+7972|96x12.9|1|0|70 Marmot St
+8224|61x11.3|1|0|72 Marmot St
+7864|107x9.0|1|1|73 Marmot St
+9667|80x5.4|1|0|74 Marmot St
+9694|110x7.9|1|1|75 Marmot St
+8085|82x5.4|1|0|78 Marmot St
+7871|106x7.3|1|0|79 Marmot St
+7837|110x5.8|1|0|80 Marmot St
+7763|120x8.3|1|1|81 Marmot St
+7841|109x5.8|1|1|83 Marmot St
+264|141x7.2|1|0|5 Maxwell Ave
+643|79x7.1|1|0|7 Maxwell Ave
+1944|86x7.7|1|0|9 Maxwell Ave
+1957|88x6.7|1|0|11 Maxwell Ave
+651|77x7.4|1|0|12 Maxwell Ave
+662|72x6.9|1|0|14 Maxwell Ave
+448|112x6.7|1|0|16 Maxwell Ave
+193|163x6.7|2|0|17 Maxwell Ave; 15 Maxwell Ave
+571|94x7.8|1|0|18 Maxwell Ave
+2572|118x5.9|1|0|20 Maxwell Ave
+203|157x6.9|2|0|21 Maxwell Ave; 19 Maxwell Ave
+2812|92x6.0|1|0|22 Maxwell Ave
+1955|88x8.1|1|0|23 Maxwell Ave
+360|124x6.2|1|0|24 Maxwell Ave
+1942|116x6.6|1|0|25 Maxwell Ave
+381|121x7.6|1|0|26 Maxwell Ave
+1947|116x7.0|1|0|28 Maxwell Ave
+617|86x7.5|1|0|29 Maxwell Ave
+528|101x6.8|1|0|30 Maxwell Ave
+574|93x7.2|1|0|32 Maxwell Ave
+1943|96x9.9|1|0|33 Maxwell Ave
+593|89x6.7|1|0|34 Maxwell Ave
+568|94x7.1|1|0|36 Maxwell Ave
+583|91x6.9|1|0|38 Maxwell Ave
+570|94x6.8|1|0|40 Maxwell Ave
+461|110x6.7|1|0|45 Maxwell Ave
+1945|103x6.2|1|0|47 Maxwell Ave
+134|181x6.4|2|0|49 Maxwell Ave; 51 Maxwell Ave
+130|185x6.8|2|0|55 Maxwell Ave; 53 Maxwell Ave
+632|83x7.1|1|0|57 Maxwell Ave
+9544|160x3.8|1|0|~273 Merton St
+9512|58x5.2|1|0|344 Merton St
+9430|98x6.1|2|1|346 Merton St
+9354|129x6.5|2|2|350 Merton St; 348 Merton St
+9483|74x6.2|1|1|352 Merton St
+9434|98x7.0|1|0|354 Merton St
+9490|70x6.0|1|0|358 Merton St
+9485|74x6.1|1|0|362 Merton St
+9451|89x6.3|1|0|366 Merton St
+9473|80x7.0|1|0|370 Merton St
+9386|117x9.1|1|0|372 Merton St
+9506|62x6.0|1|0|382 Merton St
+9382|119x6.1|2|0|384 Merton St; 386 Merton St
+9436|97x6.6|1|0|387 Merton St
+10441|79x5.7|1|0|388 Merton St
+9479|79x6.4|1|0|389 Merton St
+9381|120x7.6|1|1|391 Merton St
+9408|105x7.0|1|0|392 Merton St
+9310|168x7.0|1|0|394 Merton St
+9315|159x6.6|2|0|398 Merton St; 396 Merton St
+9311|167x6.4|2|0|400 Merton St; 402 Merton St
+9389|116x7.9|1|0|404 Merton St
+9412|104x11.9|1|1|405 Merton St
+9446|91x9.2|1|0|406 Merton St
+9356|129x4.8|1|1|407 Merton St
+9306|185x7.0|2|0|411 Merton St; 409 Merton St
+9361|127x4.5|1|0|415 Merton St
+9362|127x6.8|1|0|416 Merton St
+9424|100x4.5|1|1|417 Merton St
+10403|61x7.9|1|0|17 Millwood Rd
+8980|74x9.0|1|0|21 Millwood Rd
+10202|181x6.5|2|0|32 Millwood Rd; 30 Millwood Rd
+10222|129x6.5|1|1|36 Millwood Rd
+10201|104x6.0|2|1|40 Millwood Rd
+10231|127x7.0|1|0|44 Millwood Rd
+8702|160x7.0|2|0|48 Millwood Rd; 50 Millwood Rd
+8742|134x7.2|1|2|70 Millwood Rd
+10221|129x8.9|1|1|72 Millwood Rd
+13704|151x2.9|1|0|~78 Millwood Rd
+10208|76x6.0|1|0|82 Millwood Rd
+10207|85x5.9|1|0|86 Millwood Rd
+10212|179x6.4|2|0|92 Millwood Rd; 90 Millwood Rd
+8776|120x5.8|1|0|95 Millwood Rd
+8885|91x7.6|1|1|97 Millwood Rd
+10400|121x9.0|1|1|101 Millwood Rd
+10227|96x8.4|1|0|104 Millwood Rd
+10402|73x6.9|1|0|105 Millwood Rd
+10233|98x8.5|1|0|106 Millwood Rd
+8728|139x6.8|2|0|124 Millwood Rd; 122 Millwood Rd
+8719|143x8.1|1|0|126 Millwood Rd
+8996|63x5.4|1|0|128 Millwood Rd
+10215|62x6.2|1|0|130 Millwood Rd
+10213|162x5.7|1|1|150 Millwood Rd
+10214|189x7.4|1|1|154 Millwood Rd
+8971|77x4.8|1|0|158 Millwood Rd
+8653|201x7.1|1|0|162 Millwood Rd; 160 Millwood Rd
+8643|207x6.7|1|0|166 Millwood Rd; 168 Millwood Rd
+8648|205x7.1|1|0|174 Millwood Rd; 172 Millwood Rd
+8666|197x7.1|1|0|178 Millwood Rd; 180 Millwood Rd
+8664|198x7.1|1|0|184 Millwood Rd; 182 Millwood Rd
+8641|211x7.1|1|0|187 Millwood Rd; 185 Millwood Rd
+8662|198x7.2|1|0|188 Millwood Rd; 186 Millwood Rd
+8646|205x7.2|2|0|192 Millwood Rd; 190 Millwood Rd
+8656|200x6.9|1|0|196 Millwood Rd; 198 Millwood Rd
+8663|198x7.2|1|0|200 Millwood Rd; 202 Millwood Rd
+8667|196x7.2|2|0|218 Millwood Rd; 220 Millwood Rd
+8673|191x6.9|1|0|226 Millwood Rd; 224 Millwood Rd
+8684|173x6.9|1|0|232 Millwood Rd
+8700|161x7.5|1|0|236 Millwood Rd; 238 Millwood Rd
+10250|115x5.4|1|0|264 Millwood Rd
+10234|100x6.7|1|1|268 Millwood Rd
+10242|93x7.6|1|1|270 Millwood Rd
+8910|87x6.2|1|1|272 Millwood Rd
+10235|101x5.9|1|1|274 Millwood Rd
+8921|85x6.2|1|1|278 Millwood Rd
+8962|79x6.2|1|1|280 Millwood Rd
+8930|84x5.8|1|1|284 Millwood Rd
+10251|94x5.9|1|1|286 Millwood Rd
+10244|114x5.8|1|0|290 Millwood Rd
+10236|202x7.4|2|0|292 Millwood Rd; 294 Millwood Rd
+10254|130x8.9|1|1|296A Millwood Rd
+8309|151x5.8|1|0|328 Millwood Rd
+8512|89x6.7|1|1|329 Millwood Rd
+10383|118x5.7|1|1|331 Millwood Rd
+10268|129x8.3|1|0|332 Millwood Rd
+8557|77x7.0|1|0|333 Millwood Rd
+8514|88x6.5|1|1|334 Millwood Rd
+8501|91x6.8|1|1|336 Millwood Rd
+8535|82x6.4|1|1|338 Millwood Rd
+8426|112x8.1|1|1|340 Millwood Rd
+8351|135x6.9|2|0|341 Millwood Rd; 343 Millwood Rd
+10269|121x6.6|1|1|342 Millwood Rd
+8527|84x5.8|1|1|344 Millwood Rd
+10277|90x6.2|1|1|346 Millwood Rd
+10388|114x8.0|2|0|347 Millwood Rd; 349 Millwood Rd
+8541|81x6.0|1|1|348 Millwood Rd
+8292|160x6.5|2|0|352 Millwood Rd; 354 Millwood Rd
+8491|94x7.4|1|0|353 Millwood Rd
+8408|117x4.5|1|0|355 Millwood Rd
+8416|114x6.2|1|0|357 Millwood Rd
+8437|110x6.2|1|0|358 Millwood Rd
+8429|112x7.1|1|1|361 Millwood Rd
+8256|199x6.4|2|0|362 Millwood Rd; 364 Millwood Rd
+8550|79x5.8|1|1|365 Millwood Rd
+8434|111x7.0|1|0|366 Millwood Rd
+8462|103x6.6|1|0|369 Millwood Rd
+8468|102x8.3|1|0|371 Millwood Rd
+8397|119x7.2|1|0|375 Millwood Rd
+8539|81x6.7|1|0|387 Millwood Rd
+8294|159x6.0|2|0|390 Millwood Rd; 392 Millwood Rd
+8278|169x7.2|2|0|391 Millwood Rd; 393 Millwood Rd
+8252|217x5.8|2|0|396 Millwood Rd; 398 Millwood Rd
+10387|75x9.7|1|1|397 Millwood Rd
+10382|103x7.1|1|1|401 Millwood Rd
+8273|174x6.2|2|0|402 Millwood Rd; 404 Millwood Rd
+8560|77x11.0|1|0|405 Millwood Rd
+8302|154x7.2|2|0|408 Millwood Rd; 410 Millwood Rd
+8275|172x7.3|2|0|409 Millwood Rd; 411 Millwood Rd
+10278|133x9.1|1|0|412 Millwood Rd
+8605|62x6.2|1|1|414 Millwood Rd
+8300|154x6.3|2|0|415 Millwood Rd; 417 Millwood Rd
+8433|111x6.5|1|1|416 Millwood Rd
+10275|123x4.8|1|1|418 Millwood Rd
+8497|92x7.2|1|0|421 Millwood Rd
+8549|79x6.0|1|1|422 Millwood Rd
+8266|187x6.3|2|0|424 Millwood Rd; 426 Millwood Rd
+10286|124x7.6|1|0|428 Millwood Rd
+10260|213x5.8|2|0|434 Millwood Rd; 436 Millwood Rd
+10285|214x6.5|2|0|438 Millwood Rd; 440 Millwood Rd
+10370|133x5.8|1|0|441 Millwood Rd
+10368|105x7.6|1|0|443 Millwood Rd
+8420|114x6.5|1|0|444 Millwood Rd
+10361|142x6.8|1|1|445 Millwood Rd
+8484|96x5.8|1|0|446 Millwood Rd
+10359|131x6.2|1|1|447 Millwood Rd
+10274|81x7.7|1|0|448 Millwood Rd
+8414|115x6.0|1|1|451 Millwood Rd
+8423|113x7.4|1|1|452 Millwood Rd
+8448|107x6.5|1|1|453 Millwood Rd
+10283|123x8.1|1|1|454 Millwood Rd
+8506|90x6.2|1|1|457 Millwood Rd
+8464|103x7.4|1|1|458 Millwood Rd
+10373|120x5.7|1|1|459 Millwood Rd
+10296|147x5.7|2|1|460 Millwood Rd; 462 Millwood Rd
+10360|136x7.9|1|1|461 Millwood Rd
+8563|76x9.6|1|1|463 Millwood Rd
+8475|100x7.5|1|0|465 Millwood Rd
+8377|126x6.3|2|0|466 Millwood Rd; 468 Millwood Rd
+8271|175x6.1|2|0|467 Millwood Rd; 469 Millwood Rd
+8298|156x6.4|2|0|471 Millwood Rd; 473 Millwood Rd
+8153|72x6.2|1|0|476 Millwood Rd
+10369|75x6.8|1|0|479 Millwood Rd
+10291|103x6.8|1|0|480 Millwood Rd
+7609|138x6.1|2|0|482 Millwood Rd; 484 Millwood Rd
+7441|179x6.1|2|0|486 Millwood Rd; 488 Millwood Rd
+7521|153x6.9|2|0|489 Millwood Rd; 491 Millwood Rd
+7435|181x6.2|2|0|492 Millwood Rd; 494 Millwood Rd
+10297|178x6.3|2|0|498 Millwood Rd; 500 Millwood Rd
+8111|78x8.0|1|0|499 Millwood Rd
+10366|78x7.0|1|0|503 Millwood Rd
+7446|175x5.5|2|0|506 Millwood Rd; 508 Millwood Rd
+7504|156x7.4|2|0|510 Millwood Rd; 512 Millwood Rd
+6621|128x8.6|2|2|~25 Montgomery Ave
+4388|86x5.9|1|0|35 Montgomery Ave
+6614|176x7.4|2|0|36 Montgomery Ave; 34 Montgomery Ave
+4295|99x6.4|1|1|39 Montgomery Ave
+6615|175x7.5|2|0|40 Montgomery Ave; 42 Montgomery Ave
+4365|89x3.7|1|1|43 Montgomery Ave
+4327|94x4.4|1|0|45 Montgomery Ave
+6612|181x6.8|2|0|46 Montgomery Ave; 48 Montgomery Ave
+6629|143x8.5|2|0|51 Montgomery Ave; 49 Montgomery Ave
+6610|173x6.3|2|0|52 Montgomery Ave; 54 Montgomery Ave
+6627|153x6.3|2|0|57 Montgomery Ave; 55 Montgomery Ave; 61 Montgomery Ave
+6609|182x6.5|2|0|58 Montgomery Ave; 60 Montgomery Ave
+6611|108x7.1|1|1|70 Montgomery Ave
+6632|145x9.2|2|0|79 Montgomery Ave; 77 Montgomery Ave
+4180|113x6.8|2|0|83 Montgomery Ave; 85 Montgomery Ave
+4449|75x7.3|1|1|89 Montgomery Ave
+4473|60x5.7|1|2|91 Montgomery Ave
+4475|57x5.9|1|1|93 Montgomery Ave
+4194|112x9.5|2|0|105 Montgomery Ave; 103 Montgomery Ave
+4067|132x8.5|2|0|107 Montgomery Ave; 109 Montgomery Ave
+4457|71x6.1|1|1|113 Montgomery Ave
+4368|89x4.5|1|1|115 Montgomery Ave
+3926|165x7.3|3|0|121 Montgomery Ave; 123 Montgomery Ave; 119 Montgomery Ave
+6633|89x3.8|1|0|125 Montgomery Ave
+4057|135x6.4|2|1|126 Montgomery Ave; 124 Montgomery Ave
+6639|77x6.7|1|1|128 Montgomery Ave
+6634|88x3.8|1|1|129 Montgomery Ave
+6656|78x7.4|1|1|131 Montgomery Ave
+4454|73x7.7|1|1|132 Montgomery Ave
+6649|83x7.5|1|1|133 Montgomery Ave
+6657|108x6.2|1|2|135 Montgomery Ave
+6655|162x7.3|2|0|136 Montgomery Ave; 138 Montgomery Ave
+6648|94x9.3|1|1|137 Montgomery Ave
+6692|91x7.4|1|0|141 Montgomery Ave
+3851|199x7.4|2|0|142 Montgomery Ave; 140 Montgomery Ave
+4043|137x5.9|3|2|148 Montgomery Ave; 150 Montgomery Ave
+4078|131x6.2|3|2|154 Montgomery Ave; 152 Montgomery Ave
+4068|132x6.2|2|1|156 Montgomery Ave; 158 Montgomery Ave
+9320|150x6.9|2|0|415 Mount Pleasant Rd; 323 Balliol St; 325 Balliol St
+9566|59x2.8|1|1|590A Mount Pleasant Rd
+9791|140x8.4|2|1|664 Mount Pleasant Rd; 666 Mount Pleasant Rd
+13692|222x3.5|4|1|~676 Mount Pleasant Rd
+9632|152x5.2|5|1|~709 Mount Pleasant Rd
+12532|141x6.3|2|0|836 Mount Pleasant Rd; 834 Mount Pleasant Rd
+12537|139x6.6|2|0|842 Mount Pleasant Rd; 844 Mount Pleasant Rd
+12531|142x7.8|2|0|846 Mount Pleasant Rd; 848 Mount Pleasant Rd; 852 Mount Pleasant Rd
+11946|138x6.7|2|0|939 Mount Pleasant Rd; 937 Mount Pleasant Rd
+11956|136x7.0|2|0|941 Mount Pleasant Rd; 943 Mount Pleasant Rd
+12022|124x7.0|2|0|945 Mount Pleasant Rd; 947 Mount Pleasant Rd
+11900|152x6.6|2|0|975 Mount Pleasant Rd; 977 Mount Pleasant Rd
+12375|72x6.8|1|0|979 Mount Pleasant Rd
+11966|135x6.2|2|0|981 Mount Pleasant Rd; 983 Mount Pleasant Rd
+11825|190x7.4|1|0|989 Mount Pleasant Rd; 987 Mount Pleasant Rd
+11872|162x7.1|1|0|997 Mount Pleasant Rd
+12355|76x5.3|1|0|999 Mount Pleasant Rd
+12783|77x6.5|1|0|1001 Mount Pleasant Rd
+12369|73x5.9|1|0|1003 Mount Pleasant Rd
+12374|72x6.3|1|0|1005 Mount Pleasant Rd
+13678|72x4.1|2|0|~1005 Mount Pleasant Rd
+13055|132x6.8|2|0|1008 Mount Pleasant Rd; 1006 Mount Pleasant Rd
+11964|135x6.9|2|0|1009 Mount Pleasant Rd; 1007 Mount Pleasant Rd
+11920|146x5.8|2|0|1011 Mount Pleasant Rd; 1013 Mount Pleasant Rd
+13045|136x7.3|2|0|1012A Mount Pleasant Rd; 1012 Mount Pleasant Rd; 1010 Mount Pleasant Rd
+12505|163x6.4|2|0|1016 Mount Pleasant Rd; 1014 Mount Pleasant Rd; 1012B Mount Pleasant Rd
+12507|161x6.5|2|0|1020 Mount Pleasant Rd; 1018 Mount Pleasant Rd
+13048|157x6.4|2|0|1022 Mount Pleasant Rd; 1024 Mount Pleasant Rd
+12685|74x5.4|1|0|1026 Mount Pleasant Rd
+12589|119x8.1|2|0|1032 Mount Pleasant Rd; 1030 Mount Pleasant Rd
+12538|138x6.3|2|0|1036 Mount Pleasant Rd; 1034 Mount Pleasant Rd
+12542|137x6.5|2|0|1038 Mount Pleasant Rd; 1040 Mount Pleasant Rd
+12546|135x6.4|2|0|1042 Mount Pleasant Rd; 1044 Mount Pleasant Rd
+12518|155x6.2|2|0|1048 Mount Pleasant Rd; 1046 Mount Pleasant Rd
+12513|155x6.6|2|0|1050 Mount Pleasant Rd; 1052 Mount Pleasant Rd
+11913|148x8.0|2|0|1051 Mount Pleasant Rd; 1049 Mount Pleasant Rd
+12210|99x7.7|2|1|1053 Mount Pleasant Rd; 1055 Mount Pleasant Rd
+12010|125x6.9|2|0|1087 Mount Pleasant Rd; 1089 Mount Pleasant Rd
+12203|101x5.3|1|0|1125 Mount Pleasant Rd
+12043|120x5.0|1|0|1127 Mount Pleasant Rd
+12223|98x7.1|1|0|1129 Mount Pleasant Rd
+12990|168x4.7|1|0|1178 Mount Pleasant Rd
+12987|143x5.8|1|0|1180 Mount Pleasant Rd
+12985|170x7.1|1|0|1184 Mount Pleasant Rd
+4360|90x8.4|1|1|73 Orchard View Blvd
+4349|92x10.7|1|2|77 Orchard View Blvd
+4208|110x9.7|1|1|81 Orchard View Blvd
+4448|76x6.6|1|1|83 Orchard View Blvd
+4041|138x8.1|1|1|84 Orchard View Blvd
+4284|100x7.9|1|0|88 Orchard View Blvd
+6670|201x6.2|2|1|89 Orchard View Blvd; 87 Orchard View Blvd
+4114|124x7.1|1|0|92 Orchard View Blvd
+3857|196x7.4|2|0|93 Orchard View Blvd; 95 Orchard View Blvd
+4334|93x7.0|1|1|96 Orchard View Blvd
+3902|175x6.4|2|0|99 Orchard View Blvd; 101 Orchard View Blvd
+3904|174x6.5|2|0|105 Orchard View Blvd; 107 Orchard View Blvd
+4411|82x11.0|1|1|108 Orchard View Blvd
+3884|183x6.3|2|0|109 Orchard View Blvd; 111 Orchard View Blvd
+6673|86x8.6|1|1|112 Orchard View Blvd
+6672|150x7.1|1|2|116 Orchard View Blvd
+4197|112x7.8|1|1|118 Orchard View Blvd
+6671|130x6.0|2|0|120 Orchard View Blvd; 122 Orchard View Blvd
+4371|88x6.4|1|1|121 Orchard View Blvd
+4266|103x6.6|1|1|123 Orchard View Blvd
+6675|104x7.3|1|0|124 Orchard View Blvd

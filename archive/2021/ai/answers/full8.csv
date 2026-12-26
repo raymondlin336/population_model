@@ -1,0 +1,218 @@
+id,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,residents,jobs,confidence,homes_low,homes_high,why
+10526,15,65,8,9,3,6,10,60,medium,0,14,Two-storey main street strip with event theatre and shops plus some upstairs flats
+6092,100,0,0,0,0,1,3,0,high,1,1,Detached two-storey house on its own lot with one address
+13045,100,0,0,0,0,2,5,0,medium,1,3,Modest two-storey house over two lots suggests a semi-detached pair
+12998,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots fit a semi-detached pair
+2035,100,0,0,0,0,2,6,0,high,2,4,Two addresses on two lots fit a roomy semi-detached pair
+3839,100,0,0,0,0,2,6,0,medium,2,4,Two addresses in two storeys look like a larger semi-detached pair
+6932,100,0,0,0,0,4,10,0,high,4,5,Four addresses on four lots fit a short row of houses
+12708,100,0,0,0,0,5,12,0,high,5,7,Five addresses on five lots fit a row of small houses
+7638,100,0,0,0,0,4,8,0,low,2,5,One lot with two addresses on Avenue Road suggests a fourplex
+4376,97,0,0,0,3,118,195,3,medium,85,150,Twelve-storey slab of about eleven thousand square metres suits rental apartments
+4949,97,0,0,0,3,44,74,1,medium,30,60,Five-storey block on one lot beside other apartments suits mid-sized flats
+1304,97,0,0,0,3,23,38,0,medium,12,32,Three-storey block with a large footprint looks like a walk-up apartment building
+3183,100,0,0,0,0,3,7,0,medium,2,4,Two addresses on two lots suggest a pair with possible extra flats
+12825,100,0,0,0,0,2,5,0,high,2,4,Two addresses on two lots fit a wide semi-detached pair
+5152,100,0,0,0,0,1,3,0,medium,1,3,Large two-storey house on one lot perhaps with a second flat
+13638,0,3,82,10,5,0,0,65,medium,0,0,Three-storey headquarters of a national youth charity with offices and small shop
+6953,100,0,0,0,0,2,6,0,medium,2,4,One lot with two addresses suggests a duplex or paired house
+13081,77,12,8,0,3,95,160,60,medium,65,125,Six-storey mixed building with spa and clinics below and apartments above
+11444,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots fit a compact semi-detached pair
+6600,100,0,0,0,0,1,3,0,high,1,2,Large detached house with a single address on a residential street
+9753,53,20,23,0,4,70,110,130,low,0,125,Tall slim pieces suggest flats above bank stores clinic and gym floors
+2633,100,0,0,0,0,1,3,0,high,1,2,Detached two-storey house on a single residential lot
+7654,100,0,0,0,0,2,5,0,medium,2,4,Two lots with paired addresses in an attached Avenue Road row
+4128,100,0,0,0,0,1,3,0,high,1,2,Single-lot house touching one neighbour looks like half a semi
+5124,100,0,0,0,0,1,3,0,high,1,2,Narrow house touching one neighbour is probably half a semi
+1439,100,0,0,0,0,1,3,0,low,0,3,House-sized building beside a parkette probably an older detached home
+3115,97,0,0,0,3,16,28,0,medium,8,24,Three-storey block with large footprint fits a small walk-up apartment building
+7647,100,0,0,0,0,1,3,0,high,1,1,Low spread-out detached house on a single residential lot
+3877,100,0,0,0,0,3,7,0,medium,2,5,Paired Avenue Road houses with room for an extra flat or two
+3783,74,20,3,0,3,14,24,9,medium,7,22,Four-storey corner building with street-level bank and walk-up apartments above
+13593,96,0,0,0,4,320,530,7,medium,240,390,Twenty-one-storey tower with about twenty-six thousand square metres of apartments
+13009,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots fit an ordinary semi-detached pair
+11474,100,0,0,0,0,2,5,0,high,2,2,Two narrow attached houses standing tall within a longer row
+12707,100,0,0,0,0,6,14,0,high,6,7,Six addresses on six lots clearly form a row of houses
+5314,100,0,0,0,0,2,5,0,medium,1,3,Two lots within an attached group suggest two adjoining houses
+1460,100,0,0,0,0,1,3,0,high,1,2,Single-address house touching one neighbour is probably a semi half
+5977,100,0,0,0,0,1,3,0,medium,1,3,Large detached house on one lot with possible extra apartment
+2163,40,60,0,0,0,1,2,7,medium,0,2,Small converted house used by a dental clinic with possible flat upstairs
+9826,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots within a short attached row
+5972,100,0,0,0,0,3,7,0,low,1,5,Corner building with two street addresses suggests several stacked flats
+10202,100,0,0,0,0,1,3,0,high,1,2,Detached two-storey family house with a single address
+3782,97,0,0,0,3,20,35,1,medium,10,28,Four-storey block with large footprint fits spacious Forest Hill apartments
+7649,100,0,0,0,0,1,3,0,high,1,2,Low wide detached house occupying a single corner-like lot
+10613,100,0,0,0,0,3,7,0,high,3,3,Three addresses on three lots form a compact row of houses
+6920,0,0,0,95,5,0,0,24,medium,0,3,Low building beside a parkette appears to house a daycare centre
+3798,100,0,0,0,0,1,4,0,medium,1,4,Very large three-storey house on one lot in a wealthy pocket
+6134,100,0,0,0,0,1,3,0,high,1,2,Single-lot house attached on one side looks like half a semi
+7760,100,0,0,0,0,1,3,0,high,1,1,Detached family house of ordinary size on a single lot
+2065,48,50,0,0,2,1,2,4,medium,0,3,Two-storey main street building with a travel agency and probable flat above
+13647,0,5,80,5,10,0,0,110,low,0,30,Large low building on commercial Merton Street probably holds older offices
+9606,100,0,0,0,0,1,3,0,high,1,2,Detached house on a crescent with a neighbouring address
+3955,100,0,0,0,0,1,3,0,high,1,1,Tall detached house on a single affluent residential lot
+5044,100,0,0,0,0,2,5,0,low,1,3,Large house on busy Oriole Parkway that may contain two flats
+6941,100,0,0,0,0,2,6,0,high,2,4,Two addresses on two lots fit a large semi-detached pair
+11437,100,0,0,0,0,2,5,0,high,2,3,Two small houses joined as a semi-detached pair
+5585,96,0,0,0,4,4,8,0,low,1,8,Boxy three-storey building near Avenue Road could be a small apartment block
+3161,100,0,0,0,0,3,6,0,low,1,5,Wide Avenue Road building on one lot suggests a duplex or triplex
+12726,0,15,55,27,3,0,0,270,medium,0,20,Seven-storey office building with film school clinics and ground-floor pubs
+13635,0,3,62,30,5,0,0,80,medium,0,10,Four-storey commercial block with company offices and a small private university
+5383,100,0,0,0,0,1,3,0,high,1,2,House touching one neighbour is probably one half of a semi
+10215,100,0,0,0,0,1,3,0,high,1,1,Detached two-storey family house with one address and no businesses
+5579,97,0,0,0,3,6,11,0,low,1,10,Oversized building on one lot suggests a small walk-up with several flats
+10517,100,0,0,0,0,1,3,0,high,1,1,Large detached Lytton Park house on a single lot
+2457,100,0,0,0,0,1,3,0,high,1,2,Small-footprint tall detached house with one address and no businesses
+11832,100,0,0,0,0,2,5,0,medium,2,3,Two addresses on one lot fit a duplex or paired house
+2749,94,3,0,0,3,490,790,18,medium,390,590,Slender tower over thirty storeys with podium holds hundreds of small condominiums
+2077,100,0,0,0,0,1,3,0,high,1,2,Detached two-storey house on one residential lot and no businesses
+2025,97,0,0,0,3,100,160,3,medium,75,130,Fifteen-storey tower with a compact plate suits about seven flats per floor
+3125,100,0,0,0,0,6,14,0,high,6,7,Six addresses on six lots form a row of small houses
+5753,100,0,0,0,0,1,3,0,medium,1,2,Low house next to a parkette with a second lettered address
+7635,100,0,0,0,0,4,8,0,low,2,5,Two addresses on one Avenue Road lot suggest a small fourplex
+2329,100,0,0,0,0,1,3,0,high,1,2,House attached on one side is probably half a semi
+3811,100,0,0,0,0,1,4,0,medium,1,3,Large detached Forest Hill house on its own lot
+12692,96,0,0,0,4,145,240,4,medium,105,185,Eight-storey wide block with thirteen thousand square metres fits rental apartments
+12810,33,64,2,0,1,12,21,48,medium,6,18,Ten-lot shop row with restaurants salons and pharmacy below upstairs flats
+11865,100,0,0,0,0,1,3,0,high,1,2,Ordinary detached two-storey house on a single lot
+3119,98,0,0,0,2,5,10,0,low,2,8,Wide building with two addresses on one lot suggests stacked flats
+3133,100,0,0,0,0,3,7,0,low,1,4,Corner building with addresses on two streets suggests a multiplex
+3875,100,0,0,0,0,1,3,0,high,1,1,Large detached Forest Hill house on a single lot
+6950,100,0,0,0,0,2,5,0,high,2,4,Two addresses on two lots fit an older semi-detached pair
+5317,100,0,0,0,0,1,3,0,high,1,1,Large detached house on a quiet affluent street
+11390,100,0,0,0,0,2,5,0,high,2,4,Two addresses on two lots fit a semi-detached pair
+1316,95,0,3,0,2,4,8,1,low,2,6,Wide corner building on Mount Pleasant suggests several small apartments
+9717,0,84,10,0,6,0,0,140,medium,0,8,Large two-storey retail block on Yonge anchored by an electronics store
+11767,100,0,0,0,0,4,9,0,medium,3,6,Three addresses on one lot suggest rowhouses or a small multiplex
+1458,100,0,0,0,0,1,3,0,high,1,2,Single house on a residential street with a lettered address
+6923,60,3,32,0,5,10,17,15,low,0,24,Three-storey building near Yonge could be walk-up flats or small offices
+5981,100,0,0,0,0,2,6,0,high,2,4,Two addresses on two lots fit a roomy semi-detached pair
+2801,50,45,3,1,1,22,38,80,medium,12,32,Three-storey Yonge shop row with restaurants salons and many upstairs flats
+5205,100,0,0,0,0,1,3,0,high,1,2,Detached two-storey house with a single address and no businesses
+2730,95,0,0,0,5,490,790,10,medium,390,610,Tower above forty storeys with podium holds hundreds of small apartments
+13588,0,17,79,0,4,0,0,260,medium,0,75,Ten-storey Yonge building with clinic and pharmacies looks mainly like offices
+2032,96,0,0,0,4,38,62,1,medium,22,52,Slim ten-storey building on a small plate suits about four flats per floor
+11843,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots fit a semi-detached pair
+13048,100,0,0,0,0,1,3,0,high,1,2,House touching one neighbour is probably half a semi
+10573,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots form attached houses near Bayview
+3148,100,0,0,0,0,2,6,0,medium,2,4,Two lettered addresses on two lots fit a large semi pair
+7653,100,0,0,0,0,2,5,0,medium,2,4,Two paired addresses within an attached Avenue Road row
+2744,0,9,86,1,4,0,0,680,medium,0,10,Eight-storey office block with restaurants pharmacy and medical practices at street level
+5130,100,0,0,0,0,1,3,0,medium,1,3,Three-level older house on Oriole Parkway with possible extra flat
+12463,0,96,0,0,4,0,0,16,high,0,0,One-storey convenience store and coffee shop likely serving a gas station
+12792,100,0,0,0,0,4,9,0,medium,3,6,Four addresses in three storeys fit townhouses sharing one lot
+2741,97,0,0,0,3,27,44,0,medium,15,38,Three-storey block with large footprint suits an older walk-up apartment building
+7619,100,0,0,0,0,4,8,0,medium,2,5,Paired Avenue Road building large enough for stacked duplex flats
+10253,100,0,0,0,0,1,3,0,high,1,2,Detached two-storey house with one residential address and no businesses
+2350,100,0,0,0,0,1,3,0,medium,0,2,Low detached house on Erskine beside the cemetery edge
+5575,100,0,0,0,0,1,3,0,high,1,2,Middle house in an attached group on one lot
+2808,100,0,0,0,0,1,3,0,high,1,1,Detached family house on a single Lawrence Park lot
+5041,100,0,0,0,0,4,8,0,medium,2,5,Two addresses in one tall building suggest a small fourplex
+1035,100,0,0,0,0,1,3,0,medium,1,2,Tall detached house on one lot despite two mapped addresses
+4475,100,0,0,0,0,1,3,0,high,1,2,Detached two-storey house on a single residential lot
+2521,100,0,0,0,0,4,10,0,high,3,5,Four addresses in a three-storey building fit modern townhouses
+5216,55,20,22,0,3,14,24,18,low,0,28,Narrow eight-storey Yonge infill probably mixes shops offices and flats
+3812,100,0,0,0,0,4,8,0,low,2,5,Two addresses on one lot with large floors suggest a fourplex
+5232,100,0,0,0,0,1,3,0,high,1,2,Detached two-storey house with one residential address and no businesses
+11382,0,0,0,98,2,0,0,7,high,0,1,Named Baptist church with hall space and only a few staff
+5027,100,0,0,0,0,1,3,0,high,1,2,Large detached house on a single Highbourne Road lot
+1302,97,0,0,0,3,95,158,3,medium,70,122,Ten-storey apartment slab on Eglinton with nearly eight thousand square metres
+1551,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots form a narrow semi-detached pair
+6917,0,30,63,0,7,0,0,85,low,0,15,Low commercial block near the subway probably had shops below offices
+2596,100,0,0,0,0,1,3,0,high,1,2,House touching one neighbour is probably half a semi
+12965,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots fit a semi-detached pair
+6102,100,0,0,0,0,1,3,0,high,1,2,Detached family house on a single residential lot
+11940,100,0,0,0,0,1,3,0,high,1,1,Compact tall detached house on a small residential crescent
+5196,100,0,0,0,0,2,5,0,high,2,4,Two addresses on two lots fit a tall semi pair
+2698,96,0,0,0,4,135,222,4,medium,95,175,Eight-storey wide block fits a mid-rise apartment building of ordinary layout
+7620,100,0,0,0,0,4,8,0,medium,2,5,Paired Avenue Road building with floor space for four flats
+6956,100,0,0,0,0,1,3,0,high,1,1,Large detached Lytton Boulevard house with one address
+6080,100,0,0,0,0,1,3,0,high,1,2,Ordinary detached two-storey house on a single lot
+10346,100,0,0,0,0,2,4,0,low,1,4,Large attached house close to Yonge that may hold two flats
+3284,100,0,0,0,0,1,3,0,medium,1,3,Attached Avenue Road house on one lot perhaps with extra flat
+7644,100,0,0,0,0,4,8,0,low,2,5,Two addresses on one lot suggest a four-flat Avenue Road building
+9898,0,0,0,99,1,0,0,90,high,0,0,Named Catholic secondary school spread over several large connected wings
+11834,100,0,0,0,0,2,5,0,high,2,4,Two addresses on two lots fit an older semi pair
+5002,100,0,0,0,0,1,3,0,high,1,2,House touching one neighbour on a quiet residential street
+7009,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots fit a semi-detached pair
+2748,93,3,1,0,3,640,1020,85,medium,500,790,Sixty-storey tower with podium combines small condominiums with bank and food outlets
+7675,100,0,0,0,0,2,5,0,medium,2,3,Two addresses on one lot suggest a duplex or paired house
+5979,100,0,0,0,0,4,8,0,medium,3,5,Four addresses at a corner fit a small fourplex building
+1996,97,0,0,0,3,75,125,2,medium,45,100,Four-storey wide building on Broadway suits an older apartment complex
+10528,100,0,0,0,0,1,3,0,high,1,2,Compact three-storey detached house with a single address
+11890,45,55,0,0,0,1,2,7,medium,0,2,Paired main street houses with a clinic and perhaps one flat
+12015,100,0,0,0,0,1,3,0,medium,1,2,Tiny-footprint house with a tall reading probably affected by trees
+10210,100,0,0,0,0,1,3,0,high,1,2,Ordinary detached two-storey house on a single lot
+2678,42,57,0,0,1,7,12,24,medium,3,12,Corner Yonge shop row with salons and boutiques beneath upper flats
+5131,100,0,0,0,0,1,3,0,medium,1,3,Large Oriole Parkway house that could include a second flat
+3157,100,0,0,0,0,3,7,0,medium,2,5,Paired Avenue Road houses with likely basement or upper flat
+7599,97,0,0,0,3,7,13,0,low,2,11,Three-storey building on one Avenue Road lot resembles a small walk-up
+3340,100,0,0,0,0,1,3,0,high,1,2,Detached house with one address on a residential street
+1335,100,0,0,0,0,3,8,0,high,3,3,Three addresses on three lots form a townhouse row
+4507,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots fit a semi-detached pair
+13029,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots form an attached house pair
+2073,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots fit an ordinary semi pair
+7615,100,0,0,0,0,4,8,0,medium,2,5,Large two-address Avenue Road building on one lot suggests a fourplex
+3150,100,0,0,0,0,3,7,0,medium,2,4,Large Oriole Parkway pair where one side may hold flats
+3165,100,0,0,0,0,2,5,0,medium,1,4,Corner building with addresses on two streets suggests a duplex
+7694,100,0,0,0,0,1,3,0,high,1,1,Detached two-storey Lytton Boulevard house on one lot
+6948,100,0,0,0,0,2,6,0,high,2,4,Two addresses on two lots fit a wide semi pair
+7604,100,0,0,0,0,1,4,0,high,1,1,Very large detached house on an affluent residential street
+10653,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots fit a small semi pair
+5139,100,0,0,0,0,1,3,0,high,1,2,Detached house on Oriole Parkway with one address
+3333,100,0,0,0,0,1,3,0,high,1,2,Ordinary detached two-storey house on a single lot
+7002,100,0,0,0,0,1,3,0,high,1,2,Detached two-storey older house with one residential address
+10659,100,0,0,0,0,2,5,0,high,2,3,Two small attached houses on two lots form a semi
+13639,0,15,45,5,35,0,0,65,low,0,5,Wide low commercial building on Merton probably mixes offices storage and services
+1341,100,0,0,0,0,4,10,0,high,4,4,Four addresses on four lots form a townhouse row
+3144,100,0,0,0,0,2,6,0,medium,2,4,Two lettered addresses on one lot suggest a large duplex
+11778,100,0,0,0,0,2,6,0,high,2,4,Two addresses on two lots fit a wide semi pair
+6127,100,0,0,0,0,1,3,0,high,1,2,Detached house near Yonge on a single residential lot
+5175,100,0,0,0,0,1,3,0,high,1,2,Detached two-storey house with a single residential address
+4532,100,0,0,0,0,1,3,0,high,1,2,Ordinary detached house on one lot in Deer Park
+5617,100,0,0,0,0,1,3,0,high,1,1,Large three-storey detached house in an affluent pocket
+2001,97,0,0,0,3,64,106,2,medium,40,85,Four-storey apartment block near Yonge with about five thousand square metres
+9665,100,0,0,0,0,1,3,0,medium,1,3,Large older house near Yonge with possible extra flat
+3799,100,0,0,0,0,4,8,0,low,2,5,Two addresses in one large building suggest stacked duplex flats
+5083,10,20,55,10,5,1,2,40,low,0,10,Small three-storey Yonge building with unknown occupants most likely commercial offices
+11856,100,0,0,0,0,1,3,0,high,1,2,Ordinary detached two-storey house with one address and no businesses
+3231,100,0,0,0,0,1,3,0,medium,1,3,Single-lot Avenue Road house possibly divided into two homes
+7097,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots fit an older semi pair
+12747,95,2,0,0,3,580,930,25,medium,450,700,Fifty-storey tower on a retail podium holds hundreds of condominiums
+2017,91,6,0,0,3,95,158,12,medium,68,122,Eleven-storey apartment tower with small salon and cafe at ground level
+983,100,0,0,0,0,2,5,0,high,2,3,Two addresses on two lots fit a semi-detached pair
+2043,100,0,0,0,0,2,6,0,high,2,4,Two addresses on two lots fit a large semi pair
+13634,0,20,65,5,10,0,0,320,medium,0,20,Five-storey commercial building with sporting goods retail and seniors agency offices
+2023,96,0,0,0,4,118,192,3,medium,90,150,Sixteen-storey tower with a compact plate suits about seven flats per floor
+6696,100,0,0,0,0,1,3,0,high,1,2,House touching one neighbour is probably half a semi
+10520,100,0,0,0,0,1,4,0,high,1,1,Large tall detached house on an affluent residential street
+7600,98,0,0,0,2,5,10,0,low,2,8,Wide Avenue Road building with paired addresses suggests a small multiplex
+5611,100,0,0,0,0,1,4,0,medium,1,3,Very large detached Forest Hill house on one lot
+10018,100,0,0,0,0,1,3,0,high,1,1,Tall detached family house on a single residential lot
+11879,100,0,0,0,0,2,5,0,high,2,3,Two narrow houses on two lots form a semi pair
+5380,100,0,0,0,0,1,3,0,high,1,2,Tall house touching one neighbour is probably half a semi
+2289,83,0,2,11,4,34,58,4,low,0,48,Large three-storey building on a side street probably holds walk-up apartments
+3141,100,0,0,0,0,4,8,0,medium,2,5,Large two-address Oriole Parkway pair with room for stacked flats
+9927,19,75,4,0,2,14,25,150,medium,6,24,Long low shopping row with supermarket restaurants salons and some upper flats
+9386,100,0,0,0,0,1,3,0,high,1,2,House touching one neighbour is probably half a semi
+9819,20,78,0,0,2,1,2,18,medium,0,2,Two-storey main street building occupied by a busy breakfast restaurant
+2020,97,0,0,0,3,22,37,0,medium,12,31,Three-storey block with large footprint looks like walk-up apartments
+6069,100,0,0,0,0,1,3,0,high,1,2,Attached house with one address on a residential street
+5386,100,0,0,0,0,2,5,0,medium,2,3,Two addresses on one lot fit a duplex or semi pair
+3174,100,0,0,0,0,2,6,0,medium,2,4,Two lettered addresses on two lots fit a large semi pair
+12774,97,0,0,0,3,24,40,0,medium,13,33,Four-storey building on one lot suits a small apartment block
+3100,84,13,0,0,3,70,113,22,low,40,160,Thin tower pieces above a podium supermarket suggest a condominium building
+2679,38,60,0,0,2,3,5,15,medium,1,6,Two-storey Yonge shops with beauty and money services below flats
+5037,100,0,0,0,0,4,8,0,medium,2,6,Three addresses in one large building suggest a small multiplex
+5955,98,0,0,0,2,6,15,0,high,6,7,Six lettered addresses on six lots form a townhouse row
+600,100,0,0,0,0,1,3,0,high,1,1,Detached two-storey house on a single Blythwood lot
+2385,5,92,0,0,3,0,0,10,medium,0,2,Low corner commercial building with convenience store and garden centre
+12750,94,2,0,0,4,570,900,28,medium,440,730,Two linked sixty-storey tower sections above a podium hold small condominiums
+10516,100,0,0,0,0,6,17,0,medium,6,12,Six addresses across twelve parcels fit large joined townhouses
+3257,100,0,0,0,0,1,3,0,high,1,2,Detached two-storey house with one residential address and no businesses
+1313,97,0,0,0,3,12,21,0,medium,5,17,Three-storey building on one lot fits a small walk-up apartment
+989,100,0,0,0,0,1,3,0,high,1,2,Detached two-storey house on a single Blythwood lot
+5392,97,0,0,0,3,85,143,3,medium,60,112,Eleven-storey building with stepped sections suits a mid-sized apartment tower
+2696,96,0,0,0,4,34,56,1,medium,20,48,Slim nine-storey building on a small plate suits about four flats per floor
+6914,0,8,86,0,6,0,0,330,medium,0,90,Seven-storey wide building beside other Eglinton offices looks like office space
+6180,100,0,0,0,0,1,3,0,high,1,2,Ordinary detached two-storey house on a single lot

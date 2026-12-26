@@ -1,0 +1,836 @@
+id|footprint_m2 x average_height_m, per piece|lots|touching|address (~ = none of its own, this is the nearest)
+8591|84x8.3|1|1|83 Castlewood Rd
+8633|81x6.3|1|1|84 Castlewood Rd
+8744|73x8.2|1|1|85 Castlewood Rd
+8587|84x7.2|1|1|86 Castlewood Rd
+9442|121x7.6|1|1|87 Castlewood Rd
+8665|80x5.8|1|1|88 Castlewood Rd
+8598|83x6.9|1|1|89 Castlewood Rd
+8635|81x7.1|1|1|90 Castlewood Rd
+8298|99x7.5|1|1|91 Castlewood Rd
+8690|78x7.0|1|1|92 Castlewood Rd
+8678|79x5.8|1|1|93 Castlewood Rd
+8351|96x9.1|1|1|94 Castlewood Rd
+8469|90x7.1|1|0|95 Castlewood Rd
+9438|84x9.0|1|1|96 Castlewood Rd
+9441|127x8.3|1|0|97 Castlewood Rd
+8661|80x7.4|1|1|98 Castlewood Rd
+8009|119x8.1|1|1|99 Castlewood Rd
+8769|67x6.6|1|1|100 Castlewood Rd
+9427|95x6.6|1|1|102 Castlewood Rd
+7920|128x7.5|1|1|103 Castlewood Rd
+8240|103x5.8|1|1|104 Castlewood Rd
+9446|112x9.2|1|0|105 Castlewood Rd
+9434|102x9.5|1|1|106 Castlewood Rd
+9454|106x10.3|1|0|107 Castlewood Rd
+7977|121x6.6|1|1|108 Castlewood Rd
+9440|126x8.6|1|1|109 Castlewood Rd
+8241|103x7.1|1|1|110 Castlewood Rd
+8097|111x5.1|1|1|111 Castlewood Rd
+9430|101x8.7|1|1|112 Castlewood Rd
+7981|121x7.9|1|1|113 Castlewood Rd
+9431|127x7.8|1|0|114 Castlewood Rd
+7980|121x7.3|1|1|115 Castlewood Rd
+9444|113x9.1|1|1|117 Castlewood Rd
+7817|141x9.2|1|1|118 Castlewood Rd; 116 Castlewood Rd
+7957|123x7.4|1|1|119 Castlewood Rd
+9429|103x7.7|1|1|120 Castlewood Rd
+9451|105x8.2|1|0|121 Castlewood Rd
+8030|117x6.9|1|0|122 Castlewood Rd
+9432|143x8.1|1|1|124 Castlewood Rd
+8593|83x7.3|1|1|126 Castlewood Rd
+7863|134x6.0|1|0|127 Castlewood Rd
+8583|84x6.9|1|1|130 Castlewood Rd
+8619|82x6.3|1|1|~130 Castlewood Rd
+8407|93x5.0|1|1|131 Castlewood Rd
+9456|119x8.1|1|1|134 Castlewood Rd
+9210|109x6.9|1|1|136 Castlewood Rd
+9461|137x7.2|1|0|137 Castlewood Rd
+9088|125x4.6|2|1|138 Castlewood Rd
+9169|114x6.7|1|0|140 Castlewood Rd
+9087|125x8.6|1|1|142 Castlewood Rd
+9170|114x5.1|1|1|144 Castlewood Rd
+7887|131x6.8|1|1|165 Castlewood Rd; 471 St Clements Ave
+5355|166x7.1|1|1|30 Chaplin Cres
+5345|154x7.3|1|0|33 Chaplin Cres
+3458|126x7.6|1|1|34 Chaplin Cres
+5344|118x6.8|1|0|35 Chaplin Cres
+5348|123x6.9|1|0|37 Chaplin Cres
+5351|142x7.4|1|0|38 Chaplin Cres
+5350|130x6.3|1|0|39 Chaplin Cres
+5349|132x7.9|1|0|41 Chaplin Cres
+5685|123x3.4|1|0|42 Chaplin Cres
+5343|125x7.1|1|0|43 Chaplin Cres
+5678|131x3.7|1|0|47 Chaplin Cres
+5342|114x6.1|1|0|55 Chaplin Cres
+5942|168x4.2|2|0|57 Chaplin Cres
+3613|105x8.4|1|0|58 Chaplin Cres
+3467|125x8.0|2|0|59 Chaplin Cres
+5327|134x9.1|1|0|62 Chaplin Cres
+3316|155x7.2|1|0|63 Chaplin Cres
+3550|113x8.6|1|0|64 Chaplin Cres
+5716|92x7.7|1|0|66 Chaplin Cres
+3350|144x7.3|1|1|67 Chaplin Cres
+3693|92x7.0|1|0|68 Chaplin Cres; 70 Chaplin Cres
+5333|82x9.0|1|0|~68 Chaplin Cres
+3463|125x7.8|1|1|69 Chaplin Cres
+5943|106x6.8|1|1|77 Chaplin Cres
+5330|137x7.4|1|0|78 Chaplin Cres
+5347|91x12.2|1|1|79 Chaplin Cres
+5338|119x6.0|1|0|80 Chaplin Cres
+3601|107x8.3|1|0|81 Chaplin Cres
+5328|170x7.4|1|0|82 Chaplin Cres
+3365|143x7.0|1|0|83 Chaplin Cres
+3503|120x5.8|1|0|86 Chaplin Cres
+3600|108x5.8|1|0|88 Chaplin Cres
+3622|104x7.1|1|0|89 Chaplin Cres
+3756|79x6.6|1|0|92 Chaplin Cres
+5340|88x8.3|1|0|94 Chaplin Cres
+3404|136x7.5|1|0|95 Chaplin Cres
+3664|97x6.2|1|0|96 Chaplin Cres
+3440|130x7.8|1|0|97 Chaplin Cres
+3416|134x6.3|1|0|98 Chaplin Cres
+5336|148x7.1|1|0|99 Chaplin Cres
+3364|143x9.2|1|0|100 Chaplin Cres
+3487|122x7.2|1|0|101 Chaplin Cres
+5339|134x10.3|1|0|102 Chaplin Cres
+3346|146x7.8|1|1|114 Chaplin Cres
+3265|171x6.8|1|1|116 Chaplin Cres
+5643|224x6.9|1|0|118 Chaplin Cres; 61 Highbourne Rd
+3667|96x5.9|1|0|123 Chaplin Cres
+3672|95x5.8|1|0|125 Chaplin Cres
+5650|183x6.3|1|0|126 Chaplin Cres
+3704|90x5.6|1|0|127 Chaplin Cres
+4012|189x7.0|1|0|128 Chaplin Cres
+5322|137x6.0|1|0|129 Chaplin Cres
+3480|124x3.6|1|0|133 Chaplin Cres
+5701|108x2.1|1|0|135 Chaplin Cres
+4043|177x6.3|1|0|138 Chaplin Cres
+4211|120x4.2|2|0|141 Chaplin Cres; 143 Chaplin Cres
+4287|102x4.5|2|0|147 Chaplin Cres; 145 Chaplin Cres
+4282|102x6.0|2|0|149 Chaplin Cres
+4365|72x6.6|1|0|151 Chaplin Cres
+4363|74x6.6|1|0|153 Chaplin Cres
+5302|115x6.2|1|0|155 Chaplin Cres
+4354|80x6.9|1|0|157 Chaplin Cres
+4299|97x6.2|1|0|159 Chaplin Cres
+5831|86x4.1|1|1|161 Chaplin Cres
+4245|111x4.9|1|0|162 Chaplin Cres
+5312|107x7.3|1|1|163 Chaplin Cres
+4280|103x5.0|1|0|164 Chaplin Cres
+4311|95x7.1|1|1|165 Chaplin Cres
+4263|107x6.2|1|0|166 Chaplin Cres
+4350|83x6.2|1|1|167 Chaplin Cres
+4167|137x5.5|1|0|168 Chaplin Cres
+4346|85x6.4|1|0|169 Chaplin Cres
+4359|78x6.2|1|0|171 Chaplin Cres
+4357|78x8.5|1|1|173 Chaplin Cres
+4355|79x6.4|1|1|175 Chaplin Cres
+4356|79x7.1|1|1|177 Chaplin Cres
+4315|94x6.4|1|1|179 Chaplin Cres
+4348|85x6.0|1|0|181 Chaplin Cres
+4344|86x7.3|1|1|183 Chaplin Cres
+4227|115x5.9|1|1|185 Chaplin Cres
+4196|125x6.7|1|0|187 Chaplin Cres
+4336|90x5.4|1|0|189 Chaplin Cres
+4289|101x4.2|1|0|191 Chaplin Cres
+4141|148x5.5|1|1|193A Chaplin Cres
+4334|90x6.0|1|0|193 Chaplin Cres
+5300|108x5.5|1|1|195 Chaplin Cres
+5296|175x7.3|1|0|197 Chaplin Cres
+4310|95x7.8|1|0|199 Chaplin Cres
+5814|118x3.5|1|0|201 Chaplin Cres
+4273|104x6.5|1|0|203 Chaplin Cres
+4243|112x6.4|1|0|207 Chaplin Cres
+5298|127x6.6|1|0|211 Chaplin Cres
+4253|109x5.5|1|0|215 Chaplin Cres
+4306|97x5.3|1|0|217 Chaplin Cres
+4335|90x6.7|1|0|219 Chaplin Cres
+5271|137x4.3|1|0|220 Chaplin Cres
+4358|78x5.3|1|0|221 Chaplin Cres
+4140|148x4.4|1|0|222 Chaplin Cres
+5292|116x7.0|1|1|223 Chaplin Cres
+4109|159x4.2|1|0|224 Chaplin Cres
+4078|167x6.8|1|1|225 Chaplin Cres
+4221|117x4.6|1|0|226 Chaplin Cres
+4137|149x5.4|2|0|227 Chaplin Cres
+5270|100x7.0|1|0|228 Chaplin Cres
+4314|94x6.8|1|0|229 Chaplin Cres
+4329|91x6.8|1|0|230 Chaplin Cres
+4307|96x6.0|1|0|231 Chaplin Cres
+4341|87x5.7|1|0|233 Chaplin Cres
+5821|107x4.1|1|0|234 Chaplin Cres
+4323|93x5.9|1|0|235 Chaplin Cres
+5830|86x5.1|1|0|237 Chaplin Cres
+5819|111x4.5|1|0|238 Chaplin Cres; 242 Chaplin Cres
+4288|101x5.7|1|0|239 Chaplin Cres
+5278|97x6.3|1|0|241 Chaplin Cres
+5277|114x6.7|1|0|243 Chaplin Cres
+5279|115x6.8|1|0|245 Chaplin Cres; 247R Chaplin Cres
+4362|74x5.6|1|0|247 Chaplin Cres
+4322|93x5.2|1|0|249 Chaplin Cres
+5284|74x6.1|1|0|251 Chaplin Cres
+5280|177x7.0|1|0|255 Chaplin Cres
+4246|111x5.6|1|0|257 Chaplin Cres
+5805|136x5.3|1|0|258 Chaplin Cres
+4342|87x6.4|1|0|263 Chaplin Cres
+4213|119x5.1|1|0|265 Chaplin Cres
+4337|89x5.2|1|0|266 Chaplin Cres
+4296|98x5.7|1|0|267 Chaplin Cres
+4212|120x5.8|1|0|269 Chaplin Cres; 271R Chaplin Cres
+4318|93x6.5|1|1|271 Chaplin Cres
+4962|101x7.1|1|0|272 Chaplin Cres
+4153|143x6.8|1|1|273 Chaplin Cres
+4961|93x6.7|1|1|274 Chaplin Cres
+4142|147x6.4|1|0|275 Chaplin Cres
+4959|73x5.8|1|1|276 Chaplin Cres
+4966|132x6.6|1|0|283 Chaplin Cres
+4960|208x7.0|1|0|285 Chaplin Cres
+4271|105x6.7|1|1|287 Chaplin Cres
+5823|106x5.5|1|0|291 Chaplin Cres
+5824|104x5.9|2|1|293 Chaplin Cres
+11237|80x8.7|1|0|302 Cleveland St
+10839|126x6.9|2|0|320 Cleveland St; 322 Cleveland St
+10900|120x8.9|1|1|328 Cleveland St
+10897|121x7.8|1|0|332 Cleveland St
+12875|87x7.6|1|1|334 Cleveland St
+12868|118x5.8|1|1|338 Cleveland St
+11290|73x9.0|1|0|342 Cleveland St
+11277|74x5.9|1|0|346 Cleveland St
+11360|63x6.0|1|0|350 Cleveland St
+11109|96x7.2|2|1|354 Cleveland St
+10924|118x7.8|1|1|356 Cleveland St
+11338|67x6.8|1|0|357 Cleveland St
+11133|93x7.4|2|0|358 Cleveland St
+11102|97x7.9|1|0|360 Cleveland St
+11334|68x6.8|1|0|363 Cleveland St
+11076|100x8.5|1|0|364 Cleveland St
+10777|132x7.6|1|0|366 Cleveland St
+11204|84x8.6|1|1|370 Cleveland St
+10660|152x6.6|2|0|371 Cleveland St; 369 Cleveland St
+11154|91x8.3|1|1|372 Cleveland St
+11198|85x6.7|2|0|374 Cleveland St
+11209|84x5.6|2|0|376 Cleveland St
+11288|73x4.4|1|0|378 Cleveland St
+12867|82x5.3|1|0|382 Cleveland St
+10732|140x6.4|2|0|385 Cleveland St; 383 Cleveland St
+10931|117x6.2|2|0|387 Cleveland St; 389 Cleveland St
+3529|116x5.7|1|0|3 Colin Ave
+3378|141x6.0|1|0|6 Colin Ave
+5357|88x7.4|1|0|7 Colin Ave
+3484|123x5.3|1|0|9 Colin Ave
+3570|110x6.6|1|0|11 Colin Ave
+5663|163x4.7|1|0|14 Colin Ave
+5337|176x7.5|1|0|16 Colin Ave
+3411|135x6.4|1|0|19 Colin Ave
+5697|116x4.4|1|0|21 Colin Ave
+3267|170x6.1|1|0|22 Colin Ave
+5229|179x6.6|1|0|26 Colin Ave
+3496|121x5.7|1|0|27 Colin Ave
+3230|187x7.3|1|0|30 Colin Ave
+5209|157x6.0|1|0|31 Colin Ave
+3195|205x6.9|1|0|32 Colin Ave
+5203|183x6.6|1|0|35 Colin Ave
+3395|138x7.5|1|0|37 Colin Ave
+3521|117x5.5|1|0|44 Colin Ave; 42 Colin Ave
+5642|234x4.2|1|0|45 Colin Ave
+3746|82x7.1|1|0|47 Colin Ave
+5660|167x3.1|1|0|48 Colin Ave
+3589|108x8.9|1|0|51 Colin Ave
+3226|188x7.5|1|0|52 Colin Ave
+3313|156x6.5|1|0|53 Colin Ave
+5211|146x7.0|1|0|57 Colin Ave
+5227|214x7.2|1|0|58 Colin Ave
+3225|190x7.4|1|0|65 Colin Ave
+3454|127x7.2|1|0|67 Colin Ave
+3536|115x7.6|1|0|71 Colin Ave
+5191|180x7.2|1|0|73 Colin Ave
+5230|182x5.9|1|0|74 Colin Ave
+5709|101x3.7|1|1|75 Colin Ave
+5647|202x3.3|1|0|76 Colin Ave
+5188|107x6.5|1|0|81 Colin Ave
+3420|133x6.1|1|0|82 Colin Ave
+3367|142x7.6|1|0|84 Colin Ave
+3214|197x6.2|1|0|86 Colin Ave
+3445|129x5.5|1|0|88 Colin Ave
+5184|173x5.7|1|0|93 Colin Ave
+5185|190x7.2|1|0|95 Colin Ave
+5665|156x3.3|1|0|99 Colin Ave
+3242|179x7.5|1|0|100 Colin Ave
+3405|136x6.8|1|0|101 Colin Ave
+3268|170x6.7|1|0|102 Colin Ave
+5176|105x6.8|1|0|106 Colin Ave
+3483|123x7.6|1|0|114 Colin Ave
+3523|117x6.3|1|0|121 Colin Ave
+3647|100x6.4|1|0|123 Colin Ave
+5107|156x6.8|1|0|124 Colin Ave
+3482|123x6.7|1|0|125 Colin Ave
+5110|152x6.6|1|0|126 Colin Ave
+5114|95x6.3|1|0|128 Colin Ave
+3614|105x6.1|1|0|129 Colin Ave
+3352|144x6.2|1|0|130 Colin Ave
+3587|108x7.1|1|0|131 Colin Ave
+3448|128x5.4|1|0|132 Colin Ave
+5098|136x6.3|1|0|133 Colin Ave
+3574|110x6.1|1|0|134 Colin Ave
+3728|86x6.9|1|0|135 Colin Ave
+5096|94x7.7|1|0|137 Colin Ave
+5116|132x6.9|1|0|138 Colin Ave
+3421|133x7.1|1|0|139 Colin Ave
+5106|136x6.2|1|0|140 Colin Ave
+5718|87x6.4|1|0|142 Colin Ave
+3451|127x7.1|1|0|143 Colin Ave
+5109|115x9.2|1|1|146 Colin Ave
+5695|116x3.8|1|0|157 Colin Ave
+3741|83x6.4|1|0|158 Colin Ave
+3732|86x6.5|1|0|159 Colin Ave
+3554|113x6.2|1|0|160 Colin Ave
+3684|94x6.7|1|0|161 Colin Ave
+3442|129x6.6|1|1|162 Colin Ave
+3697|91x6.7|1|0|163 Colin Ave
+3642|101x6.2|1|1|164 Colin Ave
+3634|102x6.8|1|0|165 Colin Ave
+3604|106x5.7|1|0|166 Colin Ave
+5067|96x6.1|1|0|167 Colin Ave
+3657|98x5.9|1|0|168 Colin Ave
+3727|86x6.4|1|0|169 Colin Ave
+3738|84x6.5|1|0|170 Colin Ave
+5069|104x6.5|1|0|171 Colin Ave
+3720|87x6.9|1|0|172 Colin Ave
+3519|117x6.3|1|0|173 Colin Ave
+5063|109x6.9|1|0|174 Colin Ave
+3714|88x9.1|1|1|175 Colin Ave
+5071|132x6.3|1|1|176 Colin Ave
+3724|87x7.9|1|1|177 Colin Ave
+3703|90x7.1|1|1|178 Colin Ave
+3501|120x7.9|1|0|179 Colin Ave
+3444|129x6.5|1|0|180 Colin Ave
+5068|118x6.5|1|0|181 Colin Ave
+3670|95x7.0|1|0|182 Colin Ave
+3678|94x7.9|1|0|183 Colin Ave
+5065|134x7.4|1|0|184 Colin Ave
+5640|247x3.9|1|1|2 College View Ave; 458 Oriole Pkwy
+5028|206x6.9|1|0|18 College View Ave; 131 Highbourne Rd
+3308|157x6.5|1|0|24 College View Ave
+5026|140x7.7|1|1|28 College View Ave
+3299|163x7.2|1|1|30 College View Ave
+3293|164x6.9|1|0|32 College View Ave
+4149|145x6.8|1|1|50 College View Ave
+4210|120x3.5|1|0|55 College View Ave
+4198|124x5.6|1|0|77 College View Ave
+4062|171x6.7|1|0|79 College View Ave
+4256|109x6.4|1|0|81 College View Ave
+5268|121x6.3|1|1|83 College View Ave
+5267|116x7.6|1|1|85 College View Ave
+5000|147x6.1|1|0|86 College View Ave
+5264|115x7.5|1|0|87 College View Ave
+4276|104x6.8|1|0|88 College View Ave
+4270|105x7.7|1|0|89 College View Ave
+4260|107x6.0|1|1|90 College View Ave
+5760|202x3.2|1|1|92 College View Ave
+4209|120x5.6|1|0|95 College View Ave
+4284|102x6.5|1|0|96 College View Ave
+4168|137x6.9|1|0|97 College View Ave
+4301|97x6.2|1|1|99 College View Ave
+4272|105x6.3|1|0|100 College View Ave; 98 College View Ave
+4286|102x5.5|1|2|101 College View Ave
+4986|128x6.6|1|0|102 College View Ave
+4248|111x7.5|1|1|103 College View Ave
+4163|139x6.4|1|0|105 College View Ave
+4152|144x6.7|1|0|108 College View Ave
+1385|203x5.9|1|0|12 Corinth Gdns
+1717|108x9.7|2|0|28 Corinth Gdns; 26 Corinth Gdns
+1682|111x9.0|2|0|30 Corinth Gdns; 32 Corinth Gdns
+1785|100x9.0|2|0|36 Corinth Gdns; 34 Corinth Gdns
+1670|112x8.0|1|0|38 Corinth Gdns
+7216|126x9.8|1|1|5 Cortleigh Blvd
+7170|135x8.4|1|1|7 Cortleigh Blvd
+7019|175x7.2|1|0|9 Cortleigh Blvd
+7196|130x7.7|1|0|10 Cortleigh Blvd
+7204|129x7.3|1|1|14 Cortleigh Blvd
+7112|149x7.9|1|1|18 Cortleigh Blvd
+7010|178x7.0|1|0|19 Cortleigh Blvd
+7152|140x8.6|1|0|21 Cortleigh Blvd
+7099|153x6.2|1|0|~22 Cortleigh Blvd
+7043|165x7.1|1|0|23 Cortleigh Blvd
+7107|150x7.2|1|0|25 Cortleigh Blvd
+9605|165x6.5|2|0|27 Cortleigh Blvd
+7828|140x6.1|1|0|89 Cortleigh Blvd
+7693|187x6.8|2|0|93 Cortleigh Blvd
+7871|133x6.7|1|0|95 Cortleigh Blvd
+6968|199x7.0|1|0|98 Cortleigh Blvd
+7746|159x6.6|1|0|99 Cortleigh Blvd
+7689|192x6.6|1|0|101 Cortleigh Blvd
+8780|45x1.7|1|0|~102 Cortleigh Blvd
+7811|142x7.4|1|0|103 Cortleigh Blvd
+7687|193x6.4|1|0|104 Cortleigh Blvd
+9588|168x7.0|1|0|105 Cortleigh Blvd
+7909|129x6.6|1|0|106 Cortleigh Blvd
+9612|194x6.1|1|0|107 Cortleigh Blvd
+7712|176x5.8|1|0|108 Cortleigh Blvd
+8042|116x6.4|1|0|109 Cortleigh Blvd
+7748|158x6.8|1|0|110 Cortleigh Blvd
+8246|102x5.7|1|0|111 Cortleigh Blvd
+7726|169x5.8|1|0|156 Cortleigh Blvd
+8061|115x6.8|1|0|159 Cortleigh Blvd
+7858|135x7.9|1|0|160 Cortleigh Blvd
+7807|143x6.9|1|0|161 Cortleigh Blvd
+7836|138x7.4|1|0|163 Cortleigh Blvd
+7914|128x6.1|1|0|167 Cortleigh Blvd
+10026|168x6.1|1|0|170 Cortleigh Blvd
+7706|179x6.5|1|0|171 Cortleigh Blvd
+7770|150x8.1|1|0|173 Cortleigh Blvd
+7715|175x6.6|1|0|174 Cortleigh Blvd
+7777|148x6.9|1|0|177 Cortleigh Blvd
+7695|186x6.3|1|0|179 Cortleigh Blvd
+9584|171x6.8|1|0|181 Cortleigh Blvd
+7825|140x6.2|1|0|182 Cortleigh Blvd
+7802|144x6.5|1|0|183 Cortleigh Blvd
+9585|140x7.6|1|0|185 Cortleigh Blvd
+7739|164x7.1|1|0|190 Cortleigh Blvd
+8045|116x7.3|1|0|194 Cortleigh Blvd
+10046|142x6.6|1|0|196 Cortleigh Blvd
+7826|140x6.1|1|0|201 Cortleigh Blvd
+7661|221x6.2|1|0|203 Cortleigh Blvd
+8109|111x7.8|1|0|205 Cortleigh Blvd
+7668|216x6.4|1|0|206 Cortleigh Blvd
+7686|194x6.4|1|0|209 Cortleigh Blvd
+7707|178x6.8|1|0|210 Cortleigh Blvd
+7754|157x7.4|1|0|215 Cortleigh Blvd
+7690|191x6.9|1|0|217 Cortleigh Blvd
+7752|157x6.8|1|0|221 Cortleigh Blvd
+7761|152x6.0|2|0|2 Cortleigh Cres
+7850|136x8.1|1|0|6 Cortleigh Cres
+7047|163x7.1|1|0|20 Craighurst Ave; 2636R Yonge St
+10261|174x6.6|2|0|24 Craighurst Ave; 22 Craighurst Ave
+10270|86x8.7|1|1|26 Craighurst Ave; 30 Craighurst Ave
+7351|106x5.9|1|0|29 Craighurst Ave
+7367|104x5.9|1|0|31 Craighurst Ave
+10262|71x5.9|1|0|33 Craighurst Ave
+10269|115x8.6|1|2|34 Craighurst Ave
+7586|63x5.9|1|0|35 Craighurst Ave
+10265|137x6.1|2|1|36A Craighurst Ave; 36 Craighurst Ave
+7059|160x7.1|2|1|40 Craighurst Ave; 38 Craighurst Ave
+7463|92x8.1|1|0|41 Craighurst Ave
+7130|145x9.6|2|1|44 Craighurst Ave; 46 Craighurst Ave
+7453|93x6.1|1|0|45 Craighurst Ave
+10264|72x6.9|1|1|49 Craighurst Ave
+10274|105x8.5|1|1|53 Craighurst Ave
+7062|158x7.1|2|2|56 Craighurst Ave; 58 Craighurst Ave
+7452|93x10.3|1|0|57 Craighurst Ave
+7070|158x5.9|2|2|60 Craighurst Ave; 62 Craighurst Ave
+7161|137x5.8|2|1|64 Craighurst Ave; 66 Craighurst Ave
+10267|137x8.6|2|0|65 Craighurst Ave; 63 Craighurst Ave
+7091|155x5.7|2|0|70 Craighurst Ave; 68 Craighurst Ave
+7221|125x8.6|1|0|77 Craighurst Ave
+7554|79x6.6|1|0|81 Craighurst Ave
+7337|109x5.6|1|0|85 Craighurst Ave
+10305|118x8.2|1|1|87 Craighurst Ave
+7549|79x6.0|1|1|89 Craighurst Ave
+10266|81x8.4|1|1|92 Craighurst Ave
+7461|92x6.2|1|0|93 Craighurst Ave
+7506|86x6.6|1|2|94 Craighurst Ave
+7431|97x8.8|1|0|97 Craighurst Ave
+10276|125x9.6|1|1|98 Craighurst Ave
+10282|67x6.0|1|0|100 Craighurst Ave
+7232|124x8.6|1|0|101 Craighurst Ave
+7321|111x7.5|2|0|103 Craighurst Ave; 105 Craighurst Ave
+6991|188x6.4|2|0|104 Craighurst Ave; 106 Craighurst Ave
+7544|80x6.0|1|0|109 Craighurst Ave
+7068|158x6.6|2|0|110 Craighurst Ave; 112 Craighurst Ave
+7491|88x6.1|1|1|115 Craighurst Ave
+7072|157x6.6|2|0|116 Craighurst Ave; 118 Craighurst Ave
+7504|86x6.0|1|1|119 Craighurst Ave
+7434|96x6.2|1|0|121A Craighurst Ave; 121 Craighurst Ave
+7073|157x7.0|2|0|122 Craighurst Ave; 124 Craighurst Ave
+7039|166x7.3|2|1|123 Craighurst Ave; 125 Craighurst Ave
+7320|111x6.2|1|0|128 Craighurst Ave
+7113|148x9.3|1|1|129 Craighurst Ave
+7402|100x6.4|1|0|132 Craighurst Ave
+7360|105x10.4|1|0|133 Craighurst Ave
+10233|132x8.7|1|0|136 Craighurst Ave
+10304|132x8.0|1|0|137 Craighurst Ave; 137R Craighurst Ave
+6970|197x6.0|2|0|139 Craighurst Ave; 141 Craighurst Ave
+7197|130x6.3|1|0|140 Craighurst Ave
+7263|119x8.3|1|0|144 Craighurst Ave
+7350|106x5.7|1|0|145 Craighurst Ave
+7229|124x9.2|1|0|146 Craighurst Ave
+7083|156x6.1|2|0|148 Craighurst Ave; 150 Craighurst Ave
+10325|125x8.2|1|1|149 Craighurst Ave
+7445|93x7.3|1|1|151 Craighurst Ave
+7417|99x4.8|1|0|155 Craighurst Ave
+10206|188x5.7|2|0|156 Craighurst Ave; 154 Craighurst Ave
+10285|80x8.1|1|0|157 Craighurst Ave
+10311|131x8.1|1|1|161 Craighurst Ave
+10307|121x6.9|1|1|165 Craighurst Ave
+7040|166x6.8|2|0|166 Craighurst Ave; 164 Craighurst Ave
+10306|74x6.1|1|0|167 Craighurst Ave
+7007|179x5.8|2|0|170 Craighurst Ave; 172 Craighurst Ave
+7148|141x5.9|2|0|173 Craighurst Ave; 171 Craighurst Ave
+10319|109x8.3|1|0|175 Craighurst Ave
+10225|162x6.1|2|0|176 Craighurst Ave; 178 Craighurst Ave
+10314|102x9.6|1|1|177 Craighurst Ave
+10320|108x8.9|1|1|179 Craighurst Ave
+10201|114x6.9|1|0|180 Craighurst Ave
+7526|83x6.2|1|1|182 Craighurst Ave
+7531|82x8.2|1|1|183 Craighurst Ave
+7519|84x6.5|1|1|185 Craighurst Ave
+7422|98x4.8|1|1|188 Craighurst Ave
+7547|79x8.8|1|1|189 Craighurst Ave
+7436|95x3.7|1|0|190 Craighurst Ave
+10298|116x7.6|1|1|191 Craighurst Ave
+10294|112x6.0|1|1|193 Craighurst Ave
+7100|152x6.7|1|0|194 Craighurst Ave
+10293|93x5.6|1|1|195 Craighurst Ave
+7211|128x6.9|1|0|198 Craighurst Ave
+10241|133x6.9|1|1|200 Craighurst Ave
+10299|95x5.9|1|1|~201 Craighurst Ave
+10313|94x5.9|1|1|201 Craighurst Ave; 197 Craighurst Ave
+7433|97x6.3|1|1|202 Craighurst Ave
+10292|95x8.2|1|0|203 Craighurst Ave
+10198|106x5.8|1|1|206 Craighurst Ave
+7256|120x6.1|1|1|208 Craighurst Ave
+10199|106x8.2|1|0|212 Craighurst Ave
+8745|73x5.3|1|0|5 Crestview Rd
+7911|128x6.2|1|0|8 Crestview Rd
+8330|97x8.0|1|1|11 Crestview Rd
+8459|90x7.6|1|0|12 Crestview Rd
+8434|92x6.6|1|0|14 Crestview Rd
+8395|94x8.1|1|1|15 Crestview Rd
+8429|92x7.0|1|0|16 Crestview Rd
+8540|86x6.5|1|0|17 Crestview Rd
+8098|111x7.3|1|0|18 Crestview Rd
+8321|97x7.9|1|0|19 Crestview Rd
+7834|138x7.8|2|0|23 Crestview Rd
+8528|87x9.1|1|0|24 Crestview Rd
+8114|111x7.2|2|0|25 Crestview Rd
+8364|95x6.9|1|1|26 Crestview Rd
+8104|111x6.3|1|0|27 Crestview Rd
+8394|94x6.9|1|1|28 Crestview Rd
+8036|117x7.8|1|0|29 Crestview Rd
+8266|101x6.1|1|1|30 Crestview Rd
+8597|83x6.0|1|1|32 Crestview Rd
+8343|97x6.9|1|1|34 Crestview Rd
+8409|93x6.7|1|2|36 Crestview Rd
+13315|116x6.8|1|0|1 Cuthbert Cres
+11979|106x6.7|1|1|2 Cuthbert Cres
+12074|87x8.2|1|1|4 Cuthbert Cres
+13331|158x6.8|2|0|10 Cuthbert Cres; 12 Cuthbert Cres
+13297|109x7.6|1|0|11 Cuthbert Cres
+13353|115x6.4|1|0|14 Cuthbert Cres
+13333|139x6.5|1|1|16 Cuthbert Cres
+13309|169x7.4|1|0|17 Cuthbert Cres
+11912|130x6.7|1|1|18 Cuthbert Cres
+12068|88x6.3|1|1|20 Cuthbert Cres
+13330|97x6.7|1|1|22 Cuthbert Cres
+13304|167x7.4|1|0|23 Cuthbert Cres
+13332|121x8.3|1|0|24 Cuthbert Cres
+11881|139x9.6|1|0|26 Cuthbert Cres
+11994|103x7.9|1|0|28 Cuthbert Cres
+13296|121x6.4|1|0|29 Cuthbert Cres
+13334|110x9.1|1|1|30 Cuthbert Cres; 29 Carey Rd
+13335|130x8.7|1|1|32 Cuthbert Cres
+13303|107x6.9|1|0|33 Cuthbert Cres
+13299|103x6.5|1|0|37 Cuthbert Cres
+12005|101x7.3|1|1|39 Cuthbert Cres
+13307|105x6.9|2|1|41 Cuthbert Cres
+13306|112x10.6|1|2|47 Cuthbert Cres
+13285|108x6.7|1|1|49 Cuthbert Cres
+11973|108x7.6|1|1|51 Cuthbert Cres
+11932|121x7.2|1|1|53 Cuthbert Cres
+13302|119x4.2|1|0|55 Cuthbert Cres
+11953|116x7.7|1|0|59 Cuthbert Cres
+1804|97x6.3|1|0|48 Dalewood Rd
+2561|64x6.8|1|0|49 Dalewood Rd
+1910|81x11.3|1|0|50 Dalewood Rd
+2571|65x5.5|1|0|51 Dalewood Rd
+1416|179x7.0|1|2|59 Dalewood Rd
+1488|149x9.6|1|0|60 Dalewood Rd
+1499|145x8.2|1|1|61 Dalewood Rd
+13576|102x8.2|1|0|68 Davisville Ave
+13577|100x10.4|1|1|72 Davisville Ave
+11951|116x6.4|2|0|136 Davisville Ave; 134 Davisville Ave
+11833|171x6.2|2|0|142 Davisville Ave; 140 Davisville Ave
+11934|120x4.8|1|0|148 Davisville Ave
+13571|77x5.5|1|0|150 Davisville Ave
+13570|185x6.6|2|0|154 Davisville Ave; 156 Davisville Ave
+11916|129x6.3|2|0|158 Davisville Ave; 160 Davisville Ave
+13572|153x6.4|2|0|164 Davisville Ave; 166 Davisville Ave
+11918|127x6.2|2|0|170 Davisville Ave; 172 Davisville Ave
+11909|131x6.3|2|0|176 Davisville Ave; 178 Davisville Ave
+13573|191x7.0|2|0|180 Davisville Ave; 182 Davisville Ave
+12679|61x6.6|1|1|273 Davisville Ave
+12663|69x6.4|1|2|275 Davisville Ave
+12516|131x7.0|2|1|279 Davisville Ave; 277 Davisville Ave
+12612|92x8.4|1|1|281 Davisville Ave
+12571|109x6.7|2|2|285 Davisville Ave; 283 Davisville Ave
+12561|115x6.3|2|2|287 Davisville Ave; 289 Davisville Ave
+12558|115x10.2|2|2|291 Davisville Ave; 293 Davisville Ave
+12608|95x7.1|1|2|295 Davisville Ave
+13601|68x7.5|1|1|297 Davisville Ave
+12562|114x6.3|2|0|299 Davisville Ave; 301 Davisville Ave
+12517|131x6.4|2|0|305 Davisville Ave; 303 Davisville Ave
+12574|106x7.5|1|0|309 Davisville Ave
+12687|46x6.8|1|0|311 Davisville Ave
+12623|88x6.8|1|1|313 Davisville Ave
+12498|142x6.2|2|2|315 Davisville Ave; 317 Davisville Ave
+12633|83x6.3|1|1|319 Davisville Ave
+12600|98x8.4|1|0|323 Davisville Ave
+12684|56x9.8|1|0|325 Davisville Ave
+12544|122x6.3|2|0|327 Davisville Ave; 329 Davisville Ave
+12475|173x6.6|2|0|331A Davisville Ave; 331 Davisville Ave
+12662|69x2.3|2|0|~331A Davisville Ave
+12677|62x6.4|1|0|333 Davisville Ave
+12579|104x6.1|1|0|335 Davisville Ave
+12521|129x8.1|2|0|337 Davisville Ave; 339 Davisville Ave
+12535|125x8.4|1|0|343 Davisville Ave
+12636|82x4.9|1|0|345 Davisville Ave
+12681|59x6.8|1|0|347 Davisville Ave
+12573|107x6.3|1|0|349 Davisville Ave; 351 Davisville Ave
+11542|119x7.7|1|1|354 Davisville Ave
+12480|164x7.0|2|0|355 Davisville Ave; 353 Davisville Ave
+12541|123x7.9|1|1|357 Davisville Ave
+12686|50x6.4|1|1|359 Davisville Ave
+12609|95x7.1|1|1|361 Davisville Ave
+12671|66x6.9|1|1|363 Davisville Ave
+12543|122x6.6|2|0|365 Davisville Ave; 367 Davisville Ave
+12673|64x7.3|1|1|369 Davisville Ave
+11478|141x8.0|2|0|370 Davisville Ave; 368 Davisville Ave
+12651|76x8.6|1|1|371 Davisville Ave; 22 Forsyth Rd
+13555|126x6.5|1|0|372 Davisville Ave
+12527|128x7.3|2|0|373 Davisville Ave; 375 Davisville Ave
+13552|86x10.4|1|0|374 Davisville Ave
+11442|155x6.3|2|0|376 Davisville Ave; 378 Davisville Ave
+12528|127x7.4|2|0|377 Davisville Ave; 379 Davisville Ave
+11527|123x6.5|2|0|380 Davisville Ave; 382 Davisville Ave
+12531|126x9.8|2|0|383 Davisville Ave; 381 Davisville Ave
+11562|114x6.5|2|0|384 Davisville Ave; 386 Davisville Ave
+12486|152x5.8|2|0|385 Davisville Ave; 387 Davisville Ave
+11568|112x5.9|2|0|388 Davisville Ave; 390 Davisville Ave
+11561|114x6.2|2|0|392 Davisville Ave; 394 Davisville Ave
+13244|82x7.5|1|0|2 De-Savery Cres
+13239|90x7.7|1|0|4 De-Savery Cres
+11784|222x7.2|1|0|18 De-Savery Cres; 20 De-Savery Cres
+13241|93x5.9|1|0|22 De-Savery Cres
+13237|160x7.4|2|0|23 De-Savery Cres; 21 De-Savery Cres
+12081|85x6.2|1|0|24 De-Savery Cres; 26 De-Savery Cres
+13231|126x8.5|1|0|25 De-Savery Cres
+12062|89x7.7|1|0|27 De-Savery Cres
+12093|84x6.0|1|0|28 De-Savery Cres
+13235|115x6.1|1|0|29 De-Savery Cres
+13233|150x6.5|1|0|31 De-Savery Cres; 135 Manor Rd E; 137 Manor Rd E
+5847|190x7.5|2|0|10 Duggan Ave; 12 Duggan Ave
+4454|210x7.2|2|0|16 Duggan Ave; 14 Duggan Ave
+5849|181x6.2|1|0|17 Duggan Ave
+5403|116x6.8|1|0|20 Duggan Ave
+5884|120x4.1|1|0|22 Duggan Ave
+4607|124x9.8|1|0|28 Duggan Ave
+4691|101x7.8|1|0|30 Duggan Ave
+4730|89x8.3|1|1|31 Duggan Ave
+4588|131x8.3|1|1|33A Duggan Ave; 33 Duggan Ave
+4751|78x8.5|1|0|35 Duggan Ave
+4738|87x9.9|1|0|36 Duggan Ave
+5396|126x6.0|1|0|38 Duggan Ave
+4759|72x7.2|1|0|40 Duggan Ave
+4703|96x7.4|1|0|42 Duggan Ave
+5874|137x7.1|1|0|44 Duggan Ave
+4724|91x9.3|1|0|46 Duggan Ave
+4541|148x8.2|2|0|48 Duggan Ave; 50 Duggan Ave
+4538|150x8.2|2|1|52A Duggan Ave; 52 Duggan Ave
+5402|123x8.4|1|1|54 Duggan Ave
+5404|107x9.4|1|0|56 Duggan Ave
+4646|112x5.9|1|1|58 Duggan Ave
+5395|131x9.1|1|1|60 Duggan Ave
+5394|112x8.3|1|0|62 Duggan Ave
+4467|194x6.9|2|0|66 Duggan Ave; 64 Duggan Ave
+4547|147x8.1|2|0|70 Duggan Ave; 68 Duggan Ave
+4719|93x8.3|1|0|72 Duggan Ave
+5263|104x6.8|1|1|9 Duncannon Dr
+5827|95x4.6|1|0|15 Duncannon Dr
+5806|136x6.0|1|0|16 Duncannon Dr
+5260|121x9.0|1|0|17 Duncannon Dr
+4166|138x7.7|1|0|18 Duncannon Dr
+5832|84x6.1|1|0|19 Duncannon Dr
+4202|124x5.9|1|0|20 Duncannon Dr
+4234|114x7.3|1|0|21 Duncannon Dr
+4230|114x6.6|1|0|22 Duncannon Dr; 24 Duncannon Dr
+4241|113x5.4|1|0|23 Duncannon Dr
+4188|128x5.5|1|0|25 Duncannon Dr
+5272|161x7.3|1|1|26 Duncannon Dr
+4217|118x5.8|1|0|27 Duncannon Dr
+5274|138x6.9|1|1|28 Duncannon Dr
+4205|123x6.6|1|1|29 Duncannon Dr
+4186|129x5.6|1|0|30 Duncannon Dr
+4294|99x7.2|1|0|32 Duncannon Dr
+4143|147x6.7|1|0|33 Duncannon Dr
+4291|100x8.5|1|0|34 Duncannon Dr
+5803|137x3.4|1|0|35 Duncannon Dr
+5790|151x2.1|1|0|37 Duncannon Dr
+4255|109x6.5|1|0|39 Duncannon Dr
+4114|157x6.8|1|0|40 Duncannon Dr
+4218|118x6.1|1|0|44 Duncannon Dr
+5786|161x3.6|1|0|45 Duncannon Dr
+4258|108x6.3|1|0|47 Duncannon Dr
+4281|103x6.4|1|0|48 Duncannon Dr
+4040|178x7.1|1|0|50 Duncannon Dr
+4155|142x6.3|1|0|52 Duncannon Dr
+4988|107x5.8|1|0|54 Duncannon Dr
+4207|121x5.7|1|0|55 Duncannon Dr
+5005|161x6.4|1|0|56 Duncannon Dr
+5001|137x6.7|1|0|57 Duncannon Dr
+4045|176x6.5|1|0|58 Duncannon Dr
+4999|115x6.0|1|0|59 Duncannon Dr
+4244|111x5.5|1|0|60 Duncannon Dr
+4982|160x6.6|1|0|62 Duncannon Dr
+4058|172x5.1|1|0|63 Duncannon Dr
+4985|152x5.0|1|0|64 Duncannon Dr
+4269|105x6.2|1|0|65 Duncannon Dr
+12758|311x0.2|1|0|50 Dunfield Ave
+4049|174x7.3|1|0|180 Dunvegan Rd
+4027|184x6.4|1|0|183 Dunvegan Rd
+4099|161x6.8|1|0|184 Dunvegan Rd
+3919|217x6.3|1|0|185 Dunvegan Rd
+4015|188x7.1|1|0|186 Dunvegan Rd
+5610|159x7.2|1|0|188 Dunvegan Rd
+5794|145x3.9|1|0|189 Dunvegan Rd
+3918|217x6.9|1|0|191 Dunvegan Rd
+5948|235x3.1|1|0|192 Dunvegan Rd
+3962|204x7.2|1|0|200 Dunvegan Rd
+3981|199x6.8|1|0|208 Dunvegan Rd
+4019|186x7.3|1|0|212 Dunvegan Rd; 214 Dunvegan Rd
+5771|186x4.4|1|1|213 Dunvegan Rd
+5609|215x7.5|2|0|216 Dunvegan Rd
+5607|200x6.3|2|0|226 Dunvegan Rd
+5752|217x4.3|1|0|227 Dunvegan Rd
+5605|218x7.3|2|0|228 Dunvegan Rd
+5604|189x5.8|1|0|232 Dunvegan Rd
+3930|212x7.3|1|0|234 Dunvegan Rd
+5750|220x6.6|1|0|239 Dunvegan Rd
+4108|159x7.2|1|0|247 Dunvegan Rd
+3290|165x6.4|1|0|2 Duplex Ave; 28 Chaplin Cres
+5667|151x2.8|2|0|12 Duplex Ave
+5710|101x4.1|1|0|16 Duplex Ave
+3593|108x7.1|1|0|20 Duplex Ave
+5352|119x8.4|1|0|24 Duplex Ave
+3542|114x6.8|1|0|26 Duplex Ave
+5353|114x4.8|2|0|30 Duplex Ave
+3543|114x5.8|1|0|34 Duplex Ave
+3441|129x6.5|1|0|38 Duplex Ave
+3380|140x9.0|1|1|42 Duplex Ave
+3348|145x9.7|1|2|44 Duplex Ave
+3576|110x6.4|1|1|56 Duplex Ave
+3361|143x5.9|1|0|58 Duplex Ave
+3402|137x6.5|1|0|60 Duplex Ave
+3562|111x6.8|1|1|64 Duplex Ave
+3528|116x8.0|1|0|67 Duplex Ave
+3547|114x5.9|1|1|68 Duplex Ave
+3569|110x7.2|1|1|69 Duplex Ave
+3769|76x6.2|1|1|71 Duplex Ave
+3630|102x7.1|1|1|72 Duplex Ave
+3665|97x5.5|1|0|73 Duplex Ave
+3699|90x7.3|1|1|75 Duplex Ave
+5208|98x6.2|1|1|76 Duplex Ave
+3765|77x7.2|1|1|77 Duplex Ave
+3446|129x6.5|1|1|80 Duplex Ave
+3764|77x7.4|1|1|81 Duplex Ave
+3449|128x6.9|1|1|82 Duplex Ave
+3326|154x4.7|1|1|83 Duplex Ave
+3381|140x7.6|1|0|84 Duplex Ave
+3524|116x5.6|1|0|86 Duplex Ave
+3426|132x6.0|1|0|88 Duplex Ave
+3651|99x7.3|1|0|90 Duplex Ave
+5206|117x6.1|1|0|91 Duplex Ave
+3661|98x6.3|1|1|93 Duplex Ave
+3736|85x6.1|1|0|94 Duplex Ave
+3775|70x6.1|1|1|95 Duplex Ave
+3659|98x7.4|1|0|96 Duplex Ave
+5210|107x6.5|1|0|97 Duplex Ave
+5201|96x8.8|1|0|98 Duplex Ave
+3725|87x7.3|1|0|99 Duplex Ave
+3217|193x7.3|1|0|106 Duplex Ave
+3526|116x7.2|1|1|109 Duplex Ave
+3564|111x6.3|1|0|110 Duplex Ave
+3679|94x7.7|1|0|114 Duplex Ave
+3692|92x8.5|1|1|116 Duplex Ave
+3563|111x7.1|1|1|120 Duplex Ave
+3390|138x7.0|1|0|124 Duplex Ave
+5192|135x7.8|1|0|128 Duplex Ave
+3386|139x5.8|1|0|130 Duplex Ave
+3662|98x7.1|1|0|132 Duplex Ave
+3687|93x8.4|1|1|134 Duplex Ave
+3681|94x6.5|1|1|138 Duplex Ave
+3432|131x5.8|1|0|140 Duplex Ave
+3737|85x6.0|1|0|142 Duplex Ave
+3534|116x6.0|1|0|144 Duplex Ave
+3674|95x7.7|1|0|148 Duplex Ave
+5700|108x6.6|1|0|154 Duplex Ave
+3410|135x7.5|2|0|171 Duplex Ave; 173 Duplex Ave
+5103|86x6.4|1|0|172 Duplex Ave
+3611|106x6.4|1|0|174 Duplex Ave
+3717|88x6.8|1|0|176 Duplex Ave
+5102|112x4.9|1|0|178 Duplex Ave
+5687|122x3.6|1|0|182 Duplex Ave
+5100|111x6.3|1|0|184 Duplex Ave
+5097|116x7.9|1|0|186 Duplex Ave
+3733|85x7.5|1|0|188 Duplex Ave
+3767|76x8.3|1|0|190 Duplex Ave
+3531|116x5.1|1|1|204 Duplex Ave
+5933|100x3.5|1|1|206 Duplex Ave
+5061|87x4.1|1|0|208 Duplex Ave
+3721|87x4.8|1|1|210 Duplex Ave
+3759|78x4.9|1|1|212 Duplex Ave
+3715|88x6.0|1|0|214 Duplex Ave
+5712|100x4.2|1|0|240 Duplex Ave
+7242|122x9.6|2|0|440 Duplex Ave; 442 Duplex Ave
+7553|79x6.1|1|0|447 Duplex Ave
+10356|70x5.9|1|0|499 Duplex Ave
+9796|118x3.1|1|0|~500 Duplex Ave
+9731|72x7.9|2|0|530 Duplex Ave; 532 Duplex Ave
+7578|70x9.6|2|0|534 Duplex Ave; 538 Duplex Ave; 536 Duplex Ave
+9735|84x8.8|1|1|539 Duplex Ave
+9728|77x8.8|1|2|541 Duplex Ave
+9721|83x7.6|1|1|543 Duplex Ave
+6971|197x7.4|2|0|547 Duplex Ave; 545 Duplex Ave
+7348|106x9.7|1|0|622 Duplex Ave
+10353|95x7.3|1|1|626 Duplex Ave
+10354|123x4.7|1|1|628 Duplex Ave
+7543|80x6.4|1|0|629 Duplex Ave
+7551|79x8.3|1|0|631 Duplex Ave
+7415|99x9.9|1|0|655 Duplex Ave
+7410|99x5.2|1|0|681 Duplex Ave
+6493|100x7.6|1|0|774 Duplex Ave
+6195|146x6.6|1|0|775 Duplex Ave
+6546|87x7.4|1|0|776 Duplex Ave
+5998|217x7.3|2|1|810 Duplex Ave; 812 Duplex Ave
+6491|100x6.6|1|1|814 Duplex Ave
+6488|101x6.0|1|0|816 Duplex Ave
+6337|122x8.2|2|0|841 Duplex Ave
+10508|165x5.7|1|0|842 Duplex Ave
+6578|78x7.9|1|0|843 Duplex Ave
+10365|123x6.4|1|0|844 Duplex Ave
+5075|116x6.4|1|1|1 Duplex Cres
+5073|92x6.3|1|1|3 Duplex Cres
+3735|85x5.9|1|0|4 Duplex Cres
+3776|70x6.5|1|1|5 Duplex Cres
+5076|82x6.5|1|0|6 Duplex Cres
+3771|74x5.3|1|1|7 Duplex Cres
+5934|98x3.2|1|0|8 Duplex Cres
+3773|72x6.7|1|1|9 Duplex Cres
+5074|89x5.4|1|0|10 Duplex Cres
+3772|73x5.1|1|1|11 Duplex Cres
+3761|78x6.6|1|0|12 Duplex Cres
+3281|166x5.1|1|0|15 Eastbourne Ave
+5237|125x6.7|1|0|16 Eastbourne Ave
+3551|113x7.3|1|0|17 Eastbourne Ave
+5239|146x6.8|1|0|18 Eastbourne Ave
+3427|132x6.3|1|0|19 Eastbourne Ave
+3603|107x6.2|1|0|21 Eastbourne Ave
+3389|138x6.1|1|0|22 Eastbourne Ave
+3581|109x6.8|1|0|23 Eastbourne Ave
+3253|176x6.3|2|0|24 Eastbourne Ave
+3637|102x6.6|1|0|25 Eastbourne Ave
+3314|156x6.2|1|1|26 Eastbourne Ave
+3652|99x7.1|1|0|27 Eastbourne Ave
+3243|179x6.7|1|1|28 Eastbourne Ave
+3615|105x6.8|1|0|29 Eastbourne Ave
+3485|122x6.6|1|0|30 Eastbourne Ave

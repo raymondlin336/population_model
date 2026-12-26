@@ -1,0 +1,6 @@
+# Keep every file exactly as it was saved: line endings here are mixed.
+* -text
+# Built or borrowed files, left out of GitHub's language count
+**/demo/data.js linguist-generated
+**/three.min.js linguist-vendored
+**/OrbitControls.js linguist-vendored

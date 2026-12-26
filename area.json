@@ -1,0 +1,88 @@
+{
+ "name": "Yonge and Eglinton",
+ "centre": [
+  -79.3985717,
+  43.7067597
+ ],
+ "radius": 1500,
+ "box": [
+  -79.4215,
+  43.689,
+  -79.3755,
+  43.7245
+ ],
+ "wide": [
+  -79.44,
+  43.675,
+  -79.355,
+  43.74
+ ],
+ "bounds": [
+  -79.43,
+  43.68,
+  -79.365,
+  43.735
+ ],
+ "clue_box": "43.6915,-79.4185,43.7220,-79.3785",
+ "census_box": "-79.4185,43.6925,-79.3785,43.7215",
+ "postal": {
+  "a": [
+   "M4S",
+   "M4P"
+  ],
+  "b": [
+   "M4R",
+   "M5P"
+  ],
+  "c": [
+   "M5N",
+   "M4N",
+   "M4V"
+  ],
+  "d": [
+   "M4G",
+   "M4T",
+   "M5M"
+  ]
+ },
+ "tiles": [
+  "50K",
+  "50L",
+  "51K",
+  "51L"
+ ],
+ "jobs": {
+  "total": 31950,
+  "office": 20530,
+  "shops": 8220,
+  "institution": 3080
+ },
+ "demo": {
+  "stations": [
+   [
+    "Eglinton station",
+    0,
+    0,
+    60
+   ],
+   [
+    "Davisville station",
+    138,
+    -982,
+    45
+   ]
+  ],
+  "streets": [
+   "Yonge Street",
+   "Eglinton Avenue East",
+   "Eglinton Avenue West",
+   "Mount Pleasant Road",
+   "Davisville Avenue",
+   "Avenue Road",
+   "Oriole Parkway"
+  ],
+  "jobs": "Jobs, Yonge-Eglinton plan area",
+  "background": "An earlier version of this map, set in 2021, came out 5% too high on homes and 14% too high on people against the 2021 census.",
+  "unfinished": "and it got some wrong: 105 Eglinton Avenue East has been a registered condo since 2017, and one of the two towers at 65 Broadway Avenue is already on the rental registry."
+ }
+}

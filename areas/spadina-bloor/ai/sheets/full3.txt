@@ -1,0 +1,239 @@
+id|pieces: footprint_m2 x average_height_m (max_height_m, 0=unknown)|property_lots_covered|other_buildings_touching|addresses|nearest_address_if_none|place_name|mapped_businesses|licences|shape_from (scan = already there in 2015, drawings = modelled from plans)|open_new_building_permit_issued
+5025|205 x 8.0 (12.4)|2|1|252 Major St; 250 Major St|||||scan|
+831|187 x 8.6 (15.7)|3|0|268 Grace St; 266 Grace St|||||scan|
+443|158 x 9.1 (11.1)|2|2|353 Clinton St; 355 Clinton St|||||scan|
+5707|75 x 8.7 (11.7)|1|2|684 Yonge St|||Liberty Tax (tax_advisor)|BLUSHAAK COFFEE (eating or drinking establishment)|scan|
+6008|3308 x 10.3 (0)|11|1|454 Spadina Ave; 446 Spadina Ave; 456 Spadina Ave; 444 Spadina Ave; 452 Spadina Ave; 8R Oxford St; 450 Spadina Ave; 440 Spadina Ave; 458 Spadina Ave; 460 Spadina Ave; 474 Spadina Ave; 448 Spadina Ave; 442 Spadina Ave; 466 Spadina Ave; 464 Spadina Ave; 468 Spadina Ave; 462 Spadina Ave|||Smoke & Variety (convenience); Subway (fast_food); A Sezchuan Restaurant (restaurant); A&C Games (video_games); Red Lounge (pub); Simmer Huang (restaurant); Gwartzman (art); El Mocambo Tavern (pub); Honeymoon Dessert (cafe); ChiChop x norigo (restaurant); Tech Source (computer); Rexall (pharmacy)|A & C GAMES ENTERPRISES (amusement establishment); SPADINA SMOKE & VARIETY (take-out or retail food establishment); REXALL PHARMACIES (take-out or retail food establishment); THE RESTAURANT SZECHUAN CUISINE (eating or drinking establishment); SUBWAY (eating or drinking establishment); HONEYMOON DESSERT (eating or drinking establishment); NEW SKY RESTAURANT (eating or drinking establishment); LITTLE TOWN STORY SICHUAN CUISINE.BBQ (eating or drinking establishment); A & C GAMES ENTERPRISES (second-hand shop)|drawings|
+10|562 x 8.7 (11.8)|5|1|612 Markham St; 608 Markham St; 606 Markham St; 604 Markham St; 602A Markham St; 600 Markham St; 610 Markham St; 602 Markham St|||Book Bar (books)|BOOKBAR (eating or drinking establishment)|scan|
+6994|384 x 16.0 (20.7) + 95 x 15.9 (18.7)|1|1|675 Yonge St; 4 Charles St E; 681 Yonge St; 6 Charles St E|||Toro Toro (restaurant); unnamed (vacant); BarZunko Karaoke (karaoke_box); Nani's Gelato (ice_cream); Wellspring Downtown (centre)|NANI'S GELATO (take-out or retail food establishment); TORO TORO (eating or drinking establishment)|scan|
+9229|260 x 7.3 (10.6)|1|1|1101 Bathurst St; 472 Dupont St; 474 Dupont St|||Mini Coin Laundry (laundry); Vesta Lunch (restaurant)|MINI COIN LAUNDRY (laundry premises); VESTA LUNCH (eating or drinking establishment)|scan|
+4885|389 x 6.4 (16.4)|4|0|99 Lippincott St; 103 Lippincott St; 101 Lippincott St; 97 Lippincott St|||||scan|
+7495|226 x 11.8 (21.9)|1|0|58 Poplar Plains Rd|||||scan|
+455|155 x 8.8 (11.7)|2|0|676 Bathurst St; 678 Bathurst St|||||scan|
+10237|242 x 8.1 (19.0)|2|0|52 Hazelton Ave; 50 Hazelton Ave|||||scan|
+9214|270 x 9.7 (14.8)|2|1|121 Howland Ave; 123 Howland Ave|||||scan|
+6393|745 x 6.7 (12.3)|7|4|345 Spadina Ave; 347 Spadina Ave; 341 Spadina Ave; 339 Spadina Ave; 343 Spadina Ave|||Hao's Bistro (restaurant); Mashion Bakery (bakery); Cha Tra Mue (cafe); Spadina Clinic (clinic)|SANG'S GREAT FOOD (eating or drinking establishment); MASHION BAKERY (eating or drinking establishment); CHATRAMUE (eating or drinking establishment); HAO'S BISTRO (eating or drinking establishment)|scan|
+11124|104 x 7.1 (9.8)|1|0|613 Dupont St|||Cosmo Canna (cannabis)||drawings|2024-05
+7907|269 x 9.2 (17.6)|1|0|26 Castle View Ave; 323 Walmer Rd|||Violin with Ana (music_school)||scan|
+73|278 x 8.3 (13.3)|2|0|393 Manning Ave; 395 Manning Ave|||||scan|
+1922|394 x 9.3 (12.0)|4|2|503 College St; 499A College St; 499 College St; 293A Palmerston Ave; 505 College St|||Bar Raval (bar); Dai Lo (restaurant); LoPan Bar (bar)|BAR RAVAL (eating or drinking establishment); DAILO RESTAURANT (eating or drinking establishment); CASA RUBIA (eating or drinking establishment)|scan|
+4828|211 x 9.4 (17.1)|2|0|4 Washington Ave; 2 Washington Ave|||||scan|
+2649|181 x 10.2 (21.6)|2|0|759 Palmerston Ave; 761 Palmerston Ave|||||scan|
+6158|427 x 9.8 (16.2)|4|2|112 Baldwin St; 110 Baldwin St; 106 Baldwin St; 108 Baldwin St|||||scan|
+5765|1954 x 13.3 (0) + 324 x 18.0 (0) + 261 x 15.0 (0) + 212 x 15.4 (0)|1|0|45 Brunswick Ave||Kensington Gardens North|||scan|
+5994|114 x 9.3 (12.2)|1|0|94 Oxford St; 98 Oxford St|||||scan|2009-10
+2520|291 x 7.6 (13.1)|4|1|729 Manning Ave; 727 Manning Ave; 733 Manning Ave; 731 Manning Ave|||||scan|
+1816|293 x 9.8 (13.5)|2|0|440 Markham St; 438 Markham St|||||scan|
+1796|307 x 9.9 (12.5)|4|1|738 Bathurst St; 746 Bathurst St; 744 Bathurst St; 740 Bathurst St; 742 Bathurst St|||Niagara College Canada (school)||scan|
+4487|520 x 5.8 (8.5)|3|0|228 Christie St; 226 Christie St; 230 Christie St; 47 Yarmouth Rd|||Fine Artisanal Wines and Food (wine)|ROSALU SNACKBAR (take-out or retail food establishment); FINE ARTISANAL WINES AND FOOD (eating or drinking establishment)|scan|
+5005|212 x 8.6 (14.0)|2|0|46 Brunswick Ave; 44 Brunswick Ave|||||scan|
+5665|642 x 16.0 (21.2) + 326 x 19.5 (21.0)|1|0|121 St Joseph St; 121A St Joseph St|||unnamed (information); unnamed (parking_booth)||scan|
+1825|191 x 7.8 (17.1)|2|1|193 Clinton St; 195 Clinton St|||||scan|
+5428|233 x 9.4 (17.6)|2|0|12 Washington Ave; 10 Washington Ave|||||scan|
+9314|219 x 7.6 (11.9)|2|1|411 Brunswick Ave; 413 Brunswick Ave|||||scan|
+8239|627 x 61.3 (80.6) + 71 x 72.5 (73.9)|1|0|30 Hillsboro Ave|||||scan|
+7768|129 x 7.0 (14.3)|1|0|275 Spadina Rd|||Gow Hastings Architects (architect)||scan|
+1919|499 x 13.1 (25.2)|1|1|491 College St|||The Palmerston Pharmacy & HomeCare (pharmacy); LCBO (alcohol)||scan|
+7473|240 x 8.6 (13.9)|2|0|47 Rathnelly Ave; 214 Cottingham St; 216 Cottingham St|||||scan|
+10747|575 x 13.1 (20.7) + 127 x 13.4 (22.0)|2|3|504 Bloor St W; 506 Bloor St W; 508 Bloor St W|||unnamed (vacant); Hot Docs Ted Rogers Cinema (cinema)|HOT DOCS (entertainment place of assembly)|scan|
+165|227 x 9.7 (12.7)|2|0|455 Euclid Ave; 457 Euclid Ave|||||scan|
+8629|466 x 17.6 (30.2)|1|0|151 St George St|||||scan|
+5879|217 x 8.1 (11.9)|2|2|14 Nassau St; 12 Nassau St|||||scan|
+682|74 x 13.4 (20.3)|2|0|714 Bathurst St; 712 Bathurst St|||||scan|
+10772|515 x 10.3 (18.8)|6|0|79 Lowther Ave; 83 Lowther Ave; 83A Lowther Ave; 79A Lowther Ave; 81A Lowther Ave; 81 Lowther Ave; 77R Lowther Ave|||||scan|
+10569|263 x 8.8 (15.3)|1|0|94 Prince Arthur Ave|||Alpha Delta Phi (fraternity)||scan|
+4786|193 x 8.4 (13.6)|2|0|63 Charles St W; 65 Charles St W|||||scan|
+1400|203 x 8.9 (11.9)|2|1|238 Markham St; 240 Markham St|||||scan|
+9818|973 x 9.6 (30.5) + 316 x 8.2 (17.8)|1|0|330 Walmer Rd|||||scan|
+7254|153 x 8.0 (11.1)|2|2|123 Cottingham St; 125 Cottingham St|||||scan|
+10282|201 x 9.2 (12.3)|1|1|111 Yorkville Ave; 113 Yorkville Ave|||La Casa del Habano (tobacco); Alan Klinkhoff Gallery (art); M. Clara's Alteration (tailor)|TRILLIUM AESTHETICS (personal services settings)|scan|
+2801|155 x 9.2 (12.8)|2|0|867 Manning Ave; 869 Manning Ave|||||scan|
+1767|154 x 9.6 (17.9)|1|1|515 Palmerston Blvd|||||scan|
+5145|155 x 8.3 (13.1)|2|1|314 Robert St; 316 Robert St|||||scan|
+238|205 x 9.5 (16.3)|1|1|404 Palmerston Blvd|||||scan|2025-09
+5494|794 x 27.9 (0) + 744 x 20.4 (0) + 370 x 11.7 (0) + 76 x 31.1 (0) + 70 x 27.9 (0)|1|0|66 Harbord St; 633 Spadina Ave; 631 Spadina Ave; 56 Harbord St; 60 Harbord St; 651 Spadina Ave|||Second Cup (cafe); Booster Juice (fast_food); Grad Room (restaurant)|BOOSTER JUICE STORE 668 (take-out or retail food establishment)|drawings|
+5595|157 x 9.4 (17.9)|3|2|44 Borden St|||||scan|
+4005|1892 x 14.3 (49.6) + 1263 x 16.1 (20.7) + 322 x 8.0 (20.0) + 129 x 6.2 (14.6) + 45 x 17.0 (19.1)|1|0|1130A Bathurst St|||||scan|2017-12
+8929|175 x 9.4 (23.1)|1|2|146 Madison Ave|||||scan|
+5470|308 x 9.5 (15.2) + 45 x 11.6 (13.3)|1|0|65 St George St|||University of Toronto - St. George Campus (information)||scan|
+10272|405 x 7.8 (11.3)|4|4|83 Yorkville Ave; 79 Yorkville Ave; 81 Yorkville Ave||||KOKO SHARE BAR (eating or drinking establishment)|scan|
+4586|150 x 8.0 (10.2)|1|1|43 Pendrith St|||||scan|2009-03
+6186|267 x 8.9 (12.7)|1|0|216 Beverley St|||Centre For Inquiry Ontario (arts_centre)||scan|
+10296|57 x 11.2 (12.8)|2|2|874 Yonge St||||POPPADUM (eating or drinking establishment)|scan|
+5463|1300 x 12.6 (0) + 990 x 16.1 (0) + 900 x 17.4 (0) + 432 x 20.0 (0) + 398 x 16.3 (0) + 92 x 11.7 (0) + 73 x 8.0 (0) + 67 x 8.0 (0)|1|0|78 Queen's Park|||Terima Coffee + Pantry Bar (cafe); University of Toronto Bookstore (books); Bora Laskin Law Library (library)||drawings|
+8887|189 x 10.5 (22.7)|1|0|158 Madison Ave|||||scan|
+7925|213 x 7.8 (21.7)|3|1|40 Dartnell Ave; 42 Dartnell Ave; 44 Dartnell Ave|||||scan|
+6055|690 x 5.1 (14.4) + 93 x 6.1 (11.7) + 69 x 5.6 (11.9)|6|0|224 Augusta Ave; 222 Augusta Ave; 228 Augusta Ave; 220 Augusta Ave; 230 Augusta Ave; 67 Nassau St; 226 Augusta Ave; 218 Augusta Ave|||Eative (fast_food); Daniel Safety Workwear Ltd. (workwear); Harry David LTD (workwear); Eative Film Cafe (restaurant); Ronnie's Local 069 (bar); Poetry Jazz Cafe (bar)|CASA LUNA TACOS (take-out or retail food establishment); FILM CAFE (eating or drinking establishment); SHONEY'S USED CLOTHING (second-hand shop)|scan|
+5853|265 x 9.2 (11.8)|2|0|14 Oxford St; 12 Oxford St; 18 Oxford St; 16 Oxford St; 20 Oxford St|||||scan|
+8768|243 x 8.8 (11.9)|4|1|142 Dupont St; 140 Dupont St; 138A Dupont St; 136 Dupont St; 136A Dupont St; 138 Dupont St; 142A Dupont St; 140A Dupont St|||||scan|
+9275|235 x 12.2 (23.1)|1|0|158 Albany Ave|||||scan|
+2639|183 x 8.3 (11.2)|2|0|529 Dupont St; 527 Dupont St|||||scan|
+9172|402 x 7.4 (10.8)|4|0|202 Howland Ave; 204 Howland Ave; 206 Howland Ave; 208 Howland Ave|||||scan|
+8417|159 x 8.6 (13.3)|2|2|110 Macpherson Ave; 108 Macpherson Ave|||||scan|
+8862|200 x 8.2 (13.8)|1|0|49 Madison Ave|||||scan|
+10496|249 x 9.2 (12.6)|2|0|19 Admiral Rd; 17 Admiral Rd|||||scan|
+10495|237 x 8.4 (14.2)|1|0|59 Admiral Rd|||||scan|
+4902|312 x 9.4 (14.9)|2|1|556 Spadina Cres; 558 Spadina Cres|||||scan|
+8788|230 x 9.5 (13.9)|2|0|97 Bedford Rd; 99 Bedford Rd|||||scan|
+10421|229 x 10.2 (20.0)|3|0|42 Bernard Ave; 40 Bernard Ave|||||scan|
+7490|227 x 6.3 (10.9)|2|0|382 Davenport Rd; 384 Davenport Rd|||||scan|
+2486|1324 x 5.0 (9.5)|1|0|555 Dupont St|||Leal Rental Centre (doityourself)||scan|
+7006|96 x 12.3 (14.9) + 99 x 10.5 (15.5)|1|1|4 Isabella St; 639 Yonge St; 2 Isabella St|||O Bong (restaurant); unnamed (information); Ghost Notes (rehearsal_studio)|DARVISH RESTAURANT (eating or drinking establishment)|scan|
+10504|290 x 10.5 (13.4)|2|1|571 Huron St; 573 Huron St|||||scan|
+217|211 x 9.3 (21.0)|1|1|455 Palmerston Blvd|||||scan|
+9221|263 x 7.3 (11.5)|3|1|857 Bathurst St; 859 Bathurst St; 859 1/2 Bathurst St|||||scan|
+8351|199 x 8.6 (16.5)|2|0|89 Hazelton Ave; 87 Hazelton Ave|||||scan|
+10166|167 x 8.4 (12.7)|2|1|111 Roxborough St W; 109 Roxborough St W|||||scan|
+2525|282 x 7.5 (13.2)|3|0|884 Bathurst St; 886 Bathurst St; 888 Bathurst St|||||scan|
+5366|966 x 8.6 (16.7) + 383 x 13.5 (13.5)|5|1|750 Yonge St; 752 Yonge St; 754 Yonge St; 750A Yonge St; 752A Yonge St; 756 Yonge St; 758 Yonge St|||Jongro Korean BBQ & Buffet (restaurant); unnamed (vacant); BSW (hairdresser_supply); Rolltation (restaurant); Hype Tattoo Studio (tattoo); Pamper Valley (massage); nc salon+ (hairdresser); Flow Tatto (tattoo)|FLOW TATTOO (personal services settings); ROLLTATION 758 (eating or drinking establishment); JONGRO (eating or drinking establishment)|scan|
+5520|135 x 10.5 (12.7)|1|0|602 Spadina Ave|||||scan|
+5685|1395 x 54.8 (107.5) + 265 x 90.9 (102.1) + 200 x 64.4 (68.9) + 130 x 93.3 (104.2) + 131 x 90.9 (99.1) + 109 x 72.4 (107.5) + 28 x 64.2 (68.9)|2|0|55 Charles St W; 1108 Bay St; 1110 Bay St; 1104 Bay St; 1100 Bay St; 1106 Bay St; 1102 Bay St; 57 Charles St W|||Subway (fast_food); Aroma Espresso Bar (cafe); Dollar/Thrifty (car_rental); Shoe Therapy Quality Shoe Repair (shoe_repair); imPerfect Fresh Eats (fast_food); Ralph’s Barber Shop (hairdresser)|RALPH'S BARBER SHOP (personal services settings); SUBWAY (eating or drinking establishment); AROMA ESPRESSO BAR (eating or drinking establishment); IMPERFECT FRESH EATS (eating or drinking establishment)|scan|
+9089|119 x 10.9 (18.7)|1|0|149 Admiral Rd|||||scan|
+5766|2252 x 15.4 (0) + 300 x 19.6 (0) + 169 x 17.1 (0) + 164 x 17.2 (0)|1|0|25 Brunswick Ave||Kensington Gardens South|||scan|
+5862|238 x 8.1 (15.3)|2|2|37 Oxford St; 37A Oxford St; 35 Oxford St|||||scan|
+447|158 x 9.1 (12.2)|1|0|464 Palmerston Blvd|||||scan|
+9987|178 x 8.9 (21.7)|1|1|14 Glen Edyth Dr|||||scan|
+8228|926 x 67.3 (80.3) + 229 x 73.5 (76.2)|1|1|80 Bloor St W|||Roots (clothes); GoodLife Fitness (fitness_centre); ILSC Campus (educational_institution)||scan|
+10578|305 x 10.7 (18.9)|2|1|29 Madison Ave; 31 Madison Ave|||||scan|
+6205|243 x 10.4 (16.9)|1|0|34 Ross St|||||scan|
+2790|158 x 7.7 (21.1)|2|1|553 Clinton St; 551 Clinton St|||||scan|
+182|221 x 9.6 (13.8)|2|0|660 Euclid Ave; 658 Euclid Ave|||||scan|
+5140|157 x 7.9 (12.0)|2|2|229 Brunswick Ave; 231 Brunswick Ave|||||scan|
+8249|445 x 8.2 (17.1)|8|1|104 1/2 Scollard St; 96 Scollard St; 102 Scollard St; 98 Scollard St; 94A Scollard St; 104 Scollard St; 100 Scollard St; 94 Scollard St|||||scan|
+8596|1074 x 67.6 (85.5)|1|0|250 Davenport Rd|||||scan|
+10025|262 x 10.9 (15.2)|8|1||541 Davenport Rd||||scan|
+10320|687 x 81.1 (91.0) + 551 x 86.1 (90.0) + 153 x 65.7 (89.1) + 243 x 35.3 (89.5) + 403 x 17.9 (64.3) + 427 x 16.6 (91.1) + 83 x 81.7 (83.5) + 84 x 76.8 (81.4) + 85 x 68.8 (81.7) + 78 x 70.0 (73.8) + 81 x 66.7 (71.0) + 78 x 62.0 (68.1)|2|0|163 Cumberland St; 175 Cumberland St; 150 Bloor St W; 161 Cumberland St|||Louis Vuitton (clothes); unnamed (vacant); Tiffany & Company (jewelry); The Coffee (cafe); unnamed (clothes); Herzig Eye Institute (doctors)|THE COFFEE 150 BLOOR STREET (eating or drinking establishment)|scan|
+8315|227 x 9.6 (20.1)|2|1|91 Roxborough St W; 89 Roxborough St W|||||scan|
+7454|251 x 6.0 (9.9)|1|0|75 Ardwold Gt|||||scan|
+2724|166 x 9.3 (16.8)|2|1|26 Follis Ave; 24 Follis Ave|||||scan|
+10233|277 x 9.2 (12.4)|2|1|49 Hazelton Ave; 51 Hazelton Ave|||||scan|
+253|202 x 8.7 (13.3)|2|0|360 Markham St; 362 Markham St|||||scan|
+8857|202 x 7.8 (18.2)|1|0|116 Madison Ave|||||scan|
+7563|200 x 7.7 (13.0)|1|0|8 Glen Edyth Dr|||||scan|
+10218|179 x 14.5 (23.2)|1|0|26 Mc Alpine St; 110 Davenport Rd|||||scan|
+4795|938 x 32.1 (41.6)|1|0|215 Huron St|||||scan|
+5097|171 x 8.0 (13.2)|2|0|174 Robert St; 176 Robert St|||||scan|
+8967|160 x 14.1 (20.4)|1|0|112 Bernard Ave; 612A Huron St|||||scan|
+8821|216 x 10.9 (21.3)|2|0|310 St George St; 308 St George St|||||scan|
+462|153 x 8.5 (13.8)|2|1|481 Manning Ave; 483 Manning Ave|||||scan|
+2726|166 x 8.4 (11.4)|2|0|34 Yarmouth Rd; 36 Yarmouth Rd|||||scan|
+2622|189 x 7.9 (11.8)|2|0|704 Euclid Ave; 706 Euclid Ave|||||scan|
+6211|234 x 8.5 (12.7)|2|0|187 College St; 185 College St|||Fat Bastard Burrito (fast_food); Dear Saigon (restaurant)|DEAR SAIGON (eating or drinking establishment)|scan|
+5828|357 x 6.5 (11.3)|4|2|32 Lippincott St; 34 Lippincott St; 28 Lippincott St; 30 Lippincott St|||||scan|
+4909|298 x 6.3 (10.7)|4|1|127 Robert St; 125 Robert St; 123 Robert St|||||scan|
+6229|211 x 7.7 (16.1)|2|0|74 Henry St; 76 Henry St|||||scan|
+4350|129 x 10.7 (20.5)|2|1|31 Vermont Ave; 29 Vermont Ave|||||scan|
+10259|247 x 11.7 (0)|1|2||55A Avenue Rd||||drawings|
+5486|793 x 19.5 (25.3) + 341 x 19.0 (27.9) + 164 x 14.2 (25.8) + 85 x 14.4 (23.0)|1|0|224 College St; 230 College St|||Bikechain (bicycle)|ACACIA CAFE (eating or drinking establishment)|scan|
+8732|266 x 9.3 (21.7)|2|1|112 Bedford Rd; 110 Bedford Rd|||||scan|
+10613|152 x 9.5 (20.7)|1|0|171 Lowther Ave|||||scan|
+9428|168 x 9.9 (15.6)|1|0|179 Lowther Ave; 48 Dalton Rd; 46A Dalton Rd; 46B Dalton Rd|||||scan|
+377|176 x 8.5 (12.2)|1|0|386 Palmerston Blvd|||||scan|
+4933|268 x 7.6 (13.6)|3|1|95 Lippincott St; 93 Lippincott St; 91 Lippincott St|||||scan|
+5524|1338 x 16.2 (26.8) + 56 x 17.9 (27.8)|1|0|630 Spadina Ave||Knox Presbyterian Church|Knox Presbyterian Church (place_of_worship)||scan|
+8671|313 x 9.8 (14.5)|2|0|504 Huron St; 502 Huron St|||||scan|
+4916|287 x 9.5 (14.2)|3|0|681 Bathurst St; 679 Bathurst St; 219 Harbord St; 203 Harbord St; 207 Harbord St; 207A Harbord St; 209 Harbord St; 215 Harbord St|||Stop 'N Go (convenience); Krispy Kreme (fast_food); La Diperie (restaurant); Comrades (hairdresser)|LA DIPERIE (take-out or retail food establishment); KRISPY KREME DOUGHNUTS (take-out or retail food establishment); STOP N GO (take-out or retail food establishment); COMRADES (personal services settings); VAPE49 (vapour product retailer)|scan|
+11262|422 x 3.1 (4.3)|11|0|62 Croft St|||||drawings|2026-10
+463|153 x 9.8 (15.8)|1|0|535 Markham St|||||scan|
+4866|598 x 7.0 (11.7)|1|0||630 Spadina Ave||||scan|
+5706|182 x 16.5 (34.9)|2|2|694 Yonge St; 694A Yonge St; 692A Yonge St; 692 Yonge St|||H&R Block (tax_advisor)|99 GRILL (eating or drinking establishment)|scan|
+5504|857 x 13.2 (18.5)|1|0|455 Spadina Ave; 455A Spadina Ave; 457 Spadina Ave; 459 Spadina Ave; 264 College St; 254 College St; 256 College St; 258A College St; 260 College St; 258 College St; 258B College St|||unnamed (vacant); Tim Hortons (cafe); Scotiabank (atm); Smoke's Poutinerie (fast_food); Jerk King (restaurant); unnamed (information)|TIM HORTONS #3124 (eating or drinking establishment); JERK KING (eating or drinking establishment); SMOKE'S POUTINERIE (eating or drinking establishment)|scan|
+2504|414 x 7.6 (18.3)|6|1|735 Markham St; 731 Markham St; 727 Markham St; 733 Markham St; 729 Markham St; 725 Markham St|||||scan|
+4416|95 x 8.2 (11.6) + 114 x 4.2 (11.2)|1|1|662 Bloor St W|||Bloor Fruit Market (supermarket)|BLOOR FRUIT MARKET (take-out or retail food establishment)|scan|
+9204|276 x 9.9 (22.8)|2|0|46 Howland Ave; 44 Howland Ave|||||scan|
+9362|192 x 10.3 (16.5)|1|1|19 Kendal Ave; 17 Kendal Ave|||||scan|
+5099|170 x 9.3 (21.4)|1|1|55 Brunswick Ave|||||scan|
+2751|163 x 8.0 (16.9)|2|1|792 Palmerston Ave; 790 Palmerston Ave|||||scan|
+7119|400 x 4.7 (0)|1|1|856 Church St; 876 Church St; 821 Yonge St; 819A Yonge St; 819 Yonge St; 823 Yonge St|||Beauté d’Amour Nails Studio (beauty); Downtown Dental Clinic (dentist)||drawings|
+214|212 x 7.6 (11.4)|2|1|612 Bathurst St; 614 Bathurst St|||||scan|
+8333|214 x 9.1 (18.5)|2|0|107 Macpherson Ave; 109 Macpherson Ave|||||scan|
+996|157 x 8.1 (16.1)|2|0|445 Montrose Ave; 447 Montrose Ave|||||scan|
+10028|134 x 12.4 (16.3)|2|2||231 Walmer Rd||||scan|
+10303|668 x 11.9 (13.7)|2|1|25 Yorkville Ave; 23 Yorkville Ave; 21 Yorkville Ave|||||scan|
+5908|186 x 11.1 (13.2)|3|1|30C Oxford St; 30B Oxford St; 30A Oxford St|||||scan|
+10410|204 x 10.5 (16.1)|2|0|9 Bernard Ave; 7 Bernard Ave|||||scan|
+8599|906 x 16.3 (22.6)|1|0|225 St George St||Leisure World Nursing Home|St. George Care Community (social_facility)||scan|
+10215|427 x 42.1 (51.1) + 100 x 48.2 (51.1)|1|0|18 Davenport Rd||Mcmurrich Place|||scan|
+1769|250 x 9.0 (19.8)|2|0|496 Markham St; 498 Markham St|||||scan|
+10729|300 x 10.0 (24.9)|2|0|21 Howland Ave; 23 Howland Ave|||||scan|
+10331|216 x 9.1 (13.4)|1|0|5 Prince Arthur Ave; 9 Prince Arthur Ave|||Dewar Communications (company); k2 Pure Solutions (company)||scan|
+7711|152 x 8.6 (21.4)|1|0|144 Boulton Dr|||||scan|
+4888|358 x 8.3 (11.8)|4|2|22 Borden St; 18 Borden St; 16 Borden St; 20 Borden St; 11 Croft St|||||scan|
+6188|264 x 10.2 (18.4)|2|0|22 Cecil St; 20 Cecil St|||||scan|
+2653|180 x 9.8 (16.2)|2|2|26 Barton Ave; 24 Barton Ave|||||scan|
+9150|737 x 9.8 (17.5)|1|0|50 Walmer Rd|||||scan|
+5074|184 x 8.5 (11.5)|3|1|609 Bathurst St; 607 Bathurst St|||||scan|
+10484|213 x 9.5 (12.4)|2|0|9 Admiral Rd; 11 Admiral Rd|||||scan|
+5822|383 x 9.4 (13.0)|4|2|23 Oxford St; 19 Oxford St; 21 Oxford St; 25 Oxford St|||||scan|
+2098|774 x 23.9 (0) + 332 x 18.3 (0) + 210 x 26.7 (0) + 50 x 3.9 (0)|1|1|308 Palmerston Ave; 507 College St|||Structube (furniture)||scan|
+8319|222 x 8.9 (16.2)|3|1|83 Pears Ave; 87 Pears Ave; 85 Pears Ave|||||scan|
+5669|1352 x 42.9 (68.0)|1|0|60 Wellesley St W; 60A Wellesley St W; 62 Wellesley St W|||John Tory Headquarters (campaign_office)||scan|
+10197|160 x 9.2 (13.2)|1|0|152 Davenport Rd; 154 Davenport Rd|||||scan|
+11343|83 x 16.5 (16.5)|1|1|178 Davenport Rd|||||drawings|
+3256|191 x 7.7 (10.8)|2|1|222 Christie St; 224 Christie St|||||scan|
+8962|161 x 9.0 (13.0)|1|0|490 Huron St|||||scan|
+8609|669 x 10.1 (12.1) + 22 x 9.0 (9.0) + 22 x 9.0 (9.0) + 21 x 9.0 (9.0) + 20 x 9.0 (9.0)|8|2|184 Bedford Rd; 188 Bedford Rd; 178 Bedford Rd; 190 Bedford Rd; 186 Bedford Rd; 180 Bedford Rd; 182 Bedford Rd; 192 Bedford Rd|||||scan|
+5391|199 x 8.7 (22.5)|2|0|279 Brunswick Ave; 281 Brunswick Ave|||||scan|
+10796|182 x 9.8 (0)|3|1|108 Yorkville Ave; 102 Yorkville Ave|||Aburi Hana (restaurant)|MAJESTY'S PLEASURE (personal services settings); MAJESTY'S PLEASURE (eating or drinking establishment)|drawings|2019-11
+9997|631 x 6.6 (18.6)|1|0|50 Poplar Plains Rd|||The Mabin School (school)||scan|
+8352|199 x 10.1 (18.8)|2|2|49 Roxborough St W; 47 Roxborough St W; 49A Roxborough St W|||||scan|
+5778|614 x 58.4 (0) + 443 x 58.2 (0) + 228 x 62.6 (0) + 1205 x 5.2 (0) + 338 x 5.1 (0) + 105 x 3.1 (0) + 82 x 3.0 (0)|3|0|39A Charles St W; 26 St Mary St; 41A Charles St W; 23 Charles St W; 43 Charles St W; 37A Charles St W; 27 Charles St W; 41 Charles St W; 25 Charles St W; 37 Charles St W; 35 Charles St W; 39 Charles St W||St. Mary Street Parkette|Rabba (supermarket); Suzanna Dry Cleaners (dry_cleaning); Blue Claw Lobster Shack (restaurant); The Health Shoppe (health_food); Sushi Umi (restaurant); Okonomi House (restaurant)|RABBA FINE FOODS (take-out or retail food establishment); OKONOMI HOUSE RESTAURANT (eating or drinking establishment); VIET HUT EXPRESS - CHARLES (eating or drinking establishment); SUSHI UMI (eating or drinking establishment)|scan|
+8283|264 x 11.2 (20.2)|3|0|39 Roxborough St W; 41 Roxborough St W|||||scan|
+8231|863 x 49.4 (59.6)|1|0|1200 Bay St; 66 Bloor St W|||unnamed (vacant); Flight Centre (travel_agency); Sandwich Box (fast_food)|PI CO. (eating or drinking establishment)|scan|
+4336|237 x 8.4 (10.5)|2|0|1032 Bathurst St; 1034 Bathurst St|||||scan|
+224|208 x 7.5 (17.6)|2|2|347 Grace St; 349 Grace St|||||scan|
+5607|261 x 7.6 (9.5)|2|2|102 Ulster St; 104 Ulster St|||||scan|
+5698|874 x 88.0 (118.3) + 151 x 114.0 (118.3)|1|0|1 St Thomas St|||||scan|
+2786|158 x 12.9 (20.8)|2|1|794 Palmerston Ave; 796 Palmerston Ave|||||scan|
+2785|158 x 10.0 (15.3)|2|0|32 Palmerston Gdns; 30 Palmerston Gdns|||||scan|
+10627|197 x 8.1 (10.5)|2|1|11 Wells St; 9 Wells St|||||scan|
+8775|240 x 4.8 (9.1)|1|0||178 Dupont St||Circle K (convenience); Tim Hortons (cafe)||scan|
+5579|293 x 8.6 (15.1)|2|0|38 Brunswick Ave; 40 Brunswick Ave|||||scan|
+4868|569 x 7.1 (13.0)|7|0|92 Major St; 98 Major St; 102 Major St; 94 Major St; 104 Major St; 100 Major St; 96 Major St|||||scan|
+10762|201 x 9.2 (11.2) + 81 x 8.9 (11.3)|3|0|1091 Bathurst St; 1089 Bathurst St; 1093 Bathurst St|||Detroit Pizzeria (restaurant); La Parete Gallery (art); Rapido (restaurant)|DETROIT PIZZERIA (eating or drinking establishment); RAPIDO (eating or drinking establishment)|scan|
+5989|527 x 6.3 (11.7)|6|1|451 Bathurst St; 455 Bathurst St; 453 Bathurst St; 449 Bathurst St; 457 Bathurst St; 447 Bathurst St|||||scan|
+10586|959 x 12.8 (19.9)|1|1|41 Spadina Rd; 45 Spadina Rd|||||scan|
+8634|455 x 10.5 (19.2)|1|1|359 Davenport Rd; 361 Davenport Rd|||||scan|
+11342|198 x 9.0 (9.0)|1|0|129 Hazelton Ave|||||drawings|
+9299|223 x 8.2 (11.7)|2|0|25 Howland Ave; 27 Howland Ave|||||scan|
+10699|206 x 8.8 (31.5)|2|0|147 Howland Ave; 145 Howland Ave|||||scan|
+11307|401 x 31.9 (31.9) + 178 x 34.9 (34.9) + 110 x 4.9 (4.9)|2|2|342 Davenport Rd; 346 Davenport Rd|||||drawings|2021-07
+5721|275 x 152.8 (0) + 234 x 161.5 (0) + 157 x 152.8 (0) + 464 x 17.1 (0) + 50 x 152.8 (0) + 46 x 145.8 (0) + 350 x 17.1 (0) + 251 x 5.3 (0) + 51 x 6.4 (0)|5|3|15 St Nicholas St; 17 St Nicholas St; 19 St Nicholas St; 7 St Joseph St; 3 St Joseph St; 1 St Joseph St; 5 St Joseph St|||Five Condominiums (condos); Lao Lao Bar (restaurant); unnamed (artwork)|BAR VOLO (eating or drinking establishment); LAO LAO BAR (eating or drinking establishment)|drawings|2015-05
+9449|162 x 10.8 (21.8)|1|1|92 Albany Ave|||||scan|
+10751|263 x 10.0 (12.2)|4|4|524 Bloor St W; 526 Bloor St W; 520 Bloor St W|||Tim Hortons (cafe); The Fry (restaurant); The Jerk King (fast_food); Tonkatsu (restaurant)|TIM HORTONS (take-out or retail food establishment); MR TONKATSU (eating or drinking establishment); THE FRY (eating or drinking establishment)|scan|
+308|192 x 7.5 (11.0)|2|2|667 Euclid Ave; 665 Euclid Ave|||||scan|
+7508|220 x 10.3 (16.0)|2|1|276 Avenue Rd; 278 Avenue Rd|||||scan|
+10828|559 x 29.1 (0) + 311 x 34.1 (0) + 419 x 9.7 (0) + 110 x 25.0 (0) + 67 x 25.0 (0)|3|1|92 Yorkville Ave; 98 Yorkville Ave; 100 Yorkville Ave|||Balenciaga (clothes); La Boutique Noire (clothes)||scan|
+6219|223 x 7.8 (11.4)|2|1|20 Ross St; 22 Ross St|||||scan|
+9992|218 x 10.2 (14.2)|2|0|16 Cottingham Rd; 14 Cottingham Rd|||||scan|
+9573|125 x 11.2 (22.1)|1|0|69 Walmer Rd|||||scan|
+2556|234 x 6.5 (10.6)|2|0|1086 Bathurst St; 1088 Bathurst St|||Annex Orthodontics and Periodontics (dentist)||scan|
+5514|1506 x 7.7 (21.1)|13|0|71 Robert St; 73 Robert St; 75 Robert St; 77 Robert St; 67 Robert St; 69 Robert St; 79 Robert St; 81 Robert St; 53 Robert St; 55 Robert St; 57 Robert St; 59 Robert St; 61 Robert St; 63 Robert St; 65 Robert St|||||scan|
+346|183 x 9.3 (11.5)|2|1|599 Markham St; 601 Markham St|||||scan|
+6011|851 x 7.1 (12.5)|8|0|51 Oxford St; 59 Oxford St; 49 Oxford St; 47 Oxford St; 63 Oxford St; 45 Oxford St; 55 Oxford St; 53 Oxford St; 57 Oxford St||Sonya Parkette|||scan|
+10793|654 x 17.6 (0) + 377 x 14.8 (0) + 277 x 12.0 (0) + 155 x 20.7 (0)|1|0|200 Madison Ave; 420 Macpherson Ave; 428 Macpherson Ave|||||drawings|
+6164|358 x 6.7 (13.0)|4|1|88 Baldwin St; 86 Baldwin St; 90 Baldwin St; 84 Baldwin St|||||scan|
+1917|120 x 7.3 (12.8)|1|1|289 Markham St|||||scan|2002-09
+5601|514 x 6.1 (15.0)|2|3|499 Bathurst St; 430 College St; 430 1/2 College St||||OCCHIOLINO PASTIFICIO (eating or drinking establishment); ISTANBUL SHAWARMA (eating or drinking establishment)|scan|
+7475|240 x 5.6 (15.2)|2|0|378 Davenport Rd; 376 Davenport Rd|||||scan|
+10279|120 x 10.1 (12.7)|2|2|120 Cumberland St|||Amani Hair, Skin Care (beauty)|SALON DANIEL AND SPA YORKVILLE (personal services settings); SUSHI INN JAPANESE RESTAURANT (eating or drinking establishment)|scan|
+6370|228 x 8.2 (13.0)|2|0|183 College St; 181 College St|||Lala Spicy Lab (restaurant); St. George Dental (dentist)|LALA SPICY LAB DOWNTOWN (eating or drinking establishment)|scan|
+5009|211 x 8.2 (12.7)|2|0|71 Borden St; 73 Borden St|||||scan|
+8622|530 x 26.3 (35.9)|1|0|277 St George St|||||scan|
+9149|822 x 11.5 (15.7)|12|0|7 Annex Lane; 17 Annex Lane; 8B Spadina Rd; 5 Annex Lane; 19 Annex Lane; 8A Spadina Rd; 13 Annex Lane; 15 Annex Lane; 11 Annex Lane; 21 Annex Lane; 9 Annex Lane; 23 Annex Lane|||||scan|
+8245|496 x 10.6 (12.4)|6|1|123 Davenport Rd; 127 Davenport Rd; 119 Davenport Rd; 125 Davenport Rd; 121 Davenport Rd; 117 Davenport Rd|||||scan|
+8347|202 x 9.6 (14.2)|2|0|120 Hazelton Ave; 122 Hazelton Ave|||||scan|
+6384|226 x 8.8 (21.9)|2|0|76 Baldwin St; 78 Baldwin St|||||scan|2026-02
+8936|171 x 8.6 (20.6)|1|0|163 Spadina Rd|||||scan|
+6149|564 x 11.1 (17.0)|1|0|211 College St|||||scan|
+8289|255 x 7.5 (19.6)|1|2|128 Roxborough St W|||||scan|
+4989|220 x 7.6 (12.0)|3|1|68 Major St; 66 Major St|||||scan|
+1748|503 x 10.7 (14.8)|1|3|677 Bloor St W; 679 Bloor St W|||Chatime (cafe); Basecamp Climbing (sports_centre)|CHATIME (eating or drinking establishment)|scan|
+10069|656 x 5.7 (12.8) + 163 x 3.6 (6.1)|1|0|315 Albany Ave|||||scan|
+11082|571 x 3.2 (4.4)|7|0|417R Brunswick Ave|||||drawings|
+4354|170 x 8.3 (11.1)|2|1|30 Follis Ave; 28 Follis Ave|||||scan|
+10609|203 x 12.2 (21.3)|2|1|340 Brunswick Ave; 342 Brunswick Ave|||||scan|
+5111|165 x 9.1 (16.6)|2|0|276 Major St; 274 Major St|||||scan|
+131|242 x 8.4 (14.8)|2|1|440 Euclid Ave; 438 Euclid Ave|||||scan|
+122|244 x 8.5 (14.1)|1|0||118R Clinton St||||scan|
+9387|181 x 10.7 (21.0)|1|0|94 Kendal Ave|||||scan|

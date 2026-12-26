@@ -1,0 +1,218 @@
+id|pieces: footprint_m2 x average_height_m (max_height_m, 0=unknown)|property_lots_covered|other_buildings_touching|addresses|nearest_address_if_none|place_name|mapped_businesses|licences
+5323|189 x 8.9 (12.5)|1|0|113 Chaplin Cres||||
+13574|3025 x 13.0 (23.2) + 57 x 0.5 (4.1)|1|0|120 Davisville Ave; 155 Millwood Rd||Isabel and Arthur Meighen Manor|Isabel and Arthur Meighen Manor (social_facility)|
+4944|1374 x 31.2 (46.3)|1|0|3 Chaplin Cres; 1900 Yonge St||Davisville Station|unnamed (atm); Gateway Newsstands (convenience); unnamed (bicycle_repair_station); Davisville (station); unnamed (parcel_locker)|GATEWAY NEWSTANDS (take-out or retail food establishment)
+1377|214 x 9.5 (11.3)|2|2|106A Banff Rd; 106 Banff Rd||||
+8786|685 x 15.9 (22.2)|1|0|4 Latimer Ave; 558 Eglinton Ave W; 556 Eglinton Ave W; 560 Eglinton Ave W|||Tuscany Cleaners (dry_cleaning); Old School Barber (hairdresser)|TUSCANY CLEANERS (laundry premises)
+5174|172 x 8.2 (10.0)|1|0|78 Colin Ave||||
+2707|1315 x 10.9 (18.2) + 1075 x 11.0 (18.8) + 99 x 10.7 (18.8) + 46 x 15.6 (18.8) + 46 x 15.4 (18.2)|1|0|65 Broadway Ave; 55 Broadway Ave; 67 Broadway Ave; 65R Broadway Ave||||
+7632|258 x 6.9 (10.4)|2|0|1227 Avenue Rd; 1225 Avenue Rd||||
+7111|149 x 10.6 (20.5)|2|1|102 Orchard View Blvd; 104 Orchard View Blvd||||
+10335|181 x 8.5 (12.5)|1|0|20 Glengrove Ave W||||
+4383|650 x 41.0 (53.7) + 98 x 45.8 (48.9)|1|0|17 Lascelles Blvd||||
+12811|459 x 7.3 (13.7)|1|0|725 Mount Pleasant Rd; 733 Mount Pleasant Rd||||
+1051|152 x 8.0 (18.9)|1|0|5 St Hilda's Ave||||
+2466|143 x 10.6 (0)|1|1|43 Cardiff Rd||||
+6106|166 x 7.8 (16.7)|1|1|1 Ansley St||||
+13672|59 x 15.8 (0)|1|1||26 Millwood Rd|||
+10218|214 x 8.6 (17.8)|1|0|116 Alexandra Blvd||||
+3101|295 x 107.0 (0) + 208 x 101.0 (0)|3|1|18 Erskine Ave||||
+6943|238 x 8.4 (17.6)|2|0|126 St Clements Ave; 128 St Clements Ave||||
+5198|1227 x 10.4 (16.2)|2|1|2038 Yonge St; 2036 Yonge St; 2040 Yonge St; 2010 Yonge St; 2032 Yonge St; 2034 Yonge St; 2026 Yonge St; 2030 Yonge St; 2028 Yonge St|||The Study Academy (prep_school); Echo Sushi (restaurant); Pinky Nails (beauty); Aroma Waxing Clinic (beauty); Chabad Lubavitch on the East Side (community_centre); Kumon (prep_school); SAGE (estate_agent); Madame Saigon (restaurant); Sud Group (company); Kohai Life (social_facility)|PINKY NAILS & SPA (personal services settings); AROMA WAXING CLINIC (personal services settings); ABYSSINIA YYZ INC (eating or drinking establishment); THE MEDLEY (eating or drinking establishment); ECHO SUSHI (eating or drinking establishment)
+3206|201 x 7.9 (11.8)|1|0|735 Avenue Rd||||
+11412|181 x 7.5 (10.4)|2|0|14 Tilson Rd; 16 Tilson Rd||||
+3215|196 x 7.8 (11.5)|2|0|731 Avenue Rd||||
+5595|303 x 7.1 (11.5)|1|0|231 Dunvegan Rd; 229 Dunvegan Rd||||
+3155|254 x 7.1 (13.6)|1|0|483 Oriole Pkwy; 485 Oriole Pkwy||||
+6931|289 x 7.4 (12.7)|2|0|167 Castlefield Ave; 169 Castlefield Ave||||
+12786|280 x 104.4 (0) + 145 x 23.0 (0)|2|3|163 Eglinton Ave E; 161 Eglinton Ave E; 165 Eglinton Ave E|||Fit Factory Fitness (fitness_centre); Tooth Fairy Dental on Eglinton (dentist)|
+10178|183 x 8.8 (17.6)|1|0|162 Glencairn Ave||||
+10281|156 x 8.2 (11.9)|1|0|33 Lytton Blvd||||
+6046|183 x 9.3 (22.6)|1|0|36 Alexandra Blvd||||
+2354|139 x 15.7 (21.8)|1|0||248A Broadway Ave|||
+11393|217 x 8.8 (10.9)|2|0|362 Davisville Ave; 360 Davisville Ave||||
+908|271 x 8.5 (17.9)|1|0|98 Blythwood Rd||||
+3219|193 x 10.4 (20.8)|1|0|44 Oxton Ave; 42 Oxton Ave||||
+12932|177 x 8.2 (17.3)|2|0|557 Soudan Ave; 559 Soudan Ave||||
+3134|304 x 7.0 (11.3)|1|0|470A Oriole Pkwy; 470B Oriole Pkwy; 470 Oriole Pkwy||||
+2718|1075 x 12.5 (18.0)|1|0|141R Erskine Ave; 120 Broadway Ave||||
+3860|245 x 8.0 (11.0)|1|0|223 Dunvegan Rd||||
+1015|172 x 9.5 (16.8)|1|0|24 Strathgowan Ave; 26 Strathgowan Ave||||
+12704|714 x 13.8 (17.8)|1|0|164 Merton St|||Yonge/Merton (cafe)|
+3856|248 x 5.6 (9.2)|2|0|978 Avenue Rd; 976 Avenue Rd||||
+2545|746 x 18.1 (25.1) + 239 x 17.3 (25.1)|1|0|460 Eglinton Ave E||||
+3202|202 x 8.9 (17.5)|1|0|877 Avenue Rd||||
+6154|156 x 8.7 (17.2)|1|0|27 Alexandra Blvd||||
+5978|249 x 6.2 (10.8)|1|0|22 Lytton Blvd||||
+2501|708 x 48.1 (65.0) + 129 x 56.3 (60.7) + 49 x 53.4 (58.3)|1|0|322 Eglinton Ave E||||
+7633|258 x 6.5 (11.2)|1|0|1222 Avenue Rd; 1224 Avenue Rd||||
+3792|367 x 7.7 (11.6)|1|0|421 Eglinton Ave W||||
+10260|1432 x 12.2 (28.4) + 67 x 18.2 (28.4)|1|0|35 Lytton Blvd||Eglinton St. Georges United Church|Covenant Baptist Church (place_of_worship)|
+2716|507 x 115.8 (0) + 412 x 109.8 (0) + 385 x 115.8 (0) + 346 x 109.8 (0) + 792 x 17.6 (0) + 86 x 12.6 (0)|1|0|197 Redpath Ave; 195 Redpath Ave; 95 Broadway Ave; 193 Redpath Ave; 191 Redpath Ave; 97 Broadway Ave; 99 Broadway Ave; 107 Broadway Ave||||
+8070|114 x 11.2 (18.8)|1|0|494 Briar Hill Ave||||
+2499|7417 x 15.0 (0) + 2010 x 15.7 (0)|2|0|851 Mount Pleasant Rd||Northern Secondary School|unnamed (grit_bin); Northern Secondary School (school)|
+2701|408 x 110.4 (0) + 308 x 103.8 (0) + 578 x 20.0 (0) + 345 x 19.7 (0) + 695 x 7.2 (0) + 275 x 8.2 (0)|3|2|30 Roehampton Ave||||
+9637|172 x 10.1 (17.7)|2|0|126A Castlefield Ave; 126B Castlefield Ave||||
+10328|173 x 8.2 (11.7)|2|0|39 Glengrove Ave W||||
+1572|128 x 12.3 (25.6)|1|0|244 Sheldrake Blvd||||
+3262|172 x 8.0 (11.8)|1|1|40 Colin Ave||||
+10180|234 x 8.6 (11.7)|1|0|204 Glencairn Ave||||
+3291|165 x 9.9 (16.4)|1|0|457 Oriole Pkwy||||
+12703|742 x 10.3 (16.2)|1|0|180 Merton St||||
+3850|250 x 8.3 (16.3)|1|0|169 Dunvegan Rd||||
+9729|169 x 10.0 (19.3)|2|0|63 Castlefield Ave||||
+11758|926 x 9.5 (18.1)|1|0|20 Glebe Rd E||Glebe Road United Church|Special Monents Childcare Centre (childcare); The Study Academy (school); Glebe Road United Church (place_of_worship)|
+7052|162 x 7.7 (12.6)|2|0|9 Birdsall Ave; 11 Birdsall Ave||||
+10213|265 x 8.9 (14.4)|1|0|125 Alexandra Blvd||||
+7601|334 x 7.4 (12.2)|1|1|1068A Avenue Rd; 1068 Avenue Rd; 1070 Avenue Rd; 1070A Avenue Rd||||
+4997|606 x 16.6 (44.4) + 96 x 20.3 (30.8)|1|3|491 Eglinton Ave W; 497 Eglinton Ave W; 483 Eglinton Ave W; 495 Eglinton Ave W|||Pharmasave (pharmacy); Toronto Head & Neck Clinic (clinic); ActiveCare (physiotherapist)|FOREST HILL PHARMACY (take-out or retail food establishment)
+13000|481 x 98.5 (0)|2|1||7 Soudan Ave|||
+5385|650 x 10.0 (16.0)|1|0|111 Oriole Pkwy||||
+1444|164 x 8.6 (12.2)|2|0|149 Sherwood Ave; 147 Sherwood Ave||||
+3154|255 x 7.8 (14.7)|1|1|489 Oriole Pkwy; 487 Oriole Pkwy||||
+3957|204 x 7.6 (10.1)|1|0|928 Avenue Rd||||
+12790|685 x 9.6 (19.1)|1|1|191 Eglinton Ave E|||Flowers of the World (florist); Dental Office Dr. Mirjana Janjos (dentist); Osuuspankki Finnish Credit Union Limited (bank); All Year Taxation (tax_advisor); Fit Factory Private Training (fitness_centre)|SALON SERVICES BY MIRIAM (personal services settings)
+12830|74 x 5.5 (8.3)|1|0|323 Eglinton Ave E|||Dr. Eric Sande Periodontics & Implant Dentistry (dentist)|
+2060|197 x 9.5 (17.3)|2|0|68 Sherwood Ave; 70 Sherwood Ave||||
+13644|443 x 4.3 (9.2)|1|1|115 Merton St; 117 Merton St|||Absolute Endurance Training and Therapy (sports_centre)|
+10240|249 x 8.0 (11.8)|1|0|112 Lytton Blvd||||
+5222|191 x 9.0 (23.3)|1|1|34 Colin Ave||||
+6946|235 x 6.7 (9.4)|2|0|143 St Clements Ave; 141 St Clements Ave||||
+5970|281 x 7.0 (12.0)|1|0|44 Lytton Blvd||||
+6687|161 x 8.7 (16.5)|1|0|170 Glencairn Ave||||
+9603|266 x 7.6 (19.5)|5|0|1177 Avenue Rd; 370 Briar Hill Ave; 1175 Avenue Rd; 1171 Avenue Rd; 1173 Avenue Rd; 372 Briar Hill Ave||Briar Hill Parkette||
+918|239 x 7.7 (20.0)|1|0|5 Glengowan Rd||||
+12761|374 x 13.3 (35.2)|2|2|51 Eglinton Ave E; 49 Eglinton Ave E|||Fox and Firkin (pub)|HARVEY'S SWISS CHALET ROTISSERIE & GRILL (eating or drinking establishment); FOX & FIRKIN (eating or drinking establishment)
+2266|86 x 14.3 (22.9)|1|0|13 Georgian Crt||||
+6958|214 x 9.9 (17.3)|1|0|90 Cortleigh Blvd||||
+5984|231 x 6.8 (11.1)|2|2|90 Glencairn Ave; 88 Glencairn Ave||||
+12798|295 x 4.7 (8.6)|2|0|719 Mount Pleasant Rd; 717 Mount Pleasant Rd||||HOANG THY NAILS (personal services settings); ECO CLEANERS (laundry premises)
+2750|1362 x 7.6 (0)|9|1|2295 Yonge St; 2313 Yonge St; 2309 Yonge St; 2293 Yonge St; 2305 Yonge St; 2313A Yonge St; 2289 Yonge St; 2315 Yonge St; 2291 Yonge St; 2295A Yonge St; 2299 Yonge St; 2311 Yonge St; 2301 Yonge St|||Post-Nup Pub (pub); Pizza Pizza (fast_food); Galleria K-Food Express (supermarket); Rolltation (fast_food); jusil Convenience (convenience); BMV Books (books); KW Living (estate_agent); unnamed (Removery); Stag Shop (erotic); Chloe’s Nails (beauty); L.A. Tan (beauty); Diana Beauty Spa (beauty); Function Bar (bar); Crispy Union (fast_food)|TOP JUSIL CONVENIENCE (take-out or retail food establishment); BBMC (personal services settings); PLANET NAILS (personal services settings); PARAMOUNT LEBANESE KITCHEN (eating or drinking establishment); MAD RADISH (eating or drinking establishment); KUPFERT & KIM (eating or drinking establishment); DUKE OF KENT (eating or drinking establishment); PIZZA PIZZA (eating or drinking establishment); ROLLTATION (eating or drinking establishment)
+2405|456 x 11.0 (0)|4|0|42B Elvina Gdns; 42A Elvina Gdns; 44A Elvina Gdns; 44B Elvina Gdns||||
+957|202 x 9.8 (16.0)|1|0|48 Strathgowan Ave; 50 Strathgowan Ave||||
+3873|236 x 8.3 (12.1)|1|0|253 Forest Hill Rd||||
+2708|561 x 36.1 (49.2) + 499 x 37.1 (49.2) + 502 x 28.2 (49.2) + 51 x 40.6 (42.4) + 51 x 40.7 (42.6)|1|0|100 Roehampton Ave||||
+10521|372 x 11.6 (0)|6|0|243B Lytton Blvd; 241 Lytton Blvd; 1240 Avenue Rd; 245 Lytton Blvd; 245B Lytton Blvd; 243A Lytton Blvd; 1238 Avenue Rd||||
+3868|238 x 7.7 (13.9)|2|0|224 Dunvegan Rd||||
+10364|185 x 7.8 (20.3)|1|0|6 Ansley St||||
+7598|886 x 6.2 (10.4)|6|0|462 Eglinton Ave W; 454 Eglinton Ave W; 466 Eglinton Ave W; 10 Castle Knock Rd; 460 Eglinton Ave W; 454A Eglinton Ave W; 444 Eglinton Ave W; 456 Eglinton Ave W; 450 Eglinton Ave W; 458 Eglinton Ave W; 448 Eglinton Ave W; 8 Castle Knock Rd|||Starbucks (cafe); Honey (clothes); The Bagel House (fast_food); My Greek Table (restaurant); Josephson Opticians (optician); Eglinton Way Dentistry (dentist); HB Face (beauty)|THE BAGEL HOUSE EXPRESS (take-out or retail food establishment); HALEY BOGAERT FACE (personal services settings); STARBUCKS COFFEE 4226 (eating or drinking establishment)
+3187|214 x 7.7 (11.6)|1|0|739 Avenue Rd||||
+7630|261 x 8.7 (25.2)|2|0|205 Lytton Blvd||||
+9908|246 x 10.8 (15.1)|4|0|53A Burnaby Blvd; 51B Burnaby Blvd; 51A Burnaby Blvd; 53B Burnaby Blvd||||
+7617|274 x 6.8 (10.6)|2|0|1214 Avenue Rd; 1216 Avenue Rd||||
+2715|630 x 45.6 (54.2) + 120 x 50.9 (53.3)|1|0|177 Redpath Ave||||
+3871|236 x 8.4 (18.5)|2|0|1 Hillholm Rd||||
+13300|114 x 10.7 (18.0)|1|1|73 Manor Rd E||||
+9814|623 x 12.8 (16.1)|2|0|390 Duplex Ave; 400 Duplex Ave||||
+12702|758 x 23.4 (30.4)|1|0|305 Balliol St|||The Claremont (social_facility)|
+10283|172 x 7.6 (10.7)|1|1|142 Albertus Ave||||
+10327|154 x 8.0 (17.0)|1|0|31 Alexandra Blvd||||
+10587|173 x 7.6 (11.9)|2|0|471 Soudan Ave; 475 Soudan Ave||||
+2439|194 x 8.4 (10.2)|1|0|169 Banff Rd||||
+13583|313 x 5.0 (8.5)|2|0|1919A Yonge St; 1921 Yonge St; 1923 Yonge St; 1925 Yonge St||||PIZZA PIZZA #26 (eating or drinking establishment)
+2590|118 x 11.9 (24.6)|1|1|160 Sheldrake Blvd||||
+5151|184 x 7.6 (13.0)|1|0|291 Oriole Pkwy||||
+5966|305 x 6.9 (12.8)|1|0|811 Duplex Ave; 809 Duplex Ave||||
+7071|157 x 9.8 (15.3)|1|0|105 Lytton Blvd||||
+5358|6017 x 0.3 (13.7) + 689 x 0.8 (13.7)|2|0|25 Chaplin Cres||||
+11769|331 x 9.1 (16.6)|2|0|522 Mount Pleasant Rd||||
+3843|254 x 5.8 (8.8)|2|0|972 Avenue Rd; 974 Avenue Rd||||
+4433|251 x 8.4 (11.9)|2|0|88 Gormley Ave; 86 Gormley Ave||||
+3260|172 x 8.2 (12.0)|1|0|74 Highbourne Rd||||
+11938|119 x 11.1 (19.2)|1|0|39 Belsize Dr||||
+5547|267 x 8.5 (13.8)|1|0|147 Dunvegan Rd||||
+5288|286 x 6.3 (19.5)|1|0|243 Forest Hill Rd||||
+12744|436 x 19.1 (0)|1|2|2239 Yonge St|||Bellair Laser Clinic (clinic)|
+2709|1020 x 35.2 (51.7)|1|0|150 Roehampton Ave||||
+4992|266 x 6.9 (9.4) + 95 x 7.2 (9.8)|1|1|533 1/2 Eglinton Ave W; 533 Eglinton Ave W; 535 Eglinton Ave W|||Ashford Cleaners (dry_cleaning)|ASHFORD CLEANERS (laundry premises)
+3841|255 x 8.1 (10.4)|2|1|617 Eglinton Ave W; 615 Eglinton Ave W||||
+4105|160 x 10.1 (11.9)|2|2|776 Avenue Rd; 774 Avenue Rd||||
+1386|201 x 10.4 (16.2)|2|0|1093 Mount Pleasant Rd; 1095 Mount Pleasant Rd||||
+3826|272 x 8.5 (13.9)|1|0|249 Dunvegan Rd||||
+6077|173 x 11.5 (21.2)|1|0|18 Glengrove Ave W||||
+10237|155 x 9.8 (17.5)|1|0|136 Glencairn Ave||||
+5039|293 x 8.7 (15.9)|1|0|459 Oriole Pkwy; 461 Oriole Pkwy||||
+6598|347 x 8.9 (13.4)|3|1|1316 Avenue Rd; 6 Strathallan Blvd; 4 Strathallan Blvd||||
+6006|211 x 8.1 (14.3)|1|0|148 Lytton Blvd||||
+12791|478 x 10.0 (16.1)|1|0|107 Redpath Ave||||
+12738|752 x 49.2 (0)|10|0|99 Davisville Ave||||
+5599|226 x 9.9 (13.5)|1|0|250 Forest Hill Rd||||
+5177|196 x 8.4 (10.0)|1|0|92 Colin Ave||||
+6157|155 x 7.7 (11.7)|1|0|80 Glencairn Ave||||
+2493|164 x 7.6 (10.5)|1|0|309 Broadway Ave||||
+1298|871 x 17.9 (25.7)|1|0|412 Eglinton Ave E||||
+10518|154 x 8.2 (11.4)|1|0|226 Lytton Blvd||||
+12711|290 x 8.7 (16.6)|1|1|228 Balliol St; 226 Balliol St||||
+2675|1915 x 8.0 (0)|9|0|2539 Yonge St; 2537 Yonge St; 2549 Yonge St; 2539A Yonge St; 2529 Yonge St; 2543 Yonge St; 2545 Yonge St; 2553 Yonge St; 2531 Yonge St; 2533 Yonge St; 2555 Yonge St; 2557 Yonge St; 1 Sherwood Ave; 2549A Yonge St; 2533A Yonge St; 2541 Yonge St; 2551 Yonge St; 2547 Yonge St|||Melani - Modern Greek (restaurant); Walking On A Cloud (shoes); Art of Smile Dentistry (dentist); Impact Kitchen (restaurant); Louie’s Classico Pizza (restaurant); Coco Market (health_food); Blue Diamond Jewellers (jewelry); Touch Massage Bar (massage); Park Cycle - Spin Studio (fitness_centre); Healthy Planet (health_food)|GREENHOUSE JUICE COMPANY (take-out or retail food establishment); MIAMI FADES UPTOWN (personal services settings); ALI BABA (eating or drinking establishment); LOUIE'S CLASSIC PIZZA (eating or drinking establishment); MELANI (eating or drinking establishment); BLUE DIAMOND JEWELLERS (second-hand shop)
+4501|169 x 7.7 (10.7)|2|0|11 Duggan Ave; 9 Duggan Ave||||
+13628|389 x 6.8 (8.8)|2|1|232 Merton St; 230A Merton St; 234 Merton St; 230 Merton St|||Chacho's (restaurant); Sketchley Cleaners (vacant); Merton Nails (vacant)|MERTON NAILS (personal services settings); CHACHO'S (eating or drinking establishment)
+1149|97 x 13.7 (19.5)|1|1|12 Blythwood Rd||||
+2333|218 x 7.9 (12.7)|1|1|189 Banff Rd||||
+2727|1284 x 44.0 (72.9)|1|1|216 Eglinton Ave E; 214 Eglinton Ave E; 212 Eglinton Ave E|||Razi Pharmacy (pharmacy); Razi Wellness Walk-In Clinic (clinic)|
+3131|311 x 7.0 (11.0)|2|0|14 College View Ave; 12 College View Ave||||
+6949|233 x 8.2 (12.6)|2|0|25 Craighurst Ave; 27 Craighurst Ave||||
+2004|663 x 38.3 (57.4) + 515 x 45.5 (57.4) + 55 x 50.7 (57.4)|1|0|55 Erskine Ave||||
+7081|156 x 8.3 (14.6)|2|0|55 Edith Dr; 57 Edith Dr||||
+7610|284 x 6.3 (11.5)|1|0|1172 Avenue Rd; 1174 Avenue Rd||||
+2695|168 x 11.6 (13.9)|3|0|260 Redpath Ave; 264 Redpath Ave; 262 Redpath Ave||||
+7156|139 x 11.6 (18.3)|2|0|41 Henning Ave; 39 Henning Ave||||
+2047|223 x 7.9 (16.1)|1|0|181 Sheldrake Blvd||||
+12151|71 x 5.3 (10.0)|1|1|111 Redpath Ave|||Listro Chiropractic & Massage Therapy (alternative)|
+1307|580 x 21.3 (28.3)|1|0|490 Eglinton Ave E||||
+2039|244 x 7.6 (19.1)|2|0|94 Keewatin Ave; 96 Keewatin Ave||||
+11761|590 x 39.8 (50.6) + 152 x 46.4 (49.5) + 157 x 15.6 (50.4)|1|0|78 Holly St||||NEW IMAGE CAR SPA (public garage)
+6170|153 x 7.8 (12.3)|1|0|39 Alexandra Blvd||||
+3142|287 x 8.8 (16.2)|1|0|869 Avenue Rd||||
+5384|295 x 9.0 (13.2)|1|0|87 Oriole Pkwy; 40 Kilbarry Rd||||
+3218|193 x 7.9 (10.7)|1|0|93 Chaplin Cres; 93A Chaplin Cres||||
+6714|148 x 4.2 (13.4)|1|0|200 Lytton Blvd||Lytton Park, North Toronto Lawn Bowling & Croquet Club||
+12740|1632 x 5.8 (0)|1|1|744 Mount Pleasant Rd; 752 Mount Pleasant Rd; 756 Mount Pleasant Rd; 750 Mount Pleasant Rd; 746 Mount Pleasant Rd; 748 Mount Pleasant Rd; 758A Mount Pleasant Rd; 758 Mount Pleasant Rd; 754 Mount Pleasant Rd|||Tzatziki (fast_food); unnamed (vacant); Carnation Nails Spa & Hair (hairdresser); Metric Fitness (sports_centre); Leva Sleep (bed); Pawland (pet); Smoke Show BBQ & Brew (restaurant)|KIM'S HAIR SALON (personal services settings); CARNATION NAIL SPA & HAIR (personal services settings); PIZZA NOVA (eating or drinking establishment); SMOKESHOW BBQ & BREW (eating or drinking establishment)
+1299|822 x 26.3 (37.3)|1|0|440 Eglinton Ave E||||
+10341|259 x 7.1 (9.8)|1|0|28 Alexandra Blvd||||
+1319|315 x 6.4 (8.4)|5|0|935 Mount Pleasant Rd; 927 Mount Pleasant Rd; 933 Mount Pleasant Rd; 929 Mount Pleasant Rd; 931 Mount Pleasant Rd|||Broadway Cleaners & Custom Tailors (dry_cleaning); Attitudes in Hair (hairdresser); hi fi fo fum (hifi); L’Amour Cafe and Pastry (cafe); ViViDerma Cosmetic Clinic (beauty)|ATTITUDES IN HAIR (personal services settings); BROADWAY CLEANERS & ALTERATIONS (laundry premises)
+10211|227 x 7.4 (11.4)|1|0|143 Alexandra Blvd||||
+2758|442 x 7.3 (9.7) + 131 x 6.6 (14.0)|3|0|2561 Yonge St; 2559 Yonge St; 2563 Yonge St; 2561A Yonge St|||The Clinica (beauty); Becker's (convenience); MDDirect (clinic)|BEST SEASON (take-out or retail food establishment)
+13298|113 x 12.5 (22.9)|1|1|45 Cuthbert Cres||||
+10242|178 x 8.9 (16.0)|1|0|121 Lytton Blvd||||
+6072|175 x 11.6 (22.5)|1|0|24 Glengrove Ave W||||
+2699|1466 x 8.2 (19.4)|1|0|14 Broadway Ave||St. Monica Catholic School|St. Monica Catholic School (school)|
+6964|202 x 7.9 (11.8)|2|0|651 Duplex Ave; 58 Albertus Ave||||
+11815|196 x 10.8 (21.5)|2|0|46 Manor Rd E; 44 Manor Rd E||||
+9611|208 x 8.0 (10.6)|1|0|17 Hillhurst Blvd||||
+13642|904 x 24.9 (34.7) + 92 x 30.2 (33.5) + 175 x 10.5 (32.3)|1|0|71 Merton St||Janet Mcgee Manor|unnamed (parking_exit)|
+13581|1750 x 11.3 (15.6) + 484 x 6.1 (11.9) + 136 x 15.8 (28.7) + 336 x 5.3 (12.9) + 49 x 10.5 (13.3)|1|0||50 Davisville Ave|||
+6662|180 x 8.1 (16.6)|1|0|268 Lytton Blvd||||
+5242|166 x 7.8 (14.9)|1|0|78 Highbourne Rd||||
+2007|972 x 11.4 (19.8)|1|0|65 Keewatin Ave||||
+11770|321 x 9.0 (14.8)|3|0|57 Belsize Dr; 55 Belsize Dr; 53 Belsize Dr; 61 Belsize Dr||||
+7116|148 x 13.0 (23.0)|2|0|410 Duplex Ave; 412 Duplex Ave||||
+2667|173 x 8.6 (10.8)|2|2|30 Keewatin Ave; 28 Keewatin Ave||||
+12756|1005 x 26.3 (63.9) + 316 x 51.0 (63.9) + 83 x 56.9 (61.7) + 42 x 48.2 (63.9)|1|0|20 Holly St; 40 Soudan Ave|||Monster Mortgage - Mortgage Broker (financial)|
+3897|228 x 7.0 (11.7)|1|0|155 Dunvegan Rd||||
+2612|158 x 7.5 (18.5)|1|0|129 Blythwood Rd||||
+12941|151 x 9.8 (18.9)|2|0|414 Hillsdale Ave E; 412 Hillsdale Ave E||||
+1360|229 x 11.5 (24.6)|6|0|250 Broadway Ave; 252 Broadway Ave||||
+5356|163 x 8.4 (14.6)|2|1|65 Imperial St||||
+11963|113 x 10.7 (16.7)|1|1|9 Glebe Rd E||||
+12785|288 x 28.9 (0)|3|3||181 Eglinton Ave E||Recreo Rehab (physiotherapist)|
+5282|156 x 10.3 (22.9)|1|0|277 Chaplin Cres||||
+2062|191 x 7.7 (10.9)|2|0|70 Keewatin Ave; 72 Keewatin Ave||||
+929|219 x 7.7 (11.1)|2|0|1172 Mount Pleasant Rd; 1170 Mount Pleasant Rd||||
+10280|240 x 7.4 (13.2)|1|0|19 Lytton Blvd||||
+13229|167 x 7.9 (16.1)|2|0|182 Belsize Dr; 184 Belsize Dr||||
+5954|605 x 10.4 (0)|1|0|25 Berwick Ave||||
+7660|222 x 7.7 (15.0)|1|0|61 Burnaby Blvd; 59 Burnaby Blvd||||
+11782|233 x 6.7 (10.4)|2|0|16 De-Savery Cres; 14 De-Savery Cres|||Manor Montessori (DeSavery) (kindergarten)|
+4426|262 x 7.4 (16.4)|2|0|10 Gormley Ave; 8 Gormley Ave||||
+7749|158 x 11.2 (19.4)|1|0|442 Briar Hill Ave||||
+3168|246 x 7.5 (13.9)|1|0|33 Eastbourne Ave||||
+2376|121 x 10.8 (20.8)|1|1|216 Erskine Ave||||
+7067|158 x 7.6 (14.2)|2|0|137 Castlefield Ave; 139 Castlefield Ave||||
+5596|218 x 9.0 (17.0)|1|0|235 Dunvegan Rd||||
+4005|190 x 8.1 (12.4)|2|0|5 Hillholm Rd||||
+6175|152 x 10.6 (15.4)|1|0|10 Lytton Blvd; 2 Lytton Blvd||Snider Parkette||
+1999|1352 x 29.0 (43.5)|1|0|200 Roehampton Ave||||
+10509|248 x 9.9 (0)|1|0|83 Glengrove Ave W||||
+7616|276 x 7.5 (11.1)|1|1|1178 Avenue Rd; 1176 Avenue Rd||||
+9993|200 x 7.7 (17.0)|1|0|8 Strathallan Blvd||||
+7037|167 x 7.6 (16.4)|2|0|149 Roselawn Ave; 147 Roselawn Ave||||
