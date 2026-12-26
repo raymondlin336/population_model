@@ -121,6 +121,19 @@ Same 1.5 km circle, same code and same instructions to the AI, nothing tuned. 6,
 | Main use, average of four types | 80% (83% before the record rules changed) | 74% (69% with the old labels) | at most 5 points lower: missed |
 | Main use, plain share right | 97% | 89% (79% with the old labels) | not deciding |
 
+- Only 24% of the AI's 108,671 jobs here are inside that plan area. The rest, such as the hospitals and Bay Street offices, has no recent count
+- Looked for more City job counts (December 26, 2026). The 2025 survey is only open for plan areas, and no other plan area is inside the circle. The Downtown Plan is only 29% inside. The last open counts by neighbourhood are from 2011
+- Rough check with 2011 counts, raised 23% for citywide growth (`ai/fetch_jobs.py`, rule in `ai/Rules.md`). Not a test:
+
+| Neighbourhood | AI | 2011 count | Raised to 2025 |
+|---|---|---|---|
+| Annex | 24,905 | 25,719 | 31,701 |
+| University | 23,688 | 10,967 | 13,518 |
+| Yonge-Eglinton | 12,308 | 11,746 | 14,478 |
+| Mount Pleasant West | 12,534 | 13,311 | 16,407 |
+
+- The University row shows how weak this is: the City's own 2025 count for the smaller campus plan area is 22,890, so the 2011 count is not comparable there
+- The AI has 92% to 94% of homes lived in for a typical large building. In areas of mostly large buildings the 2021 census had 80% to 86%, during COVID. Check again with the 2026 census
 - It recognised the university: 20,546 institution jobs against 17,960. Offices are too high (4,571 against 2,360) and shops, services and community too low (616 against 2,520)
 - The old labels were unfair to joined houses: more than 4 homes in a joined row counted as an apartment building. Fixed after grading, see the rules below
 - The record rules changed after this test, see below. That moved Yonge-Eglinton from 83% to 80%, so the gap is now 6 points. Still a miss

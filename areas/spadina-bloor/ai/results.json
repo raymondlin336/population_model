@@ -180,8 +180,27 @@
    "office": 2360,
    "shops": 2520,
    "institution": 17960
-  }
+  },
+  "whole circle": 108671
  },
+ "jobs rough": [
+  {
+   "name": "University",
+   "inside": 1.0,
+   "est": 23688,
+   "2011": 10967,
+   "scaled": 13518,
+   "in plan area": 20127
+  },
+  {
+   "name": "Annex",
+   "inside": 0.96,
+   "est": 24905,
+   "2011": 25719,
+   "scaled": 31701,
+   "in plan area": 0
+  }
+ ],
  "unfinished": {
   "n": 9,
   "homes": 1902.0,

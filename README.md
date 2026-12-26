@@ -61,7 +61,7 @@ Drag to move, scroll to zoom, right-drag to rotate, and click a building for det
 | Main use matches the record | 97% of 3,483 | 89% of 3,440 |
 | Main use, average of the four types | 80% | 74% |
 
-The job areas are the Yonge-Eglinton and University of Toronto plan areas.
+The job areas are the Yonge-Eglinton and University of Toronto plan areas. The first covers 99% of the AI's jobs in its circle. The second covers only 24%, so most jobs at Spadina and Bloor, including the hospitals and Bay Street offices, have no recent count to compare with.
 
 Main use, by type:
 
@@ -81,7 +81,7 @@ It does tend to know when it is unsure. Main use was right for over 99% of high-
 - **Apartments at Spadina and Bloor are the weakest spot:** only 131 of 302 were labelled as apartments.
 - **It guesses too few homes:** too low in 141 of 187 counted buildings, and in 115 of 163.
 - **Its "likely" ranges are too narrow.** They were meant to hold the true number of homes 80% of the time, and held the counted number about 65% of the time in both places.
-- **Kinds of jobs can be far off even when the total is close.** At Spadina and Bloor it found 616 jobs in shops, services and community against 2,520.
+- **Kinds of jobs can be far off even when the total is close.** Offices were 21% low at Yonge and Eglinton. At Spadina and Bloor it found 616 jobs in shops, services and community against 2,520.
 - **It called some occupied buildings unfinished,** such as 105 Eglinton Ave E, a registered condo since 2017.
 - **Extra clues did not pass.** Street photos and Overture business listings were each tried, and each missed the pass mark written beforehand.
 - **The 2021 version,** the only fair check against a census so far, came out 5% high on homes and 14% high on people.

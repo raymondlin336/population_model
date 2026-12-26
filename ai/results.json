@@ -180,8 +180,27 @@
    "office": 20530,
    "shops": 8220,
    "institution": 3080
-  }
+  },
+  "whole circle": 29256
  },
+ "jobs rough": [
+  {
+   "name": "Yonge-Eglinton",
+   "inside": 1.0,
+   "est": 12308,
+   "2011": 11746,
+   "scaled": 14478,
+   "in plan area": 12308
+  },
+  {
+   "name": "Mount Pleasant West",
+   "inside": 1.0,
+   "est": 12534,
+   "2011": 13311,
+   "scaled": 16407,
+   "in plan area": 12534
+  }
+ ],
  "unfinished": {
   "n": 12,
   "homes": 4383.0,

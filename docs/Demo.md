@@ -21,6 +21,8 @@ A clickable 3D map of the 1.5 km around Yonge and Eglinton, Toronto, as of Decem
 - Main use: matches the record in 97% of 3,483 buildings. Most are houses, which are easy. Apartments 81%, business or mixed 76%, institutions 62%
 - Homes in one building: typically 17% off, and too low in 141 of 187
 - Its likely range held the counted number in 123 of 187 (66%). It was meant to be 80%, so the ranges are too narrow
+- People and jobs cannot be checked for one building, and each building says so. Shared living, such as student rooms and care beds, is explained where it shows up. If the AI calls a building unfinished but a record suggests it is in use, that is shown too
+- The City's job count covers 99% of the AI's jobs in this circle
 - Homes in houses are assumed from the permit's house type, not counted. They are shown that way and are not in these scores
 - Two new towers were left out of the homes check because their records describe other buildings. With them in: 189 buildings, 4% low in total, still 17% off in a typical building
 - Confidence means something: over 99% right when high, 91% when medium, 71% when low
