@@ -14,12 +14,14 @@ A clickable 3D map of the 1.5 km around Yonge and Eglinton, Toronto, as of Decem
 | | AI | Real | Gap |
 |---|---|---|---|
 | Jobs, Yonge-Eglinton plan area | 28,840 | 31,950 (2025) | 10% low |
-| Homes, 187 buildings with a count | 22,898 | 25,121 | 9% low |
+| Homes, 187 buildings with a count | 22,898 | 25,148 | 9% low |
 
 - About 7% of the plan area's floor space is outside the circle, so part of the jobs gap is just missing buildings. Offices are the weak spot: 21% low
 - Homes and people for whole areas cannot be graded until the 2026 census (counts start February 10, 2027). The 2021 version was 5% high on homes and 14% high on people
 - Main use: matches the record in 97% of 3,483 buildings. Most are houses, which are easy. Apartments 81%, business or mixed 76%, institutions 62%
 - Homes in one building: typically 17% off, and too low in 141 of 187
+- Its likely range held the counted number in 123 of 187 (66%). It was meant to be 80%, so the ranges are too narrow
+- Homes in houses are assumed from the permit's house type, not counted. They are shown that way and are not in these scores
 - Two new towers were left out of the homes check because their records describe other buildings. With them in: 189 buildings, 4% low in total, still 17% off in a typical building
 - Confidence means something: over 99% right when high, 91% when medium, 71% when low
 - For 6,584 simple house-sized buildings the reason is one of nine sentences we wrote; the AI only picks which one. The demo says so

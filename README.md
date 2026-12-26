@@ -55,7 +55,7 @@ Drag to move, scroll to zoom, right-drag to rotate, and click a building for det
 | | Yonge and Eglinton | Spadina and Bloor |
 |---|---|---|
 | Jobs in the plan area, against the City's 2025 survey | 28,840 against 31,950: **10% low** | 25,748 against 22,890: **12% high** |
-| Homes, in buildings with a count | 22,898 against 25,121: **9% low** (187 buildings) | 13,668 against 15,071: **9% low** (163 buildings) |
+| Homes, in buildings with a count | 22,898 against 25,148: **9% low** (187 buildings) | 13,668 against 15,221: **10.2% low** (163 buildings) |
 | Homes in one building, typical miss | 17% | 30% |
 | Same, using floor area / 90 m² | 31% | 50% |
 | Main use matches the record | 97% of 3,483 | 89% of 3,440 |
@@ -76,10 +76,11 @@ It does tend to know when it is unsure. Main use was right for over 99% of high-
 
 ### What it got wrong
 
-- **The second neighbourhood missed the pass marks set in advance.** Homes met the 10% mark. Jobs did not, and main use fell too far behind Yonge and Eglinton.
+- **The second neighbourhood missed the pass marks set in advance.** Jobs were 12% off against a 10% mark, and main use fell too far behind Yonge and Eglinton. Homes met the mark at first (9.3%), then just missed it (10.2%) after a better rule for choosing between sources that disagree.
 - **97% flatters it.** Most of the checked buildings are houses, which are easy. That is why the average of the four types is shown too.
 - **Apartments at Spadina and Bloor are the weakest spot:** only 131 of 302 were labelled as apartments.
-- **It guesses too few homes:** too low in 141 of 187 counted buildings, and in 113 of 163.
+- **It guesses too few homes:** too low in 141 of 187 counted buildings, and in 115 of 163.
+- **Its "likely" ranges are too narrow.** They were meant to hold the true number of homes 80% of the time, and held the counted number about 65% of the time in both places.
 - **Kinds of jobs can be far off even when the total is close.** At Spadina and Bloor it found 616 jobs in shops, services and community against 2,520.
 - **It called some occupied buildings unfinished,** such as 105 Eglinton Ave E, a registered condo since 2017.
 - **Extra clues did not pass.** Street photos and Overture business listings were each tried, and each missed the pass mark written beforehand.

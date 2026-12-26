@@ -121,23 +121,23 @@
  "counted homes": {
   "AI": {
    "n": 187,
-   "median miss": 0.1702,
+   "median miss": 0.172,
    "within 25%": 117,
    "too low": 141,
    "est total": 22898,
-   "real total": 25121
+   "real total": 25148
   },
   "floor area / 90": {
    "n": 187,
    "median miss": 0.3077,
-   "within 25%": 79,
+   "within 25%": 78,
    "too low": 164,
    "est total": 20268,
-   "real total": 25121
+   "real total": 25148
   }
  },
  "range holds": [
-  124,
+  123,
   187
  ],
  "areas": {

@@ -24,7 +24,7 @@ Written before any estimate existed. Ray picked Spadina and Bloor.
 - Bigger buildings were split into 16 sheets instead of 8, so each run had about as many rows as at Yonge-Eglinton.
 
 ## Result
-Does not hold up by these rules. Homes total met (9% low). Jobs missed (12% high). The four-group average missed (69% against 83%). All 20 runs opened only the brief and their own sheet. Details in `docs/Development.md`.
+Does not hold up by these rules. Homes total met (9% low; later 10.2% low, a narrow miss, when the rule for choosing between home counts changed). Jobs missed (12% high). The four-group average missed (69% against 83%). All 20 runs opened only the brief and their own sheet. Details in `docs/Development.md`.
 
 ## Changed after grading
 - Labels: a house is now up to 4 homes per address (was per joined building), and mixed now needs at least 20% homes and at least 20% work space (was 5% and 10%). See `ai/labels.py`. The AI's answers were not touched. Main use: 79% right before, 89% after; average of four groups 69% before, 74% after, still a miss (78% needed). Old scores are in `results-old-labels.json`.

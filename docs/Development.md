@@ -68,7 +68,7 @@ How much does the baseline know?
 | People, jobs, split between uses | 0 | 8,466 |
 
 - 4,983 buildings have nothing on record, mostly houses
-- Where two sources count homes in the same building, 13 of 18 pairs match exactly. The rest differ, sometimes a lot, so "known" is not always right
+- Where two sources count homes in the same building, 13 of 18 pairs match exactly. The rest differ, sometimes a lot, so "known" is not always right. The demo shows every count
 - A school or church in a list may only rent a room, so it counts as one vote beside the permits
 - Permits can be wrong or old. House permits on large buildings were thrown out (14), as were counts that clearly cover only part of a building (3)
 - In 8 places the record and the 3D shape describe different buildings, such as a new tower still listed as the old one. These are left out when grading homes
@@ -116,7 +116,7 @@ Same 1.5 km circle, same code and same instructions to the AI, nothing tuned. 6,
 | | Yonge-Eglinton | Spadina and Bloor | Pass mark |
 |---|---|---|---|
 | Jobs, against the City's 2025 survey | 10% low | 12% high (25,748 against 22,890, University of Toronto area) | within 10%: missed |
-| Homes, total where counted | 9% low | 9% low (13,668 against 15,071, 163 buildings) | within 10%: met |
+| Homes, total where counted | 9% low | 10.2% low (13,668 against 15,221, 163 buildings). Was 9.3% before the count rule below | within 10%: just missed |
 | Homes per building, typical miss | 17% | 30% | not deciding |
 | Main use, average of four types | 80% (83% before the record rules changed) | 74% (69% with the old labels) | at most 5 points lower: missed |
 | Main use, plain share right | 97% | 89% (79% with the old labels) | not deciding |
@@ -155,6 +155,8 @@ The AI gives shares of floor space, homes, people and jobs. These rules are ours
 	- Effect: 137 of 8,466 buildings changed at Yonge-Eglinton and 212 of 6,661 at Spadina and Bloor. The AI's answers did not change. The average fell at Yonge-Eglinton mostly because of nine new hard institutions, such as group homes and a daycare in a house
 	- The photo and Overture trials were graded on the earlier records
 	- House permits are ignored above 15 m or 1,500 m² of floor
+	- When home counts differ, the largest that leaves at least 30 m² of floor per home is used. Before, the rental registry always won. This changed 1 count at Yonge-Eglinton and 6 at Spadina and Bloor
+	- Counts over 200 m² per home in buildings over 1,500 m² are flagged as maybe covering only part of the building
 	- Home counts are ignored above 400 m² per home, and not graded below 30 m² per home or when a newer permit has over 1.2 times the homes
 - Simple house-sized buildings: under 450 m² and 13 m, no business, at most 3 addresses
 	- The AI picks one use, and one of nine reasons. We wrote the reasons

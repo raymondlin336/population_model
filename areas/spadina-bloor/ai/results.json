@@ -122,18 +122,18 @@
   "AI": {
    "n": 163,
    "median miss": 0.2963,
-   "within 25%": 69,
-   "too low": 113,
+   "within 25%": 71,
+   "too low": 115,
    "est total": 13668,
-   "real total": 15071
+   "real total": 15221
   },
   "floor area / 90": {
    "n": 163,
    "median miss": 0.5,
-   "within 25%": 37,
+   "within 25%": 38,
    "too low": 132,
    "est total": 16337,
-   "real total": 15071
+   "real total": 15221
   }
  },
  "range holds": [

@@ -133,6 +133,7 @@ for b in B:
     if not b['in']: continue
     big=b['h']>15 or b['floor']>1500; r={'id':b['id'],'address':b['addr'],'height_m':b['h'],'floor_area_m2':round(b['floor'])}; note={}
     H=[(n,s) for n,s in b['homes'] if b['floor']/n<=400] # over 400 m2 a home: the record covers only part of the building
+    H.sort(key=lambda x:(b['floor']/x[0]>=30,x[0]),reverse=True) # baseline/Rules.md: the largest count that leaves 30 m2 per home
     for n,s in b['homes']:
         note[s]=f'{n} home'+'s'*(n!=1)
         if b['floor']/n>400: drop['homes '+s]+=1; ex.append((s,n,round(b['floor']),b['h'],b['addr'][:28])); note[s]+=', too few for this building, so not used'
@@ -168,7 +169,7 @@ for b in B:
     if b.get('oldcondo') and 'condo registry' not in note: note['condo registry']=f"Registered {b['oldcondo']}, before our 2006 cutoff" if b['oldcondo']!='undated' else 'No date, so not used'
     dec=[s for s in SRC if src and s in src.split(' and ')]; r['checked']=[[SRC.index(s),1 if s in dec else 0,re.sub(r'\s+',' ',note[s])[:240]] for s in SRC if s in note]
     m=max((x for x,_ in b['m2'] if x),default=None)
-    r['shape_outdated']=bool(H and (b['floor']/H[0][0]<30 or newer[b['id']] and b.get('opennew',0)>1.2*H[0][0])); # new shape, but the list still has the old building or only one of its towers
+    r['part_count']=bool(H and b['floor']>1500 and b['floor']/H[0][0]>200); r['shape_outdated']=bool(H and (b['floor']/H[0][0]<30 or newer[b['id']] and b.get('opennew',0)>1.2*H[0][0])); # new shape, but the list still has the old building or only one of its towers
     yr=[y for g,y in b.get('pyears',[]) if use=='mixed' or g==use]; r['use_year']=(max(yr) if yr else None) if src=='building permits' else cyear.get(id(b)) if src and src.startswith('condo') else 'current list' if src and not src.startswith('new-') else max(yr,default=None)
     r['homes_year']={'condo registry':cyear.get(id(b)),'house type on permit':max(yr,default=None),'new-building permit':max(yr,default=None)}.get(ns,'current list') if ns else None
     r.update(use=use,use_source=src,homes=n,homes_source=ns,recorded_floor_m2=round(m) if m else None,permit_types=note_p.split('. House')[0],all_counts='; '.join(f'{x} {s}' for x,s in b['homes'])); out.append(r)
