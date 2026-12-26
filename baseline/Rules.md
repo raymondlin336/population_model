@@ -23,3 +23,12 @@ Written December 26, 2026, before either area was scored again. Claude chose the
 	- Then the permits
 	- Then the child care list, using the type of building it names. It only decides if nothing else does, because a centre may rent one room. "House" and "Other" say nothing
 6. **Unchanged:** house permits are ignored above 15 m or 1,500 m² of floor. Home counts are ignored above 400 m² per home. A school on the list needs over 600 m² of floor
+
+# How records become a number of homes
+Written December 26, 2026, before scoring again. Claude chose these rules. The AI's numbers play no part in them, but Claude had already seen some of the AI's answers for buildings where sources disagree, such as 20 Loretto Lane.
+
+1. **Counts** come from the rental registry, condo registry, community housing list and finished new-building permits. A count above 400 m² of floor per home is not used (unchanged)
+2. **When counts differ**, use the largest one that leaves at least 30 m² of floor per home. A list is more likely to miss part of a building than to count homes that are not there. If none leaves 30 m², use the largest; the shape is then out of date and is not graded (unchanged)
+3. **Every count is shown** in the demo, and it says when the AI is within 10% of a count we did not use. The scores use only the count from rule 2
+4. **May cover only part:** a building over 1,500 m² with more than 200 m² of floor per counted home is flagged. It still counts in the scores, because the rest may simply not be homes
+5. **Houses:** a house type on a permit is an assumption, not a count. It is shown as assumed, never as an AI mistake, and stays out of the home scores (unchanged)
