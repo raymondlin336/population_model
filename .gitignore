@@ -27,6 +27,8 @@ __pycache__/
 /areas/*/data/raw/area/*
 !/data/raw/area/plan.json
 !/areas/*/data/raw/area/plan.json
+!/data/raw/area/jobs2011.json
+!/areas/*/data/raw/area/jobs2011.json
 /archive/2021/data/
 
 # Street photos from Mapillary: not ours to share

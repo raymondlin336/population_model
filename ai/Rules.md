@@ -23,3 +23,13 @@ Written before any estimate existed. The 2021 version, with its own rules and re
 - Two new towers (65 and 73 Broadway) were graded against rental registry entries that do not describe them: one covers only one of two towers, the other is the 1963 building that stood there before. A general rule in `baseline/match.py` now leaves out any new shape whose newer building permit has over 1.2 times the listed homes. The AI's answers were not touched. Both scores are reported.
 - Labels: a house is now up to 4 homes per address (was per joined building), and mixed now needs at least 20% homes and at least 20% work space (was 5% and 10%). See `ai/labels.py`. The AI's answers were not touched. Main use: 97% right before and after; average of four groups 83.1% before, 83.2% after. Old scores are in `results-old-labels.json`.
 - Records: the rules in `baseline/Rules.md` replaced the first ones. Main use at Yonge-Eglinton: 97% right before and after; average of four groups 83.2% before, 79.8% after. Spadina and Bloor: 88.7% before and after; 74.2% before, 74.1% after. Old scores are in `ai/results-old-records.json`.
+
+## Rough job check with older counts
+Written December 26, 2026, before comparing.
+
+- The City publishes 2025 jobs only for plan areas. Its last open counts by neighbourhood are from 2011
+- Used: neighbourhoods at least 95% inside the circle. University and Annex at Spadina and Bloor; Yonge-Eglinton and Mount Pleasant West at Yonge and Eglinton
+- The 2011 count is raised by the growth in all jobs in the city, 1,317,309 to 1,623,710, or 23%. Real growth was not even
+- A building belongs to the neighbourhood its middle is in. The 4% of Annex outside the circle has no AI estimate
+- Background only. No pass mark, because the counts are 14 years older. The 2025 plan areas stay the real test
+- The areas overlap with the plan areas, so the two checks are not independent and must not be added up

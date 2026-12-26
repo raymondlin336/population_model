@@ -51,6 +51,11 @@ for i in IN:
     for k,x in zip(('shops','office','institution'),v): sp[k]+=A[i]['jobs']*(x/t if t else 0)
     if not t: sp['none']+=A[i]['jobs']
 R['jobs']={'est':round(sum(A[i]['jobs'] for i in IN)),'city':ZJ['total'],'year':2025,'floor covered':sum(B[i]['floor'] for i in IN)/sum(B[i]['floor'] for i in NB),'split':dict(sp),'city split':{k:ZJ[k] for k in('office','shops','institution')}}
+# rough check: 2011 neighbourhood counts raised by citywide growth (ai/fetch_jobs.py)
+R['jobs']['whole circle']=R['totals']['jobs']; R['jobs rough']=[]
+for o in J('data/raw/area/jobs2011.json'):
+    q=transform(T,shape(o['geometry'])).buffer(0); I=[i for i in A if q.contains(Point(B[i]['xy']))]
+    R['jobs rough'].append({'name':o['name'],'inside':o['inside'],'est':round(sum(A[i]['jobs'] for i in I)),'2011':round(o['jobs2011']),'scaled':round(o['jobs2011']*o['growth']),'in plan area':round(sum(A[i]['jobs'] for i in I if i in set(IN)))})
 # unfinished: homes planned but nobody there; checked against closed new-building permits and registries, which only list buildings in use
 U=[i for i in A if A[i].get('occ')==0 and A[i]['homes']>=5 and A[i]['people']==0]; R['unfinished']={'n':len(U),'homes':sum(A[i]['homes'] for i in U),'but on a rental registry':[B[i]['addr'][:30] for i in U if 'rental' in str(K[i]['homes_source'])],'list':[(B[i]['addr'][:28],A[i]['homes']) for i in U]}
 R['homes in use']=sum(A[i]['homes']*(A[i]['occ']/100) for i in A if 'occ' in A[i])
