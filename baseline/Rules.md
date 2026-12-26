@@ -37,7 +37,7 @@ Written December 26, 2026, before scoring again. Claude chose these rules. The A
 Written December 26, 2026. Claude chose these rules. They only label answers and never change a record, an AI number or a score.
 
 **Records.** Nobody has measured how often the records are right, so the demo shows how well they back each other up:
-- Main use: "sources differ" if any source not used points to another use, "sources fit" if two or more fit, otherwise "one source". Homes, shops and offices all fit a mixed building; schools and other public places do not. A new-building permit and ordinary permits count as one source
+- Main use: "sources differ" if any source not used points to another use, "sources agree" if two or more fit, otherwise "one source". Homes, shops and offices all fit a mixed building; schools and other public places do not. A new-building permit and ordinary permits count as one source, because they come from the same City file. Every source counted has a lit badge
 - Homes: counts agree when they are within 10% of each other. Counts from house types are assumed. Out-of-date and part-of-building flags come from the rules above
 
 **AI.** Claude rates itself high, medium or low. One word covers main use and size, and it means different things for different buildings. So the demo shows its track record in the same neighbourhood:

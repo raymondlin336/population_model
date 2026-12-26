@@ -27,7 +27,7 @@ It works well for houses and for totals over a whole area. It is much less relia
 
 ![The list of sources checked for one building](docs/images/sources-checked.jpg)
 
-*Each building shows which of 12 record sources mention it and which one set the answer.*
+*Each building shows which of 11 record sources mention it and which one set the answer.*
 
 ![Spadina and Bloor](docs/images/spadina-bloor.jpg)
 

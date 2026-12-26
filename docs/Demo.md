@@ -8,7 +8,7 @@ A clickable 3D map of the 1.5 km around Yonge and Eglinton, Toronto, as of Decem
 
 - **Side by side:** records on the left, AI on the right
 - **Combined:** strong colours are on record, pale colours are the AI filling the gaps
-- Click a building for its uses, homes, people, jobs, how sure each side is, the reason, and Sources checked: which of our 12 record sources mention it, what they say, and which one set the main use
+- Click a building for its uses, homes, people, jobs, how sure each side is, the reason, and Sources checked: which of our 11 record sources mention it, what they say, and which one set the main use
 
 ## How accurate it is
 | | AI | Real | Gap |
@@ -25,7 +25,7 @@ A clickable 3D map of the 1.5 km around Yonge and Eglinton, Toronto, as of Decem
 - The City's job count covers 99% of the AI's jobs in this circle
 - Homes in houses are assumed from the permit's house type, not counted. They are shown that way and are not in these scores
 - Two new towers were left out of the homes check because their records describe other buildings. With them in: 189 buildings, 4% low in total, still 17% off in a typical building
-- Badges in the records column light up for the sources used. Grey ones had nothing or were not used
+- Badges in the records column are the public records searched. Lit ones back the answer, dashed ones say otherwise, grey ones have nothing usable
 - How sure: for records, whether other sources back them up. For the AI, how often it was right when it gave the same answer with the same rating. Rules in `baseline/Rules.md`
 - Confidence means something: over 99% right when high, 91% when medium, 71% when low. But most of those are houses. At Spadina and Bloor, medium was right for 96% of houses and only 58% of apartments
 - For 6,584 simple house-sized buildings the reason is one of nine sentences we wrote; the AI only picks which one. The demo says so
