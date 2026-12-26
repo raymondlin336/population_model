@@ -168,6 +168,14 @@ for b in B:
     elif b['skip']: note['building permits']='None usable: '+', '.join(f'{v} {k}' for k,v in b['skip'].most_common(3))
     if b.get('oldcondo') and 'condo registry' not in note: note['condo registry']=f"Registered {b['oldcondo']}, before our 2006 cutoff" if b['oldcondo']!='undated' else 'No date, so not used'
     dec=[s for s in SRC if src and s in src.split(' and ')]; r['checked']=[[SRC.index(s),1 if s in dec else 0,re.sub(r'\s+',' ',note[s])[:240]] for s in SRC if s in note]
+    # do the other sources point the same way? (label only, never changes the answer; baseline/Rules.md)
+    say={s:'apartment' for _,s in H}
+    for u in own: say[u[1]]=u[0]
+    if kid: say['child care list']=kid[0]
+    pc2=collections.Counter(p[0] for p in rec)
+    if pc2 and 'new-building permit' not in say: say['building permits']=max(pc2,key=lambda k:(pc2[k],last[k]))
+    fits=lambda v:v==use or use=='mixed' and v!='institution' or v=='mixed' and use in('apartment','business')
+    r['sources_for']='; '.join(s for s in SRC if use and s in say and (s in dec or fits(say[s]))); r['sources_against']='; '.join(s for s in SRC if use and s in say and s not in dec and not fits(say[s]))
     m=max((x for x,_ in b['m2'] if x),default=None)
     r['part_count']=bool(H and b['floor']>1500 and b['floor']/H[0][0]>200); r['shape_outdated']=bool(H and (b['floor']/H[0][0]<30 or newer[b['id']] and b.get('opennew',0)>1.2*H[0][0])); # new shape, but the list still has the old building or only one of its towers
     yr=[y for g,y in b.get('pyears',[]) if use=='mixed' or g==use]; r['use_year']=(max(yr) if yr else None) if src=='building permits' else cyear.get(id(b)) if src and src.startswith('condo') else 'current list' if src and not src.startswith('new-') else max(yr,default=None)

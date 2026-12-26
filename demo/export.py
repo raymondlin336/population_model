@@ -12,7 +12,7 @@ for i,x in B.items():
     if x['in']:
         a=Q['A'][str(i)]; k=K[i]; c=C[i]; d=Q['da'].get(str(i)); tot[d][0]+=a['homes']; tot[d][1]+=a['people']; n=len(g)
         v={'i':i,'a':'; '.join(x['addr'].split('; ')[:4]),'near':c['near'],'u':a['use'],'s':a['s'],'n':it(a['homes']),'lo':it(a['lo']),'hi':it(a['hi']),'r':it(a['people']),'j':it(a['jobs']),'c':a['conf'][0],'uf':1 if a.get('occ')==0 and a['homes']>=5 and a['people']==0 else None,'w':a['why'],'std':1 if a['sheet']=='small' else None,'m':round(x['floor']),'h':x['h'],'biz':'; '.join(z for z in c['biz'].split('; ') if z and not z.startswith('unnamed'))[:260],'lic':c['lic'][:200],'d':ix.get(d),
-           'ku':k['use'],'us':k['use_source'],'uy':k['use_year'],'kh':k['homes'],'hs':k['homes_source'],'hy':k['homes_year'],'ck':k['checked'] or None,'pc':k['part_count'] or None,'kc':[[int(n),s] for n,s in(q.split(' ',1) for q in k['all_counts'].split('; '))] if len({q.split(' ')[0] for q in k['all_counts'].split('; ')})>1 else None,'old':k['shape_outdated'] or None}
+           'ku':k['use'],'us':k['use_source'],'uy':k['use_year'],'kh':k['homes'],'hs':k['homes_source'],'hy':k['homes_year'],'ck':k['checked'] or None,'sf':len(k['sources_for'].split('; ')) if k['sources_for'] else None,'sx':k['sources_against'] or None,'pc':k['part_count'] or None,'kc':[[int(n),s] for n,s in(q.split(' ',1) for q in k['all_counts'].split('; '))] if len({q.split(' ')[0] for q in k['all_counts'].split('; ')})>1 else None,'old':k['shape_outdated'] or None}
         g.append({q:z for q,z in v.items() if z not in('',None)})
         for h,s in P[i]['shape']:
             p=shape(s); e={'g':n,'h':max(3,h),'p':ring(p.exterior)}; q=[ring(z) for z in p.interiors if z.length>12]

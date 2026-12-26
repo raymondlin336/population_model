@@ -32,3 +32,15 @@ Written December 26, 2026, before scoring again. Claude chose these rules. The A
 3. **Every count is shown** in the demo, and it says when the AI is within 10% of a count we did not use. The scores use only the count from rule 2
 4. **May cover only part:** a building over 1,500 m² with more than 200 m² of floor per counted home is flagged. It still counts in the scores, because the rest may simply not be homes
 5. **Houses:** a house type on a permit is an assumption, not a count. It is shown as assumed, never as an AI mistake, and stays out of the home scores (unchanged)
+
+# What "How sure" means
+Written December 26, 2026. Claude chose these rules. They only label answers and never change a record, an AI number or a score.
+
+**Records.** Nobody has measured how often the records are right, so the demo shows how well they back each other up:
+- Main use: "sources differ" if any source not used points to another use, "sources fit" if two or more fit, otherwise "one source". Homes, shops and offices all fit a mixed building; schools and other public places do not. A new-building permit and ordinary permits count as one source
+- Homes: counts agree when they are within 10% of each other. Counts from house types are assumed. Out-of-date and part-of-building flags come from the rules above
+
+**AI.** Claude rates itself high, medium or low. One word covers main use and size, and it means different things for different buildings. So the demo shows its track record in the same neighbourhood:
+- Main use: how often it matched the record in buildings with the same answer and the same rating. Mixed, shops and offices count as one group, as in the scores
+- Homes: the typical miss in counted buildings with the same rating. Shown only when the AI says 5 or more homes
+- Under 10 checked buildings, it says there are too few checks
