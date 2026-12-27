@@ -35,7 +35,9 @@ It works well for houses and for totals over a whole area. It is much less relia
 
 ## Open the demos
 
-Nothing to install. Download or clone the folder, then open these in a browser:
+In your browser: **[raymondlin336.github.io/population_model](https://raymondlin336.github.io/population_model/)**
+
+Or on your own computer, with nothing to install. Download or clone the folder, then open these in a browser:
 
 - `demo/index.html` for Yonge and Eglinton
 - `areas/spadina-bloor/demo/index.html` for Spadina and Bloor

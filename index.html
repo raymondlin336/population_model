@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>What is inside every building? Two Toronto neighbourhoods</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An AI estimate of the use, homes, people and jobs in every building of two Toronto neighbourhoods, shown beside the public records.">
+<meta property="og:title" content="What is inside every building?">
+<meta property="og:description" content="An AI estimate of the use, homes, people and jobs in every building of two Toronto neighbourhoods, shown beside the public records.">
+<meta property="og:image" content="https://raymondlin336.github.io/population_model/docs/images/side-by-side.jpg">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17191c);--ink:light-dark(#17191c,#f1f1ee);--mut:light-dark(#5b6066,#a9adb2);--line:light-dark(#d9dbdd,#34383d)}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1080px;padding:48px 20px;background:var(--bg);color:var(--ink);font:17px/1.5 "Hanken Grotesk",system-ui,"Segoe UI",sans-serif}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08;margin:0 0 14px;font-weight:750;text-wrap:balance}
+p{margin:0 0 12px;max-width:66ch}.mut{color:var(--mut);font-size:15px}
+a{color:inherit;text-underline-offset:3px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin:28px 0 32px}
+.two a{text-decoration:none}
+.two img{display:block;width:100%;height:auto;aspect-ratio:11/10;object-fit:cover;object-position:left;border:1px solid var(--line);border-radius:8px}
+.two b{display:block;font-size:21px;margin-top:12px;text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:2px}
+.two a:hover b{text-decoration-color:currentColor}.two span{color:var(--mut);font-size:15px}
+a:focus-visible{outline:3px solid #257de0;outline-offset:4px;border-radius:8px}
+</style></head><body>
+<h1>What is inside every building?</h1>
+<p>Public records say what some of Toronto's buildings are used for, and how many homes a few of them hold. An AI estimated every building from size, height, address and nearby businesses, without seeing those records.</p>
+<p>Pick a neighbourhood, then click any building to compare the two.</p>
+<div class="two">
+<a href="demo/"><img src="docs/images/side-by-side.jpg" width="1280" height="800" alt="3D map of Yonge and Eglinton, public records on the left and the AI estimate on the right"><b>Yonge and Eglinton</b><span>8,466 buildings</span></a>
+<a href="areas/spadina-bloor/demo/"><img src="docs/images/spadina-bloor.jpg" width="1280" height="800" alt="3D map of Spadina and Bloor, public records on the left and the AI estimate on the right"><b>Spadina and Bloor</b><span>6,661 buildings</span></a>
+</div>
+<p class="mut">Total homes and jobs came within about 10% to 12% of the real counts we could check. Single buildings can be much further off. <a href="https://github.com/raymondlin336/population_model">How it works, and where it misses</a></p>
+</body></html>
