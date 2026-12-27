@@ -155,8 +155,8 @@ New AI answers are not part of this: they came from giving `ai/Brief.md` and one
 - City of Toronto open data: contains information licensed under the [Open Government Licence – Toronto](https://open.toronto.ca/open-data-license/).
 - Census: adapted from Statistics Canada, 2021 Census, under the [Statistics Canada Open Licence](https://www.statcan.gc.ca/en/reference/licence). This does not mean Statistics Canada endorses this project.
 - Businesses, streets and parks: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the Open Database Licence (ODbL).
-- Business listings in one trial: [Overture Maps Foundation](https://docs.overturemaps.org/attribution/).
-- Street photos in one trial: [Mapillary](https://www.mapillary.com). The photos are not included.
+- Business listings in one trial: [Overture Maps Foundation](https://docs.overturemaps.org/attribution/). The matched listings are not included.
+- Street photos in one trial: [Mapillary](https://www.mapillary.com). The photos and the list of who took them are not included.
 - 3D graphics: [three.js](https://threejs.org), MIT licence.
 
 No licence has been chosen for the code in this repository yet.

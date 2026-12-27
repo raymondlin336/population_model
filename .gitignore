@@ -34,6 +34,10 @@ __pycache__/
 # Street photos from Mapillary: not ours to share
 /trials/photos/img/
 
+# Trial inputs that name photographers and small practices. Remake with trials/photos/pick.py and trials/overture/match.py
+/trials/photos/pick.json
+/trials/overture/places.json
+
 # Personal settings
 .obsidian/workspace*.json
 .claude/settings.local.json
