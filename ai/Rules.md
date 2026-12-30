@@ -33,3 +33,6 @@ Written December 26, 2026, before comparing.
 - A building belongs to the neighbourhood its middle is in. The 4% of Annex outside the circle has no AI estimate
 - Background only. No pass mark, because the counts are 14 years older. The 2025 plan areas stay the real test
 - The areas overlap with the plan areas, so the two checks are not independent and must not be added up
+
+## Setup 0.0.2
+Labels, ranges and checks changed on December 30, 2026, with the same AI answers. Rules and results are in `Setup-0.0.2.md`. Scores from before are in `results-0.0.1.json`.

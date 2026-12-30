@@ -28,3 +28,4 @@ Does not hold up by these rules. Homes total met (9% low; later 10.2% low, a nar
 
 ## Changed after grading
 - Labels: a house is now up to 4 homes per address (was per joined building), and mixed now needs at least 20% homes and at least 20% work space (was 5% and 10%). See `ai/labels.py`. The AI's answers were not touched. Main use: 79% right before, 89% after; average of four groups 69% before, 74% after, still a miss (78% needed). Old scores are in `results-old-labels.json`.
+- Setup 0.0.2 (December 30, 2026): new rules in `ai/Setup-0.0.2.md` in the main folder. The average of four groups went from 74.1% to 78.5%, almost only because 84 records were renamed. The pass marks were set before that, so this does not count as a pass. Old scores are in `ai/results-0.0.1.json`.

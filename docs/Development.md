@@ -79,14 +79,15 @@ How does the AI compare with simple formulas? (2021 version)
 |---|---|---|---|
 | AI | 16% | 20% | 19% |
 | Census totals spread by floor area | 23% | 22% | 50% |
-| Floor area / 90 m² | 48% | not tried | 31% |
+| Floor area / 90 m² | 48% | not tried | 20% (was 31%, see below) |
 
 66 small census areas, and 180 buildings with a counted number of homes (typical miss).
 
-- The AI wins on all three, though only slightly on people. In Davisville alone, earlier, it only tied with the census formula on homes and people
+- Corrected in 0.0.2: the formula used to get one home for every building under 13 m, which made it look worse than it is. With floor area / 90 m² everywhere it misses by 20% here, close to the AI's 19%. The 48% still uses the old rule
+- The AI is ahead on all three, but only slightly on people and on homes per building. In Davisville alone, earlier, it only tied with the census formula on homes and people
 - The census formula starts from correct totals, so its overall total is closer (1% off, against 5% for homes and 14% for people). The AI never saw them
 - Only the AI gives use, jobs, confidence and a reason
-- In the 2026 version the AI's typical miss is 17% on homes per building, against 31% for floor area / 90 m²
+- In the 2026 version the AI's typical miss is 17% on homes per building, against 20% for floor area / 90 m² (30% against 32% at Spadina and Bloor). A lead this small could be luck
 
 Do extra clues help the AI? (December 2026)
 
@@ -141,6 +142,24 @@ Same 1.5 km circle, same code and same instructions to the AI, nothing tuned. 6,
 - Small apartment buildings (under 12 m) are the real weak spot in both areas: the AI finds 72% of the homes at Yonge-Eglinton and 52% here. The registry mostly lists buildings with 10 or more homes, which explains part of it
 - Background: 42,385 homes and 74,922 people against 34,692 and 55,655 in the 2021 census. Too old to grade, but the people number looks high; check it against the 2026 census
 
+AI setup 0.0.2 (December 30, 2026)
+
+Same AI answers, better labels and checks. Exact rules, written before rescoring, are in `ai/Setup-0.0.2.md`. Ray approved the five changes after a test on 2,203 other buildings.
+
+| | Yonge-Eglinton 0.0.1 | 0.0.2 | Spadina and Bloor 0.0.1 | 0.0.2 |
+|---|---|---|---|---|
+| Main use, average of four types | 79.8% | 80.6% | 74.1% | 78.5% |
+| Same, without renaming records | 79.8% | 79.8% | 74.1% | 74.1% |
+| Range holds the counted homes (aim: 80%) | 66% | 83% | 65% | 81% |
+| Homes total, where counted | 9% low | same | 10.2% low | same |
+| Same, without doubtful counts | | 8.4% low (5 left out) | | 8.3% low (10 left out) |
+| Floor area / 90 m², typical miss | 31% (unfair) | 20% | 50% (unfair) | 32% |
+
+- Almost all of the gain in main use comes from renaming records (8 and 84), not from the AI. The pass marks for Spadina and Bloor were set before that, so it stays a miss
+- The new workplace label touches only 1 and 9 buildings here. It matters in areas with industry
+- Still too low: homes, and office jobs. Not touched by 0.0.2
+- The tables above and the trials use 0.0.1 labels
+
 Our own rules
 
 The AI gives shares of floor space, homes, people and jobs. These rules are ours, not the AI's and not the City's. Unless a name is given, Claude chose them.
@@ -152,7 +171,7 @@ The AI gives shares of floor space, homes, people and jobs. These rules are ours
 - Labels made from the AI's numbers (`ai/labels.py`)
 	- House: up to 4 homes per address. Above 15 m or 1,500 m² of floor, up to 4 homes in all. Otherwise apartments. Was 4 homes per joined building
 	- Mixed: at least 20% homes and at least 20% shops, offices or institutions, about one floor in five. Was 5% and 10%. Anywhere from 10% to 33% moves the average by only 1 to 2 points; 20% was picked for its meaning and is not the best score in either area
-	- Anything else goes by its largest use
+	- Anything else goes by its largest use. If that is "other" and there are 5 jobs or more, it is a workplace and counts as business (0.0.2)
 	- When grading, business and mixed count as one group
 	- Unfinished: 5 or more homes and nobody living there
 - Reading the records
@@ -167,6 +186,8 @@ The AI gives shares of floor space, homes, people and jobs. These rules are ours
 	- A school or church in a list counts as one vote. The child care list only decides if nothing else does
 	- Effect: 137 of 8,466 buildings changed at Yonge-Eglinton and 212 of 6,661 at Spadina and Bloor. The AI's answers did not change. The average fell at Yonge-Eglinton mostly because of nine new hard institutions, such as group homes and a daycare in a house
 	- The photo and Overture trials were graded on the earlier records
+	- Low apartment records (under 12 m) are renamed to match the AI's labels: community housing with up to 4 homes per address is a house, and a permit's apartments with a business there are mixed (0.0.2)
+	- Counts under 45 m² of floor per home are flagged as maybe covering another building. They still count in the main totals (0.0.2)
 	- House permits are ignored above 15 m or 1,500 m² of floor
 	- When home counts differ, the largest that leaves at least 30 m² of floor per home is used. Before, the rental registry always won. This changed 1 count at Yonge-Eglinton and 6 at Spadina and Bloor
 	- Counts over 200 m² per home in buildings over 1,500 m² are flagged as maybe covering only part of the building

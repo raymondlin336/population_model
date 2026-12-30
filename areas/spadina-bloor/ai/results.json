@@ -1,4 +1,5 @@
 {
+ "setup": "0.0.2",
  "n": 6661,
  "missing": 0,
  "totals": {
@@ -7,6 +8,29 @@
   "jobs": 108671
  },
  "use": {
+  "n": 3440,
+  "right": 0.9096,
+  "balanced": 0.785,
+  "each": {
+   "house": [
+    2335,
+    2379
+   ],
+   "apartment": [
+    129,
+    218
+   ],
+   "business or mixed": [
+    477,
+    599
+   ],
+   "institution": [
+    188,
+    244
+   ]
+  }
+ },
+ "use, 0.0.1": {
   "n": 3440,
   "right": 0.8869,
   "balanced": 0.7408,
@@ -29,22 +53,50 @@
    ]
   }
  },
- "use, not house-sized": {
-  "n": 2337,
-  "right": 0.8549,
-  "balanced": 0.7559,
+ "use, records not renamed": {
+  "n": 3440,
+  "right": 0.8872,
+  "balanced": 0.7413,
   "each": {
    "house": [
-    1273,
-    1304
+    2317,
+    2360
    ],
    "apartment": [
     131,
-    283
+    302
    ],
    "business or mixed": [
-    406,
-    513
+    416,
+    534
+   ],
+   "institution": [
+    188,
+    244
+   ]
+  }
+ },
+ "records renamed": {
+  "business": 65,
+  "townhouse": 19
+ },
+ "workplaces renamed": 9,
+ "use, not house-sized": {
+  "n": 2337,
+  "right": 0.8866,
+  "balanced": 0.8035,
+  "each": {
+   "house": [
+    1287,
+    1319
+   ],
+   "apartment": [
+    129,
+    203
+   ],
+   "business or mixed": [
+    468,
+    578
    ],
    "institution": [
     188,
@@ -54,24 +106,24 @@
  },
  "confused": [
   [
-   "apartment called business or mixed",
-   105
+   "business or mixed called apartment",
+   71
   ],
   [
-   "business or mixed called apartment",
-   69
+   "apartment called business or mixed",
+   43
   ],
   [
    "apartment called house",
-   61
+   42
   ],
   [
    "house called business or mixed",
-   31
+   32
   ],
   [
    "business or mixed called house",
-   29
+   30
   ],
   [
    "institution called business or mixed",
@@ -79,7 +131,7 @@
   ],
   [
    "business or mixed called institution",
-   20
+   21
   ],
   [
    "institution called house",
@@ -92,29 +144,29 @@
  ],
  "confidence": {
   "high": [
-   441,
+   450,
    469
   ],
   "medium": [
-   2454,
+   2520,
    2712
   ],
   "low": [
-   156,
+   159,
    259
   ]
  },
  "confidence, not house-sized": {
   "high": [
-   415,
+   424,
    442
   ],
   "medium": [
-   1446,
+   1508,
    1673
   ],
   "low": [
-   137,
+   140,
    222
   ]
  },
@@ -129,6 +181,14 @@
   },
   "floor area / 90": {
    "n": 163,
+   "median miss": 0.3193,
+   "within 25%": 58,
+   "too low": 99,
+   "est total": 17304,
+   "real total": 15221
+  },
+  "floor area / 90, one home under 13 m": {
+   "n": 163,
    "median miss": 0.5,
    "within 25%": 38,
    "too low": 132,
@@ -137,9 +197,105 @@
   }
  },
  "range holds": [
+  132,
+  163
+ ],
+ "range holds, AI's own": [
   106,
   163
  ],
+ "doubtful counts": {
+  "n": 10,
+  "homes on record": 423,
+  "list": [
+   [
+    "510 Spadina Ave; 508 Spadina A",
+    0,
+    109,
+    40
+   ],
+   [
+    "130 Macpherson Ave",
+    3,
+    26,
+    37
+   ],
+   [
+    "250 St George St",
+    36,
+    64,
+    43
+   ],
+   [
+    "210 Beverley St",
+    5,
+    21,
+    32
+   ],
+   [
+    "153 Borden St; 155 Borden St; ",
+    15,
+    45,
+    33
+   ],
+   [
+    "496 Montrose Ave; 492 Montrose",
+    5,
+    24,
+    40
+   ],
+   [
+    "30 Walmer Rd",
+    24,
+    40,
+    45
+   ],
+   [
+    "399 Dupont St",
+    7,
+    20,
+    37
+   ],
+   [
+    "160 Huron St",
+    5,
+    69,
+    32
+   ],
+   [
+    "91 Barton Ave",
+    1,
+    5,
+    41
+   ]
+  ],
+  "without them": {
+   "AI": {
+    "n": 153,
+    "median miss": 0.2857,
+    "within 25%": 71,
+    "too low": 105,
+    "est total": 13567,
+    "real total": 14798
+   },
+   "floor area / 90": {
+    "n": 153,
+    "median miss": 0.3119,
+    "within 25%": 58,
+    "too low": 89,
+    "est total": 17124,
+    "real total": 14798
+   },
+   "floor area / 90, one home under 13 m": {
+    "n": 153,
+    "median miss": 0.4362,
+    "within 25%": 38,
+    "too low": 122,
+    "est total": 16297,
+    "real total": 14798
+   }
+  }
+ },
  "areas": {
   "n": 82,
   "homes": {
@@ -150,6 +306,12 @@
     "total off": 0.2218
    },
    "floor area / 90": {
+    "miss share": 1.9846,
+    "est total": 102964,
+    "real total": 34692.0,
+    "total off": 1.9679
+   },
+   "floor area / 90, one home under 13 m": {
     "miss share": 1.4564,
     "est total": 72457,
     "real total": 34692.0,

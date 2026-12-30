@@ -18,3 +18,19 @@ Rules written December 30, 2026, before rescoring the two neighbourhoods. Ray ap
 
 ## Seen before writing this
 Changes 1 and 2 had already been tried on both neighbourhoods: 1 changes 1 and 9 buildings, and 2 gives 82% and 78%. For change 5, the formula's typical miss was known: 20% and 32%. Changes 3 and 4 had not been counted here.
+
+## Results
+Added after scoring. 0.0.1's scores were reproduced exactly first, so every difference comes from the five rules.
+
+| | Yonge-Eglinton 0.0.1 | 0.0.2 | Spadina-Bloor 0.0.1 | 0.0.2 |
+|---|---|---|---|---|
+| Main use, average of four types | 79.8% | 80.6% | 74.1% | 78.5% |
+| Same, without change 4 | 79.8% | 79.8% | 74.1% | 74.1% |
+| Range holds the counted homes | 66% | 83% | 65% | 81% |
+| Homes total, where counted | 9% low | same | 10.2% low | same |
+| Homes total without flagged counts | | 8.4% low | | 8.3% low |
+| Floor area / 90 m², typical miss | 31% | 20% | 50% | 32% |
+
+- Workplaces relabelled: 1 and 9. Records renamed: 8 and 84. Counts flagged: 5 of 187 and 10 of 163
+- Rounding ranges to whole homes adds about 3 points at Spadina-Bloor (78% without it) and almost nothing at Yonge-Eglinton
+- When a townhouse record became a house, the demo's source badges for it were worked out again, so house permits now back it up

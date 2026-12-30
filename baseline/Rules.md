@@ -44,3 +44,6 @@ Written December 26, 2026. Claude chose these rules. They only label answers and
 - Main use: how often it matched the record in buildings with the same answer and the same rating. Mixed, shops and offices count as one group, as in the scores
 - Homes: the typical miss in counted buildings with the same rating. Shown only when the AI says 5 or more homes
 - Under 10 checked buildings, it says there are too few checks
+
+# Changed in setup 0.0.2
+December 30, 2026. Some low apartment records are renamed, and very crowded home counts are flagged. This happens when scoring and in the demo; `known.csv` still holds the records as first read. Rules in `ai/Setup-0.0.2.md`.

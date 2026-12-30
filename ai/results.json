@@ -1,4 +1,5 @@
 {
+ "setup": "0.0.2",
  "n": 8466,
  "missing": 0,
  "totals": {
@@ -7,6 +8,29 @@
   "jobs": 29256
  },
  "use": {
+  "n": 3483,
+  "right": 0.969,
+  "balanced": 0.8063,
+  "each": {
+   "house": [
+    2995,
+    3001
+   ],
+   "apartment": [
+    198,
+    235
+   ],
+   "business or mixed": [
+    150,
+    195
+   ],
+   "institution": [
+    32,
+    52
+   ]
+  }
+ },
+ "use, 0.0.1": {
   "n": 3483,
   "right": 0.967,
   "balanced": 0.7982,
@@ -29,10 +53,37 @@
    ]
   }
  },
+ "use, records not renamed": {
+  "n": 3483,
+  "right": 0.967,
+  "balanced": 0.7982,
+  "each": {
+   "house": [
+    2995,
+    3001
+   ],
+   "apartment": [
+    198,
+    243
+   ],
+   "business or mixed": [
+    143,
+    187
+   ],
+   "institution": [
+    32,
+    52
+   ]
+  }
+ },
+ "records renamed": {
+  "business": 8
+ },
+ "workplaces renamed": 1,
  "use, not house-sized": {
   "n": 984,
-  "right": 0.9014,
-  "balanced": 0.8321,
+  "right": 0.9085,
+  "balanced": 0.84,
   "each": {
    "house": [
     515,
@@ -40,11 +91,11 @@
    ],
    "apartment": [
     198,
-    242
+    234
    ],
    "business or mixed": [
-    142,
-    180
+    149,
+    188
    ],
    "institution": [
     32,
@@ -63,7 +114,7 @@
   ],
   [
    "apartment called business or mixed",
-   21
+   14
   ],
   [
    "institution called business or mixed",
@@ -82,7 +133,7 @@
    2
   ],
   [
-   "apartment called institution",
+   "business or mixed called institution",
    2
   ],
   [
@@ -92,11 +143,11 @@
  ],
  "confidence": {
   "high": [
-   2585,
+   2586,
    2592
   ],
   "medium": [
-   692,
+   698,
    762
   ],
   "low": [
@@ -106,11 +157,11 @@
  },
  "confidence, not house-sized": {
   "high": [
-   376,
+   377,
    379
   ],
   "medium": [
-   448,
+   454,
    510
   ],
   "low": [
@@ -129,6 +180,14 @@
   },
   "floor area / 90": {
    "n": 187,
+   "median miss": 0.2044,
+   "within 25%": 112,
+   "too low": 150,
+   "est total": 22156,
+   "real total": 25148
+  },
+  "floor area / 90, one home under 13 m": {
+   "n": 187,
    "median miss": 0.3077,
    "within 25%": 78,
    "too low": 164,
@@ -137,9 +196,75 @@
   }
  },
  "range holds": [
+  155,
+  187
+ ],
+ "range holds, AI's own": [
   123,
   187
  ],
+ "doubtful counts": {
+  "n": 5,
+  "homes on record": 279,
+  "list": [
+   [
+    "341 Forman Ave",
+    1,
+    15,
+    45
+   ],
+   [
+    "8 Broadway Ave",
+    60,
+    140,
+    37
+   ],
+   [
+    "115 Eglinton Ave W",
+    0,
+    18,
+    40
+   ],
+   [
+    "2770 Yonge St",
+    27,
+    50,
+    41
+   ],
+   [
+    "63 Roehampton Ave",
+    30,
+    56,
+    38
+   ]
+  ],
+  "without them": {
+   "AI": {
+    "n": 182,
+    "median miss": 0.1667,
+    "within 25%": 117,
+    "too low": 136,
+    "est total": 22780,
+    "real total": 24869
+   },
+   "floor area / 90": {
+    "n": 182,
+    "median miss": 0.1979,
+    "within 25%": 112,
+    "too low": 145,
+    "est total": 22036,
+    "real total": 24869
+   },
+   "floor area / 90, one home under 13 m": {
+    "n": 182,
+    "median miss": 0.3006,
+    "within 25%": 78,
+    "too low": 159,
+    "est total": 20206,
+    "real total": 24869
+   }
+  }
+ },
  "areas": {
   "n": 66,
   "homes": {
@@ -150,6 +275,12 @@
     "total off": 0.2263
    },
    "floor area / 90": {
+    "miss share": 0.894,
+    "est total": 75779,
+    "real total": 40451.0,
+    "total off": 0.8733
+   },
+   "floor area / 90, one home under 13 m": {
     "miss share": 0.5701,
     "est total": 54880,
     "real total": 40451.0,

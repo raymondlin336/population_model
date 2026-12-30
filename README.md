@@ -52,6 +52,8 @@ Drag to move, scroll to zoom, right-drag to rotate, and click a building for det
 4. **AI.** Separate Claude runs each get the instructions and their own sheet of rows. They give floor space by use, homes, people, jobs, a confidence level and a reason.
 5. **Grading.** Compare the answers with the records, and with the City's job survey for the area. The grading rules were written before the estimates. Later changes to them are listed with their effect.
 
+This is AI setup **0.0.2**. It uses the same AI answers as 0.0.1 and changes how they are labelled and checked: [ai/Setup-0.0.2.md](ai/Setup-0.0.2.md).
+
 ## Results
 
 | | Yonge and Eglinton | Spadina and Bloor |
@@ -59,9 +61,15 @@ Drag to move, scroll to zoom, right-drag to rotate, and click a building for det
 | Jobs in the plan area, against the City's 2025 survey | 28,840 against 31,950: **10% low** | 25,748 against 22,890: **12% high** |
 | Homes, in buildings with a count | 22,898 against 25,148: **9% low** (187 buildings) | 13,668 against 15,221: **10.2% low** (163 buildings) |
 | Homes in one building, typical miss | 17% | 30% |
-| Same, using floor area / 90 m² | 31% | 50% |
-| Main use matches the record | 97% of 3,483 | 89% of 3,440 |
-| Main use, average of the four types | 80% | 74% |
+| Same, using floor area / 90 m² | 20% | 32% |
+| "Likely" range holds the counted homes (aim: 80%) | 83% | 81% |
+| Main use matches the record | 97% of 3,483 | 91% of 3,440 |
+| Main use, average of the four types | 81% | 79% |
+| Same, before we renamed some records | 80% | 74% |
+
+**About the last two rows.** In 0.0.2 we renamed 8 and 84 records of low apartment buildings to match how we name the AI's answers: small community townhouses are houses, and apartments with a business inside are mixed. Nearly all of the gain comes from that, not from a better AI. It also uses business listings the AI saw, so those records are not fully independent.
+
+**The simple formula is close behind.** On homes per building the AI's lead over floor area / 90 m² is small enough to be luck. The AI's totals are closer in these two places, but in a bigger test elsewhere in Toronto the formula's was. The AI also gives use, people, jobs and a reason. Earlier versions of this page said the formula missed by 31% and 50%. That was unfair: we had given it one home for every building under 13 m.
 
 The job areas are the Yonge-Eglinton and University of Toronto plan areas. The first covers 99% of the AI's jobs in its circle. The second covers only 24%, so most jobs at Spadina and Bloor, including the hospitals and Bay Street offices, have no recent count to compare with.
 
@@ -69,20 +77,21 @@ Main use, by type:
 
 | | Yonge and Eglinton | Spadina and Bloor |
 |---|---|---|
-| House | 2,995 of 3,001 | 2,317 of 2,360 |
-| Apartment | 198 of 243 | 131 of 302 |
-| Business or mixed | 143 of 187 | 415 of 534 |
+| House | 2,995 of 3,001 | 2,335 of 2,379 |
+| Apartment | 198 of 235 | 129 of 218 |
+| Business or mixed | 150 of 195 | 477 of 599 |
 | Institution | 32 of 52 | 188 of 244 |
 
-It does tend to know when it is unsure. Main use was right for over 99% of high-confidence answers, 91% of medium and 71% of low at Yonge and Eglinton. At Spadina and Bloor it was 94%, 90% and 60%.
+It does tend to know when it is unsure. Main use was right for over 99% of high-confidence answers, 92% of medium and 71% of low at Yonge and Eglinton. At Spadina and Bloor it was 96%, 93% and 61%.
 
 ### What it got wrong
 
-- **The second neighbourhood missed the pass marks set in advance.** Jobs were 12% off against a 10% mark, and main use fell too far behind Yonge and Eglinton. Homes met the mark at first (9.3%), then just missed it (10.2%) after a better rule for choosing between sources that disagree.
+- **The second neighbourhood missed the pass marks set in advance.** Jobs were 12% off against a 10% mark, and main use fell too far behind Yonge and Eglinton. Homes met the mark at first (9.3%), then just missed it (10.2%) after a better rule for choosing between sources that disagree. The renamed records in 0.0.2 do not turn this into a pass.
 - **97% flatters it.** Most of the checked buildings are houses, which are easy. That is why the average of the four types is shown too.
-- **Apartments at Spadina and Bloor are the weakest spot:** only 131 of 302 were labelled as apartments.
+- **Apartments at Spadina and Bloor are the weakest spot:** only 129 of 218 were labelled as apartments.
 - **It guesses too few homes:** too low in 141 of 187 counted buildings, and in 115 of 163.
-- **Its "likely" ranges are too narrow.** They were meant to hold the true number of homes 80% of the time, and held the counted number about 65% of the time in both places.
+- **Its own "likely" ranges were too narrow.** They were meant to hold the true number of homes 80% of the time and managed about 65%. We now stretch them to 1.65 times as wide. That number was picked using these buildings among others; in new places it held 77% to 81%.
+- **Some counts look too big for their building:** 5 and 10 of them leave under 45 m² of floor per home, so they may include a neighbour. Without them the homes totals are 8% low in both places.
 - **Kinds of jobs can be far off even when the total is close.** Offices were 21% low at Yonge and Eglinton. At Spadina and Bloor it found 616 jobs in shops, services and community against 2,520.
 - **It called some occupied buildings unfinished,** such as 105 Eglinton Ave E, a registered condo since 2017.
 - **Extra clues did not pass.** Street photos and Overture business listings were each tried, and each missed the pass mark written beforehand.

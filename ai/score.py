@@ -1,4 +1,4 @@
-"""Join the AI answers, grade them by ai/Rules.md, save ai/estimates.csv, ai/results.json."""
+"""Join the AI answers, grade them by ai/Rules.md and ai/Setup-0.0.2.md, save ai/estimates.csv, ai/results.json."""
 import os,json,csv,sys,glob,collections,statistics as st,warnings; warnings.filterwarnings('ignore')
 from shapely.geometry import shape,Point
 from shapely.ops import transform
@@ -21,19 +21,21 @@ for f in sorted(glob.glob(src+'/*.csv')):
         except Exception as e: bad.append((f[-10:],i,repr(e)[:50],list(r.values())[:12]))
 miss=[i for i in clue if i not in A]; print('answers',len(A),'missing',len(miss),miss[:10],'bad rows',len(bad),bad[:8]); assert set(A)<=set(clue)
 ADDR={p['id']:len(p['addr']) for p in J('data/pieces.json')}
-for i,a in A.items(): a['use']=labels.use(a['s'],a['homes'],ADDR[i],B[i]['h'],B[i]['floor'])
-group=lambda a:labels.group(a['use'])
-KG=lambda u:'business or mixed' if u in('mixed','business') else u
-R={'n':len(A),'missing':len(miss),'totals':{k:round(sum(a[k] for a in A.values())) for k in('homes','people','jobs')}}
+for i,a in A.items():
+    q=(a['s'],a['homes'],ADDR[i],B[i]['h'],B[i]['floor']); a['use']=labels.use(*q,a['jobs']); a['use001']=labels.use(*q); a['wlo'],a['whi']=labels.wider(a['homes'],a['lo'],a['hi'])
+    a['rec'],a['renamed']=labels.record(K[i],clue[i],ADDR[i],B[i]['h'])
+KG=labels.group
+R={'setup':'0.0.2','n':len(A),'missing':len(miss),'totals':{k:round(sum(a[k] for a in A.values())) for k in('homes','people','jobs')}}
 # 1 main use
-P=[(i,KG(K[i]['use']),group(A[i])) for i in A if K[i]['use']]; G=('house','apartment','business or mixed','institution'); ok=lambda v:sum(x==y for _,x,y in v)/len(v) if v else None
+pairs=lambda r,u:[(i,KG(r(i)),KG(A[i][u])) for i in A if K[i]['use']]; P=pairs(lambda i:A[i]['rec'],'use'); G=('house','apartment','business or mixed','institution'); ok=lambda v:sum(x==y for _,x,y in v)/len(v) if v else None
 def useres(P): return {'n':len(P),'right':ok(P),'balanced':st.mean(ok([p for p in P if p[1]==g]) for g in G),'each':{g:[sum(x==g==y for _,x,y in P),sum(x==g for _,x,_ in P)] for g in G}}
-R['use']=useres(P); R['use, not house-sized']=useres([p for p in P if A[p[0]]['sheet']=='full']); R['confused']=collections.Counter(f'{x} called {y}' for _,x,y in P if x!=y).most_common(9)
+R['use']=useres(P); R['use, 0.0.1']=useres(pairs(lambda i:K[i]['use'],'use001')); R['use, records not renamed']=useres(pairs(lambda i:K[i]['use'],'use')); R['records renamed']=collections.Counter(a['renamed'] for a in A.values() if a['renamed']); R['workplaces renamed']=sum(a['use']=='industry' for a in A.values()); R['use, not house-sized']=useres([p for p in P if A[p[0]]['sheet']=='full']); R['confused']=collections.Counter(f'{x} called {y}' for _,x,y in P if x!=y).most_common(9)
 R['confidence']={c:[sum(x==y for i,x,y in P if A[i]['conf']==c),sum(A[i]['conf']==c for i,_,_ in P)] for c in('high','medium','low')}; R['confidence, not house-sized']={c:[sum(x==y for i,x,y in P if A[i]['conf']==c and A[i]['sheet']=='full'),sum(A[i]['conf']==c and A[i]['sheet']=='full' for i,_,_ in P)] for c in('high','medium','low')}
 # 2 counted homes
-H=[i for i in A if K[i]['homes'] and K[i]['homes_source']!='house type on permit' and not K[i]['shape_outdated']]; size=lambda i:round(B[i]['floor']/90) if B[i]['h']>=13 else 1
+H=[i for i in A if K[i]['homes'] and K[i]['homes_source']!='house type on permit' and not K[i]['shape_outdated']]; size=lambda i:B[i]['floor']/90; old=lambda i:round(size(i)) if B[i]['h']>=13 else 1 # old: until 0.0.1, one home in anything under 13 m, which was unfair to the formula
 def hr(f,H=H): m=[abs(f(i)-K[i]['homes'])/K[i]['homes'] for i in H]; return {'n':len(H),'median miss':st.median(m),'within 25%':sum(x<=.25 for x in m),'too low':sum(f(i)<K[i]['homes'] for i in H),'est total':round(sum(f(i) for i in H)),'real total':sum(K[i]['homes'] for i in H)}
-M={'AI':lambda i:A[i]['homes'],'floor area / 90':size}; R['counted homes']={k:hr(f) for k,f in M.items()}; R['range holds']=[sum(A[i]['lo']<=K[i]['homes']<=A[i]['hi'] for i in H),len(H)]
+M={'AI':lambda i:A[i]['homes'],'floor area / 90':size,'floor area / 90, one home under 13 m':old}; R['counted homes']={k:hr(f) for k,f in M.items()}; R['range holds']=[sum(A[i]['wlo']<=K[i]['homes']<=A[i]['whi'] for i in H),len(H)]; R["range holds, AI's own"]=[sum(A[i]['lo']<=K[i]['homes']<=A[i]['hi'] for i in H),len(H)]
+F=[i for i in H if B[i]['floor']/K[i]['homes']<labels.CROWDED]; R['doubtful counts']={'n':len(F),'homes on record':sum(K[i]['homes'] for i in F),'list':[(B[i]['addr'][:30],round(A[i]['homes']),K[i]['homes'],round(B[i]['floor']/K[i]['homes'])) for i in F],'without them':{k:hr(f,[i for i in H if i not in F]) for k,f in M.items()}}
 # 3 census areas almost wholly covered
 DA=[(f['properties'],transform(T,shape(f['geometry'])).buffer(0)) for f in J('data/raw/da.json')['features']]; w=collections.defaultdict(lambda:[0,0]); da={}
 for b in B.values():
@@ -63,7 +65,7 @@ R['area ids']=[d['DAUID'] for d in S]
 rnd=lambda x:round(x,4) if isinstance(x,float) else {k:rnd(v) for k,v in x.items()} if isinstance(x,dict) else [rnd(v) for v in x] if isinstance(x,(list,tuple)) else x
 json.dump(rnd(R),open('ai/results.json','w'),indent=1); json.dump({'A':A,'da':da},open('data/ai.json','w'))
 with open('ai/estimates.csv','w',newline='',encoding='utf8') as f:
-    c=csv.writer(f); c.writerow('id,address,use,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,homes_low,homes_high,people,jobs,confidence,why'.split(','))
-    for i,a in sorted(A.items()): c.writerow([i,B[i]['addr'],a['use'],*a['s'],a['homes'],a['lo'],a['hi'],a['people'],a['jobs'],a['conf'],a['why']])
+    c=csv.writer(f); c.writerow('id,address,use,homes_pct,shops_pct,office_pct,institution_pct,other_pct,homes,ai_homes_low,ai_homes_high,shown_low,shown_high,people,jobs,confidence,why'.split(','))
+    for i,a in sorted(A.items()): c.writerow([i,B[i]['addr'],a['use'],*a['s'],a['homes'],a['lo'],a['hi'],a['wlo'],a['whi'],a['people'],a['jobs'],a['conf'],a['why']])
 print(json.dumps({k:v for k,v in rnd(R).items() if k!='area ids'},indent=1)); print('da fields',list(DA[0][0]))
 z=sorted(H,key=lambda i:-abs(A[i]['homes']-K[i]['homes']))[:10]; print('worst homes',[(B[i]['addr'][:26],A[i]['homes'],K[i]['homes'],K[i]['homes_source']) for i in z])
